@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T06:17:28.704Z",
+  "generatedAt": "2026-11-28T19:31:29.448Z",
   "items": [
     {
       "id": "28403709242",
@@ -28,7 +28,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/a68f0f49733ef8f14a8983d4e68dcebab937b4fa",
       "shortRef": "a68f0f4",
-      "timeAgo": "2 days ago",
+      "timeAgo": "3 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -68,7 +68,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/5b1302eb08de93c8dead07ee06f7933b2d966b98",
       "shortRef": "5b1302e",
-      "timeAgo": "3 days ago",
+      "timeAgo": "4 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -108,7 +108,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/fe7e60e25cacbf4de584061a66a22980ad1cc58d",
       "shortRef": "fe7e60e",
-      "timeAgo": "6 days ago",
+      "timeAgo": "7 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -128,7 +128,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/5a95fa3e0a11ba6c87744f76664997ca6f70763a",
       "shortRef": "5a95fa3",
-      "timeAgo": "6 days ago",
+      "timeAgo": "7 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -148,7 +148,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/1b0c2ed68bdb27e0d6469495fcbf4d37dd4e7182",
       "shortRef": "1b0c2ed",
-      "timeAgo": "9 days ago",
+      "timeAgo": "10 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -168,7 +168,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/0f307dd7a4c14ef4343a1efef7ae415fd63286e4",
       "shortRef": "0f307dd",
-      "timeAgo": "9 days ago",
+      "timeAgo": "10 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
