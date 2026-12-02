@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-01T01:01:07.024Z",
+  "generatedAt": "2026-12-02T10:04:43.495Z",
   "items": [
+    {
+      "id": "28908472779",
+      "repo": "maintenance-goblin",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/maintenance-goblin/commit/d6da61c56058df1f16a6ea86a5fa3102ed0b841c",
+      "shortRef": "d6da61c",
+      "timeAgo": "20 hours ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
+        "language": "Python",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 985,
+        "deletions": 17,
+        "filesChanged": 10
+      }
+    },
+    {
+      "id": "28793402820",
+      "repo": "maintenance-goblin",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/maintenance-goblin/commit/cb113402f255f7d59ca76d34bef1a0837115fc6c",
+      "shortRef": "cb11340",
+      "timeAgo": "2 days ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
+        "language": "Python",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 599,
+        "deletions": 105,
+        "filesChanged": 15
+      }
+    },
+    {
+      "id": "28791379604",
+      "repo": "maintenance-goblin",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/maintenance-goblin/commit/e70c819eca8c7765ca5c4c026fb7e94925f9df8f",
+      "shortRef": "e70c819",
+      "timeAgo": "2 days ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
+        "language": "Python",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 262,
+        "deletions": 86,
+        "filesChanged": 6
+      }
+    },
     {
       "id": "28756524265",
       "repo": "tray-xmr",
@@ -8,7 +68,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/acd496a2986a73531ba0512482f3aebae96670bd",
       "shortRef": "acd496a",
-      "timeAgo": "11 hours ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -28,7 +88,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/5fb1d6db16bc2340e1d37a1c9b559d765f1744aa",
       "shortRef": "5fb1d6d",
-      "timeAgo": "5 days ago",
+      "timeAgo": "7 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -48,7 +108,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/a68f0f49733ef8f14a8983d4e68dcebab937b4fa",
       "shortRef": "a68f0f4",
-      "timeAgo": "5 days ago",
+      "timeAgo": "6 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -68,7 +128,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/abadb7eb9d4123f3565f7acfb7dfa50dc0df1567",
       "shortRef": "abadb7e",
-      "timeAgo": "4 days ago",
+      "timeAgo": "6 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -88,7 +148,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/5b1302eb08de93c8dead07ee06f7933b2d966b98",
       "shortRef": "5b1302e",
-      "timeAgo": "6 days ago",
+      "timeAgo": "7 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -108,7 +168,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/ae9e8061c51b6e7ec13d0df9edb5c59204da13b3",
       "shortRef": "ae9e806",
-      "timeAgo": "6 days ago",
+      "timeAgo": "8 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -119,66 +179,6 @@
         "additions": 13005,
         "deletions": 24,
         "filesChanged": 22
-      }
-    },
-    {
-      "id": "28014112450",
-      "repo": "tray-xmr",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/fe7e60e25cacbf4de584061a66a22980ad1cc58d",
-      "shortRef": "fe7e60e",
-      "timeAgo": "9 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 11926,
-        "deletions": 21,
-        "filesChanged": 90
-      }
-    },
-    {
-      "id": "27894079891",
-      "repo": "tray-xmr",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/5a95fa3e0a11ba6c87744f76664997ca6f70763a",
-      "shortRef": "5a95fa3",
-      "timeAgo": "9 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 15825,
-        "deletions": 95,
-        "filesChanged": 91
-      }
-    },
-    {
-      "id": "27767383142",
-      "repo": "tray-xmr",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/1b0c2ed68bdb27e0d6469495fcbf4d37dd4e7182",
-      "shortRef": "1b0c2ed",
-      "timeAgo": "12 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 748,
-        "deletions": 69,
-        "filesChanged": 50
       }
     }
   ]
