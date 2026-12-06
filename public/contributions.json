@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-06T05:48:41.804Z",
+  "generatedAt": "2026-12-06T19:51:49.534Z",
   "items": [
+    {
+      "id": "29347541101",
+      "repo": "font-size-tweak",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/font-size-tweak/commit/6cc0bc6bd83938ca7967063f9e53896f31ddc62a",
+      "shortRef": "6cc0bc6",
+      "timeAgo": "3 hours ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
+        "language": "Python",
+        "stars": 11
+      },
+      "commitMeta": {
+        "additions": 959,
+        "deletions": 16,
+        "filesChanged": 21
+      }
+    },
+    {
+      "id": "29323698213",
+      "repo": "tray-xmr",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/tray-xmr/commit/6da0c0dc7789cab35fb25c2c5f03bfbcddf7752f",
+      "shortRef": "6da0c0d",
+      "timeAgo": "15 hours ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
+        "language": "Rust",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 1003,
+        "deletions": 115,
+        "filesChanged": 17
+      }
+    },
     {
       "id": "29139891766",
       "repo": "zenplay",
@@ -8,7 +48,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/28aebaa930b51d6561fa7ceb58ff26422a317709",
       "shortRef": "28aebaa",
-      "timeAgo": "2 days ago",
+      "timeAgo": "3 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -28,7 +68,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/89ccb25183cce5cac6c6c760313d346746cd2eef",
       "shortRef": "89ccb25",
-      "timeAgo": "3 days ago",
+      "timeAgo": "4 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -48,7 +88,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/828e8f064b415f8acac2967e243806392576bfc0",
       "shortRef": "828e8f0",
-      "timeAgo": "3 days ago",
+      "timeAgo": "4 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -88,7 +128,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/synthtax/commit/17fcf6eff1530d627725b68cbe212e652c83b919",
       "shortRef": "17fcf6e",
-      "timeAgo": "4 days ago",
+      "timeAgo": "5 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "AI assisted prompt to sound application/ website",
@@ -108,7 +148,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/codex-assist/commit/5740ff28b06c9c725870b3f1521b823fbd9ab904",
       "shortRef": "5740ff2",
-      "timeAgo": "4 days ago",
+      "timeAgo": "5 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A simple Python GUI powered by OpenAI's GPT models.",
@@ -139,46 +179,6 @@
         "additions": 985,
         "deletions": 17,
         "filesChanged": 10
-      }
-    },
-    {
-      "id": "28793402820",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/cb113402f255f7d59ca76d34bef1a0837115fc6c",
-      "shortRef": "cb11340",
-      "timeAgo": "5 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 599,
-        "deletions": 105,
-        "filesChanged": 15
-      }
-    },
-    {
-      "id": "28791379604",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/e70c819eca8c7765ca5c4c026fb7e94925f9df8f",
-      "shortRef": "e70c819",
-      "timeAgo": "5 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 262,
-        "deletions": 86,
-        "filesChanged": 6
       }
     }
   ]
