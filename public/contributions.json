@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-06T19:51:49.534Z",
+  "generatedAt": "2026-12-07T06:13:10.073Z",
   "items": [
+    {
+      "id": "29374910832",
+      "repo": "font-size-tweak",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/font-size-tweak/commit/8efcc8174f739ec623f6c88510f6a4b376cc6e29",
+      "shortRef": "8efcc81",
+      "timeAgo": "10 hours ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
+        "language": "HTML",
+        "stars": 11
+      },
+      "commitMeta": {
+        "additions": 1414,
+        "deletions": 121,
+        "filesChanged": 36
+      }
+    },
+    {
+      "id": "29374835183",
+      "repo": "tray-xmr",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/tray-xmr/commit/2da4f5fec0001202c9c5300d8b333d2b92a11c8c",
+      "shortRef": "2da4f5f",
+      "timeAgo": "10 hours ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
+        "language": "Rust",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 891,
+        "deletions": 121,
+        "filesChanged": 14
+      }
+    },
     {
       "id": "29347541101",
       "repo": "font-size-tweak",
@@ -8,11 +48,11 @@
       "type": "Push",
       "url": "https://github.com/uxillary/font-size-tweak/commit/6cc0bc6bd83938ca7967063f9e53896f31ddc62a",
       "shortRef": "6cc0bc6",
-      "timeAgo": "3 hours ago",
+      "timeAgo": "14 hours ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
-        "language": "Python",
+        "language": "HTML",
         "stars": 11
       },
       "commitMeta": {
@@ -28,7 +68,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/6da0c0dc7789cab35fb25c2c5f03bfbcddf7752f",
       "shortRef": "6da0c0d",
-      "timeAgo": "15 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -108,7 +148,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/8bd3af9242ba3ee63e9ecfbe15217abe6f90b6fc",
       "shortRef": "8bd3af9",
-      "timeAgo": "4 days ago",
+      "timeAgo": "5 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -139,46 +179,6 @@
         "additions": 6,
         "deletions": 0,
         "filesChanged": 1
-      }
-    },
-    {
-      "id": "28948583312",
-      "repo": "codex-assist",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/codex-assist/commit/5740ff28b06c9c725870b3f1521b823fbd9ab904",
-      "shortRef": "5740ff2",
-      "timeAgo": "5 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A simple Python GUI powered by OpenAI's GPT models.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 16,
-        "deletions": 2,
-        "filesChanged": 3
-      }
-    },
-    {
-      "id": "28908472779",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/d6da61c56058df1f16a6ea86a5fa3102ed0b841c",
-      "shortRef": "d6da61c",
-      "timeAgo": "5 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 985,
-        "deletions": 17,
-        "filesChanged": 10
       }
     }
   ]
