@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T06:13:10.073Z",
+  "generatedAt": "2026-12-08T01:15:00.556Z",
   "items": [
     {
       "id": "29374910832",
@@ -8,7 +8,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/font-size-tweak/commit/8efcc8174f739ec623f6c88510f6a4b376cc6e29",
       "shortRef": "8efcc81",
-      "timeAgo": "10 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
@@ -28,7 +28,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/2da4f5fec0001202c9c5300d8b333d2b92a11c8c",
       "shortRef": "2da4f5f",
-      "timeAgo": "10 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -48,7 +48,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/font-size-tweak/commit/6cc0bc6bd83938ca7967063f9e53896f31ddc62a",
       "shortRef": "6cc0bc6",
-      "timeAgo": "14 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
@@ -68,7 +68,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/6da0c0dc7789cab35fb25c2c5f03bfbcddf7752f",
       "shortRef": "6da0c0d",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -88,7 +88,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/28aebaa930b51d6561fa7ceb58ff26422a317709",
       "shortRef": "28aebaa",
-      "timeAgo": "3 days ago",
+      "timeAgo": "4 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -108,7 +108,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/89ccb25183cce5cac6c6c760313d346746cd2eef",
       "shortRef": "89ccb25",
-      "timeAgo": "4 days ago",
+      "timeAgo": "5 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -128,7 +128,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/828e8f064b415f8acac2967e243806392576bfc0",
       "shortRef": "828e8f0",
-      "timeAgo": "4 days ago",
+      "timeAgo": "5 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -148,7 +148,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/8bd3af9242ba3ee63e9ecfbe15217abe6f90b6fc",
       "shortRef": "8bd3af9",
-      "timeAgo": "5 days ago",
+      "timeAgo": "6 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -168,7 +168,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/synthtax/commit/17fcf6eff1530d627725b68cbe212e652c83b919",
       "shortRef": "17fcf6e",
-      "timeAgo": "5 days ago",
+      "timeAgo": "6 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "AI assisted prompt to sound application/ website",
