@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-08T01:15:00.556Z",
+  "generatedAt": "2026-12-08T23:05:19.039Z",
   "items": [
+    {
+      "id": "29532767624",
+      "repo": "tray-xmr",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/tray-xmr/commit/06e8c54a604d9c9942974e4977481da690983749",
+      "shortRef": "06e8c54",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
+        "language": "Rust",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 510,
+        "deletions": 51,
+        "filesChanged": 10
+      }
+    },
+    {
+      "id": "29529984865",
+      "repo": "tray-xmr",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/tray-xmr/commit/a60259cafaa7161f25d1068865e0903586076f9e",
+      "shortRef": "a60259c",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
+        "language": "Rust",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 625,
+        "deletions": 152,
+        "filesChanged": 19
+      }
+    },
+    {
+      "id": "29521288462",
+      "repo": "tray-xmr",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/tray-xmr/commit/b2f80257e0a65aafe56b579973e243fc9dd538fc",
+      "shortRef": "b2f8025",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
+        "language": "Rust",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 1,
+        "deletions": 0,
+        "filesChanged": 1
+      }
+    },
     {
       "id": "29374910832",
       "repo": "font-size-tweak",
@@ -8,7 +68,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/font-size-tweak/commit/8efcc8174f739ec623f6c88510f6a4b376cc6e29",
       "shortRef": "8efcc81",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
@@ -28,7 +88,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/2da4f5fec0001202c9c5300d8b333d2b92a11c8c",
       "shortRef": "2da4f5f",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -48,7 +108,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/font-size-tweak/commit/6cc0bc6bd83938ca7967063f9e53896f31ddc62a",
       "shortRef": "6cc0bc6",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
@@ -68,7 +128,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/6da0c0dc7789cab35fb25c2c5f03bfbcddf7752f",
       "shortRef": "6da0c0d",
-      "timeAgo": "2 days ago",
+      "timeAgo": "3 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -88,7 +148,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/28aebaa930b51d6561fa7ceb58ff26422a317709",
       "shortRef": "28aebaa",
-      "timeAgo": "4 days ago",
+      "timeAgo": "5 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -108,7 +168,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/89ccb25183cce5cac6c6c760313d346746cd2eef",
       "shortRef": "89ccb25",
-      "timeAgo": "5 days ago",
+      "timeAgo": "6 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -119,66 +179,6 @@
         "additions": 373,
         "deletions": 51,
         "filesChanged": 7
-      }
-    },
-    {
-      "id": "29099685654",
-      "repo": "zenplay",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/828e8f064b415f8acac2967e243806392576bfc0",
-      "shortRef": "828e8f0",
-      "timeAgo": "5 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
-        "language": "TypeScript",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 0,
-        "deletions": 0,
-        "filesChanged": 2
-      }
-    },
-    {
-      "id": "29048443969",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/8bd3af9242ba3ee63e9ecfbe15217abe6f90b6fc",
-      "shortRef": "8bd3af9",
-      "timeAgo": "6 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 933,
-        "deletions": 16,
-        "filesChanged": 13
-      }
-    },
-    {
-      "id": "28985894333",
-      "repo": "synthtax",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/synthtax/commit/17fcf6eff1530d627725b68cbe212e652c83b919",
-      "shortRef": "17fcf6e",
-      "timeAgo": "6 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "AI assisted prompt to sound application/ website",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 6,
-        "deletions": 0,
-        "filesChanged": 1
       }
     }
   ]
