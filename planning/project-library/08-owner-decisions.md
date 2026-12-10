@@ -1,0 +1,50 @@
+# Owner decisions and remaining evidence
+
+P01 is prepared for review. These questions do not invalidate confirmed source evidence; they bound what P02 may curate and what later milestones may publish. Nothing has been automatically published.
+
+## Identity and collection decisions
+
+| ID | Decision | Evidence / recommendation |
+| --- | --- | --- |
+| D01 | Preferred public name for 404cache / Infinite Curios | Existing public site says 404cache; legacy artwork says Infinite Curios. Keep the approved grouped name in planning until selected. The stock-market project remains separate. |
+| D02 | How to present Hex Labs and HEX/Hex2 inside the one approved grouped entry | They are distinct products with different purposes and identities. Keep a labelled relationship or sub-project treatment; do not assume a rewrite/successor relationship or add a 21st entry. |
+| D03 | Current public naming for Virtual Stock Market versus the evolving Digital World direction | Keep the approved Virtual Stock Market name for now. Local folder and remote mapping are confirmed; the existing queue alone does not approve renaming. |
+| D04 | Confirm workshop public names and safe positioning | Utility Platform is a working title; Offline USB's final name is undecided; tease has a specific creator audience. Gregg AI is the approved entry while current source calls the work Gregg 2.0. |
+| D05 | Identify Hex Colour Book's source location and relation to HEX | No dedicated source or cover found; the build queue confirms only a publishing concept. Do not merge it with HEX without evidence. |
+| D06 | Select the EP series' public artist/project identity and shareable cover art | One repository contains all three EP folders. No visual artwork or released-media destination was confirmed. Audio remains private. |
+
+## Asset selection and public use
+
+| ID | Decision / evidence needed | Recommendation |
+| --- | --- | --- |
+| A01 | Select Pro orbital exports and current genuine screenshots/composition for library reuse | The orbital identity, selected originals, waves and neutral palette already have owner approval. Do not reopen that approval or use superseded four-pane art. Current Store placeholders remain unsuitable; exact release/screenshot gates still apply. |
+| A02 | Accept/reject ZenPlay Heritage derivatives and any Heritage gameplay view | Latest local pack awaits owner visual acceptance. Classic is the safe current reference; compare original/derived courts before promoting Heritage. |
+| A03 | Select Ember's accepted room and exact clips for a decorative web showcase | Reuse accepted Amberlit Foundry and validated Squish art. Confirm exact permitted decorative subset and obtain a current privacy-safe native app capture in a later authorised task. |
+| A04 | Select Elma runtime states and approve a current app screenshot | Use real idle/working strips with exact metadata. Reference sheets/artist/portal concepts are not blanket branding approval. Reconcile image-generation capability docs before writing public feature claims. |
+| A05 | Locate a higher-resolution Maintenance Goblin mascot master | Current ICO is usable at app-icon size; no larger separate transparent character source was found. Do not fabricate a replacement. |
+| A06 | Clear ClipSift screenshot content and walkthrough presentation | Review CCTV evidence, local file paths and subject rights. Prefer symbol/native GUI; keep thumbnail labelled as promotion and video opt-in. |
+| A07 | Confirm rights and public-use selection for book, voice, creator and generated concept material | Public repository visibility does not settle artwork/media rights. Do not publish unfinished Scottish pages, unreleased music, private voice/transcripts or creator content. Use synthetic-content UI later when appropriate. |
+| A08 | Choose workshop visual fallback strategy where assets are missing | Intentional typography/status is acceptable during later design. Do not create new AI art under P01 or invent product screens. |
+| A09 | Resolve outstanding code/asset licensing where applicable | Gregg has no root licence despite a historical MIT claim. Template code licences, Canva elements, fonts and third-party imagery need their own review; no blanket grant is inferred. |
+
+## Delivery and implementation decisions
+
+| ID | Decision | Recommendation |
+| --- | --- | --- |
+| I01 | Approve P01 and authorise a bounded P02 selection/export scope | Review the local flagship overview, each project sheet and private provenance first. P02 should prepare approved media, not begin the website redesign. |
+| I02 | Select provisional capsule roles and motion budgets | Start from 600×900 portraits, 1280×720 landscapes and 1920×864 wide art; preserve native UI ratios and small pixel scenes. Test during P03/P07. |
+| I03 | Later archive treatment for entries outside the approved collection | Existing content remains untouched. Record Build-Lore, Astrogenesis, Codex Assist, YouTube Channel Tracker and extra queue concepts for deliberate handling. |
+| I04 | Later Automated refresh/ingestion policy | Eight useful captures exist. Use explicit aliases and local fallback art; reject failed/unknown manifest entries. Any change to Automated is a separate authorised task. |
+
+## Access limits and unresolved verification
+
+- AIIDE, ClipSift, Synthtax, Utility Platform and tease had no local checkout in the supplied collection. Connected GitHub source discovery supplied their documentation/tree evidence and selected public media. No repository was cloned or modified.
+- The approved Pro brand resources live on a newer remote branch; local main has old branding. Private source refs are kept only in ignored records.
+- The local OfflineOracle starter has no Git remote; remote Offline USB documentation describes a much newer Windows MVP. The old folder is a historical candidate, not current source authority.
+- No Hex Colour Book source or EP cover art was located. This is a scoped discovery result, not a claim no such files exist anywhere.
+- The web tool opened adamj.link and the Free product website. Other attempted product origins returned tool access errors; live site availability and hosted version were not established by those failures. Amazon availability, private releases, checkout and native application behaviour were not exercised.
+- Contact sheets review representative stills and first cells. Full animation playback, exact native screenshots, fine text/privacy clearance and rights acceptance remain P02/P05 work as applicable. No performance measurement of a future library has been made.
+- Other repositories contained existing uncommitted work. Their source states were recorded and preserved; no build, capture workflow, app launch, commit or deployment was run in them.
+- Concurrent work changed Font Size Tweak Pro, ZenPlay and Pure Scottish during P01, including a new Pure Scottish commit. P01 made no source writes or Git mutations there. Before/after states and immutable selected-media snapshots are retained; an unchanged-state claim is not made for those three repositories. Recheck source deltas at P02.
+
+No access issue prevents reviewing P01. Missing art, exact public-use approvals and later implementation remain explicit owner decisions.

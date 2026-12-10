@@ -1,0 +1,946 @@
+{
+  "schema_version": 1,
+  "milestone": "P01",
+  "as_of": "2026-12-10",
+  "publication_status": "Planning only; not a runtime/publication manifest",
+  "approved_count": 20,
+  "tier_counts": {
+    "1": 6,
+    "2": 8,
+    "3": 6
+  },
+  "unknown_value_policy": "null or explicit unknown; no invented links or release claims",
+  "projects": [
+    {
+      "id": "font-size-tweak-pro",
+      "display_name": "Font Size Tweak Pro",
+      "tier": 1,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "Adjust supported classic Windows text sizes without changing display scaling, with named presets, illustrative comparison and persistent history.",
+      "purpose_and_audience": "Windows users who need more readable interface text.",
+      "development_status": "Direct commercial website and protected delivery journey documented; approved orbital rebrand prepared on a newer branch. Store listing and exact candidate release gates remain held.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Tauri 2",
+        "Rust",
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "website": "https://fontsizetweak.pro/",
+      "public_source_repositories": [],
+      "download_or_release_destination": "https://fontsizetweak.pro/setup/",
+      "product_or_purchase_destination": "https://fontsizetweak.pro/",
+      "documentation": [
+        "https://fontsizetweak.pro/setup/",
+        "https://fontsizetweak.pro/support/"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Mature: explicitly approved orbital Aa identity; four-pane identity superseded.",
+      "available_asset_ids": [
+        "font-size-tweak-pro-01",
+        "font-size-tweak-pro-02",
+        "font-size-tweak-pro-03",
+        "font-size-tweak-pro-04",
+        "font-size-tweak-pro-05",
+        "font-size-tweak-pro-06",
+        "font-size-tweak-pro-07",
+        "font-size-tweak-pro-08",
+        "font-size-tweak-pro-09",
+        "font-size-tweak-pro-10",
+        "font-size-tweak-pro-11",
+        "font-size-tweak-pro-12",
+        "font-size-tweak-pro-13",
+        "font-size-tweak-pro-14",
+        "font-size-tweak-pro-15",
+        "font-size-tweak-pro-16",
+        "font-size-tweak-pro-17",
+        "font-size-tweak-pro-18",
+        "font-size-tweak-pro-19",
+        "font-size-tweak-pro-20"
+      ],
+      "showcase_opportunity": "Orbital symbol on approved blue/violet waves; neutral genuine app capture in a spacious detail gallery.",
+      "relationships": [
+        "font-size-tweak-free"
+      ],
+      "uncertainties": [
+        "Exact current shipped build and live purchase availability not independently exercised.",
+        "Store screenshot placeholders are not usable screenshots."
+      ],
+      "evidence_refs": [
+        "font-size-tweak-pro-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "zenplay",
+      "display_name": "ZenPlay",
+      "tier": 1,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A calm, installable collection of eight familiar games with offline play and optional accounts.",
+      "purpose_and_audience": "People seeking accessible, advert-free familiar games.",
+      "development_status": "Active PWA with eight games; newest Heritage Solitaire and ZP05B Sudoku/Word Search work is local development and awaits owner visual acceptance. No GitHub releases found.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "PWA",
+        "optional Supabase"
+      ],
+      "website": "https://playadfree.games",
+      "public_source_repositories": [
+        "https://github.com/uxillary/zenplay"
+      ],
+      "download_or_release_destination": "https://playadfree.games",
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/zenplay#readme"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Strong game icon family and Classic Premium paper/green/gold tokens; Heritage art awaiting acceptance.",
+      "available_asset_ids": [
+        "zenplay-01",
+        "zenplay-02",
+        "zenplay-03",
+        "zenplay-04",
+        "zenplay-05",
+        "zenplay-06",
+        "zenplay-07",
+        "zenplay-08",
+        "zenplay-09",
+        "zenplay-10",
+        "zenplay-11",
+        "zenplay-12",
+        "zenplay-13",
+        "zenplay-14",
+        "zenplay-15",
+        "zenplay-16",
+        "zenplay-17"
+      ],
+      "showcase_opportunity": "Game icon mosaic, genuine Mahjong/Sudoku/Classic Solitaire phone captures; Heritage artwork only after approval.",
+      "relationships": [],
+      "uncertainties": [
+        "Live origin could not be opened by web tool.",
+        "Do not imply current local Heritage work is deployed."
+      ],
+      "evidence_refs": [
+        "zenplay-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "ember",
+      "display_name": "Ember",
+      "tier": 1,
+      "aliases": [
+        "tray-xmr"
+      ],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A Windows-first desktop application for transparent, owner-controlled Monero mining, with the Squish character and Living Core workshop.",
+      "purpose_and_audience": "Windows users evaluating an explicit, local mining workflow.",
+      "development_status": "Native owner-machine mining acceptance documented; public beta, licensing, distribution and release hardening remain open. No GitHub releases found.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Tauri 2",
+        "Rust",
+        "React",
+        "TypeScript",
+        "Vite",
+        "XMRig integration"
+      ],
+      "website": null,
+      "public_source_repositories": [
+        "https://github.com/uxillary/tray-xmr"
+      ],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/tray-xmr#readme"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Strong: approved Amberlit Foundry scene and validated Squish clips; broader concept sheets unapproved.",
+      "available_asset_ids": [
+        "ember-01",
+        "ember-02",
+        "ember-03",
+        "ember-04",
+        "ember-05",
+        "ember-06",
+        "ember-07",
+        "ember-08",
+        "ember-09",
+        "ember-10",
+        "ember-11",
+        "ember-12"
+      ],
+      "showcase_opportunity": "Accepted 320×144 room and 32×32 Squish clips; static fallback first, bounded optional animation later.",
+      "relationships": [],
+      "uncertainties": [
+        "No current public product website or downloadable release confirmed.",
+        "Historical screenshots do not show all current UI."
+      ],
+      "evidence_refs": [
+        "ember-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "aiide-elma",
+      "display_name": "AIIDE / Elma",
+      "tier": 1,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "An early Windows-first local AI development companion with Elma, repository-aware chat and reviewed code changes.",
+      "purpose_and_audience": "Developers experimenting with local AI and controlled repository assistance.",
+      "development_status": "Developer preview requiring a toolchain and local model; no standalone end-user release or GitHub releases found.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Tauri 2",
+        "Rust",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Ollama"
+      ],
+      "website": null,
+      "public_source_repositories": [
+        "https://github.com/uxillary/AIIDE",
+        "https://github.com/uxillary/aiide-sandbox"
+      ],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/AIIDE#readme"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Distinct authentic green Elma identity, runtime strips, GIFs and editable Aseprite sources.",
+      "available_asset_ids": [
+        "aiide-elma-01",
+        "aiide-elma-02",
+        "aiide-elma-03",
+        "aiide-elma-04",
+        "aiide-elma-05",
+        "aiide-elma-06",
+        "aiide-elma-07"
+      ],
+      "showcase_opportunity": "Faithful small pixel Elma with optional idle/working states beside genuine app imagery.",
+      "relationships": [
+        "aiide-sandbox is an experimental companion, not a second collection entry."
+      ],
+      "uncertainties": [
+        "README places image generation on a separate branch, while main imports image-state artwork; capability claims need reconciliation.",
+        "Brand boards include non-runtime concepts; current animation use does not approve every board."
+      ],
+      "evidence_refs": [
+        "aiide-elma-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "maintenance-goblin",
+      "display_name": "Maintenance Goblin",
+      "tier": 1,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A Windows utility that explains and runs built-in maintenance tools with conservative defaults.",
+      "purpose_and_audience": "Windows 10/11 users who want clear maintenance tasks and outcomes.",
+      "development_status": "GitHub v0.2.0 release is published (23 August 2026); local source includes later dashboard, history and diagnostics work.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Python",
+        "Windows native tools",
+        "PyInstaller",
+        "desktop GUI"
+      ],
+      "website": "https://uxillary.github.io/maintenance-goblin/",
+      "public_source_repositories": [
+        "https://github.com/uxillary/maintenance-goblin"
+      ],
+      "download_or_release_destination": "https://github.com/uxillary/maintenance-goblin/releases/latest",
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/maintenance-goblin#readme"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Recognisable Goblin app icon; only two native screenshot files, no large separate mascot source found.",
+      "available_asset_ids": [
+        "maintenance-goblin-01",
+        "maintenance-goblin-02",
+        "maintenance-goblin-03",
+        "maintenance-goblin-04",
+        "maintenance-goblin-05"
+      ],
+      "showcase_opportunity": "Goblin identity and readable native dashboard; obtain a larger transparent mascot source in P02.",
+      "relationships": [],
+      "uncertainties": [
+        "Do not present every current local feature as present in v0.2.0."
+      ],
+      "evidence_refs": [
+        "maintenance-goblin-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "clipsift",
+      "display_name": "ClipSift",
+      "tier": 1,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A local CCTV review aid that samples video frames and uses Gemma to sort clips into a human review queue.",
+      "purpose_and_audience": "People reviewing their own CCTV recordings locally.",
+      "development_status": "v0.1.0 Alpha GitHub prerelease (13 September 2026); Windows portable ZIP linked by current README.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "CUDA",
+        "Gemma 3 4B",
+        "PyInstaller"
+      ],
+      "website": "https://uxillary.github.io/clipsift/",
+      "public_source_repositories": [
+        "https://github.com/uxillary/clipsift"
+      ],
+      "download_or_release_destination": "https://github.com/uxillary/clipsift#download",
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/clipsift#readme"
+      ],
+      "demonstrations": [
+        "https://www.youtube.com/watch?v=yNnWoigpHvA"
+      ],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Coherent teal symbol, current GUI screenshot and existing walkthrough thumbnail.",
+      "available_asset_ids": [
+        "clipsift-01",
+        "clipsift-02",
+        "clipsift-03",
+        "clipsift-04"
+      ],
+      "showcase_opportunity": "Teal product capsule, readable GUI detail, opt-in published walkthrough; keep CCTV evidence out of public crops.",
+      "relationships": [],
+      "uncertainties": [
+        "README download destination verified as text; multi-gigabyte ZIP not downloaded or tested.",
+        "Footage, people and local paths need per-image public reuse review."
+      ],
+      "evidence_refs": [
+        "clipsift-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "infinite-curios",
+      "display_name": "404cache / Infinite Curios",
+      "tier": 2,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A personal digital workshop with browser tools, project notes and writing.",
+      "purpose_and_audience": "Developers, creators and readers exploring practical tools and build notes.",
+      "development_status": "Documented public site; local Next.js source is actively maintained. Repository is private.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "MDX",
+        "Contentlayer"
+      ],
+      "website": "https://infinite-curios.pages.dev",
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Existing blue infinity-like mark; Infinite Curios wordmark and 404cache site naming coexist.",
+      "available_asset_ids": [
+        "infinite-curios-01",
+        "infinite-curios-02",
+        "infinite-curios-03",
+        "infinite-curios-04"
+      ],
+      "showcase_opportunity": "Existing mark and curated editorial/tool capture; avoid stale GIF as lead artwork.",
+      "relationships": [
+        "Distinct from the Virtual Stock Market project despite 404cache naming."
+      ],
+      "uncertainties": [
+        "Final public name and legacy wordmark treatment require owner decision."
+      ],
+      "evidence_refs": [
+        "infinite-curios-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "hex-labs",
+      "display_name": "Hex Labs / Hex2",
+      "tier": 2,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "Approved grouped entry covering Hex Labs practical tools/learning and the separate HEX colour-reference project.",
+      "purpose_and_audience": "Tool users and learners; HEX specifically teaches hexadecimal colour.",
+      "development_status": "Hex Labs has a documented production origin. HEX has 32 curated specimens and passed pre-launch hardening; domain and owner visual review remain outstanding.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "static browser tools"
+      ],
+      "website": "https://hex-labs.pages.dev",
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Hex Labs has a purple/blue hexagonal identity; HEX has a separate editorial colour-specimen system.",
+      "available_asset_ids": [
+        "hex-labs-01",
+        "hex-labs-02",
+        "hex-labs-03",
+        "hex-labs-04",
+        "hex-labs-05"
+      ],
+      "showcase_opportunity": "Hex Labs identity and current tools capture; show HEX as a clearly labelled related work until grouping is settled.",
+      "relationships": [],
+      "uncertainties": [
+        "Repositories are distinct products; do not present one as a confirmed replacement of the other.",
+        "HEX has no configured production origin."
+      ],
+      "evidence_refs": [
+        "hex-labs-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "font-size-tweak-free",
+      "display_name": "Font Size Tweak Free",
+      "tier": 2,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A free portable utility for adjusting supported classic Windows font metrics with sample preview and restore controls.",
+      "purpose_and_audience": "Windows users seeking a free, focused readability utility.",
+      "development_status": "v1.1.0 release published 26 August 2026; current website opened successfully during discovery.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Python",
+        "Tkinter",
+        "Windows registry",
+        "PyInstaller"
+      ],
+      "website": "https://uxillary.github.io/font-size-tweak/",
+      "public_source_repositories": [
+        "https://github.com/uxillary/font-size-tweak"
+      ],
+      "download_or_release_destination": "https://github.com/uxillary/font-size-tweak/releases/latest",
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/font-size-tweak#readme"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Established blue four-pane identity and transparent wordmark; separate from Pro orbital rebrand.",
+      "available_asset_ids": [
+        "font-size-tweak-free-01",
+        "font-size-tweak-free-02",
+        "font-size-tweak-free-03",
+        "font-size-tweak-free-04",
+        "font-size-tweak-free-05"
+      ],
+      "showcase_opportunity": "Clean Free identity and true 568×678 UI capture; pair with Pro through related-edition links.",
+      "relationships": [
+        "font-size-tweak-pro"
+      ],
+      "uncertainties": [
+        "Legacy 557×911 v1 screenshot should not lead current edition."
+      ],
+      "evidence_refs": [
+        "font-size-tweak-free-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "automated",
+      "display_name": "Automated",
+      "tier": 2,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A GitHub-powered metrics dashboard and automation collection, including the project preview capture pipeline.",
+      "purpose_and_audience": "Owner and visitors tracking project and creator activity.",
+      "development_status": "Public GitHub Pages dashboard and scheduled workflows; M09 dashboard preview exists locally with uncommitted work preserved.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Node.js",
+        "GitHub Actions",
+        "GitHub Pages",
+        "Playwright",
+        "Sharp",
+        "Python"
+      ],
+      "website": "https://uxillary.github.io/automated/",
+      "public_source_repositories": [
+        "https://github.com/uxillary/automated"
+      ],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/automated#readme"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Current dashboard plus richer local development preview; distinguish their deployment states.",
+      "available_asset_ids": [
+        "automated-01",
+        "automated-02"
+      ],
+      "showcase_opportunity": "A real dashboard capture, with decorative metrics taken only from genuine dated evidence.",
+      "relationships": [
+        "Supplies approved website captures to adamj.link; YouTube Channel Tracker is a related existing surface, not an extra approved entry."
+      ],
+      "uncertainties": [],
+      "evidence_refs": [
+        "automated-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "get-optimized",
+      "display_name": "Get Optimized",
+      "tier": 2,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A practical SEO book by A J Charles and its learning-resource website.",
+      "purpose_and_audience": "Students, developers, businesses, designers and content creators learning SEO.",
+      "development_status": "README identifies a published book; source config links to Amazon UK. Companion website is actively developed; current retailer availability not checked.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "Tailwind CSS",
+        "static content"
+      ],
+      "website": "https://get-optimized.pages.dev",
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": "https://www.amazon.co.uk/dp/B0F9B2MN62",
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Recognisable dark/pink book cover, 544×874 mockup and website tokens; exploration images not approved.",
+      "available_asset_ids": [
+        "get-optimized-01",
+        "get-optimized-02",
+        "get-optimized-03",
+        "get-optimized-04"
+      ],
+      "showcase_opportunity": "Authentic cover-led capsule and separate learning-site capture.",
+      "relationships": [],
+      "uncertainties": [
+        "No approved online sample configured; ISBN, publication year and confirmed formats remain null in source."
+      ],
+      "evidence_refs": [
+        "get-optimized-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "virtual-stock-market",
+      "display_name": "Virtual Stock Market",
+      "tier": 2,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A browser stock-market game with a playful economy, local progress and recovered-software minigames.",
+      "purpose_and_audience": "Players interested in a fictional trading and collecting game.",
+      "development_status": "Private React/Vite source maps to local folder 404cache; public preview capture exists. Broader Digital World direction must not replace approved entry automatically.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "localStorage"
+      ],
+      "website": "https://404cache.pages.dev",
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Rich market/collection illustration library; generated concepts lack blanket approval.",
+      "available_asset_ids": [
+        "virtual-stock-market-01",
+        "virtual-stock-market-02"
+      ],
+      "showcase_opportunity": "Current market screenshot plus selected, owner-approved market illustration.",
+      "relationships": [
+        "Local folder 404cache belongs here, not to Infinite Curios."
+      ],
+      "uncertainties": [
+        "Confirm current public name as product evolves; no real investment or financial-result claims."
+      ],
+      "evidence_refs": [
+        "virtual-stock-market-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "synthtax",
+      "display_name": "Synthtax",
+      "tier": 2,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A code-first music mix engine using text commands/YAML and Python audio rendering.",
+      "purpose_and_audience": "Creators experimenting with programmable sample-based music mixing.",
+      "development_status": "Source prototype; no GitHub releases or public hosted product URL confirmed.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Python",
+        "pydub",
+        "FFmpeg",
+        "YAML"
+      ],
+      "website": null,
+      "public_source_repositories": [
+        "https://github.com/uxillary/synthtax"
+      ],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/synthtax#readme"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Existing raster wordmark and portfolio GUI screenshot; no complete capsule family.",
+      "available_asset_ids": [
+        "synthtax-01",
+        "synthtax-02"
+      ],
+      "showcase_opportunity": "Wordmark, actual mix interface and authored recipe excerpt; no unreleased music playback.",
+      "relationships": [],
+      "uncertainties": [
+        "Current screenshot age and exact frontend stack need P02 recapture verification."
+      ],
+      "evidence_refs": [
+        "synthtax-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "gregg-ai",
+      "display_name": "Gregg AI",
+      "tier": 2,
+      "aliases": [
+        "Gregg 2.0"
+      ],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "Local voice experimentation and a desktop recording studio with calibration, review and non-destructive trimming.",
+      "purpose_and_audience": "Owner-led voice research and recording workflow.",
+      "development_status": "Current Gregg 2.0 research/studio development; owner listening and combined studio visual acceptance remain open. No production voice-quality or commercial readiness claim.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Python",
+        "Qwen3-TTS",
+        "PyTorch",
+        "local desktop studio"
+      ],
+      "website": null,
+      "public_source_repositories": [
+        "https://github.com/uxillary/greg-ai"
+      ],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [
+        "https://github.com/uxillary/greg-ai#readme"
+      ],
+      "demonstrations": [],
+      "repository_visibility": "public",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Functional dark recording studio with small instructional SVGs; no approved standalone brand pack.",
+      "available_asset_ids": [
+        "gregg-ai-01"
+      ],
+      "showcase_opportunity": "Only a privacy-reviewed studio interface still; no private voice, transcripts or model output in library.",
+      "relationships": [],
+      "uncertainties": [
+        "Repository has no root LICENSE despite historical MIT claim; recording/text rights remain unresolved."
+      ],
+      "evidence_refs": [
+        "gregg-ai-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "pure-scottish",
+      "display_name": "Pure Scottish",
+      "tier": 3,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "An illustrated, humorous Scots vocabulary and Scottish slang book in development.",
+      "purpose_and_audience": "Scottish readers, diaspora, tourists and people curious about Scottish language and humour.",
+      "development_status": "Creative publishing work in progress; Canva exports and newer owner-review production batches exist. No publication established.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Canva authoring",
+        "PNG/PDF exports",
+        "print/KDP planning"
+      ],
+      "website": null,
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Expressive square typographic pages; final cover/title and rights decisions remain open.",
+      "available_asset_ids": [
+        "pure-scottish-01",
+        "pure-scottish-02",
+        "pure-scottish-03"
+      ],
+      "showcase_opportunity": "After explicit approval, a safe cover or selected illustration; unfinished pages stay private.",
+      "relationships": [],
+      "uncertainties": [
+        "Canva exports do not prove font/element commercial or public reuse rights.",
+        "No approved public book cover or purchase link confirmed."
+      ],
+      "evidence_refs": [
+        "pure-scottish-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "utility-platform",
+      "display_name": "Utility Platform",
+      "tier": 3,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A static-first collection of practical tools, fixes, diagnostics and generators under a working name.",
+      "purpose_and_audience": "People seeking clear browser tools and guided fixes.",
+      "development_status": "Remote source implements an Astro scaffold and selected tool families; public name/domain undecided, no public launch confirmed.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Astro",
+        "React",
+        "TypeScript",
+        "static browser utilities"
+      ],
+      "website": null,
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Working title and provisional favicon only; no approved brand/media pack.",
+      "available_asset_ids": [
+        "utility-platform-missing"
+      ],
+      "showcase_opportunity": "Later use a genuine safe tool result or purposeful typographic treatment after naming approval.",
+      "relationships": [
+        "Desktop product discovery includes Font Size Tweak; this does not merge the products."
+      ],
+      "uncertainties": [
+        "No public origin configured; noindex/draft states remain meaningful."
+      ],
+      "evidence_refs": [
+        "utility-platform-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "offline-knowledge-usb",
+      "display_name": "Offline Knowledge USB",
+      "tier": 3,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "An offline-first knowledge and utility platform, currently prioritising a portable Windows MVP.",
+      "purpose_and_audience": "Ordinary offline use and preparedness; compatible Windows computers/removable storage.",
+      "development_status": "Remote source is substantially newer than local OfflineOracle placeholder: portable proof accepted within scope; shell, offline search and checklist implemented, current content/physical USB acceptance still open. Bootable Linux track deferred.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Electron",
+        "React",
+        "TypeScript",
+        "esbuild",
+        "Debian Live research"
+      ],
+      "website": null,
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Graphite/copper shell documented remotely; no image assets or cleared review screenshots found.",
+      "available_asset_ids": [
+        "offline-knowledge-usb-missing"
+      ],
+      "showcase_opportunity": "Future authentic portable-shell capture; avoid depicting a complete bootable appliance.",
+      "relationships": [],
+      "uncertainties": [
+        "Local OfflineOracle folder has no Git remote and is not an authoritative current checkout.",
+        "Final public name, content rights and complete MVP readiness unresolved."
+      ],
+      "evidence_refs": [
+        "offline-knowledge-usb-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "tease",
+      "display_name": "tease",
+      "tier": 3,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A local-first publishing workspace with draft variations, destination plans and creator-confirmed manual outcomes.",
+      "purpose_and_audience": "Adult content creators organising their publishing workflow.",
+      "development_status": "Private development app; planning times are browser-local intentions. No authentication, payments, automatic publishing or media upload.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "IndexedDB"
+      ],
+      "website": null,
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Working professional/mischievous brand guide with hot-pink accent; inspiration images are not approved mascot assets.",
+      "available_asset_ids": [
+        "tease-missing"
+      ],
+      "showcase_opportunity": "A later synthetic-content UI capture and restrained brand treatment; no private creator media.",
+      "relationships": [],
+      "uncertainties": [
+        "Public display name/capitalisation and safe imagery need owner choice.",
+        "No hosted product or approved finished logo confirmed."
+      ],
+      "evidence_refs": [
+        "tease-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "hex-colour-book",
+      "display_name": "Hex Colour Book",
+      "tier": 3,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "A visual publishing concept exploring hexadecimal colour through design and reference.",
+      "purpose_and_audience": "Intended audience not established beyond the existing concept description.",
+      "development_status": "Existing adamj.link build queue records it as an idea; no dedicated repository, manuscript or cover located. No release claim.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Not established"
+      ],
+      "website": null,
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "not located",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "Missing dedicated media.",
+      "available_asset_ids": [
+        "hex-colour-book-missing"
+      ],
+      "showcase_opportunity": "Defer bespoke book imagery until authentic source is located or separately commissioned.",
+      "relationships": [
+        "Possible relation to HEX colour reference is unverified; keep separate."
+      ],
+      "uncertainties": [
+        "Owner must identify source location and clarify relation to HEX."
+      ],
+      "evidence_refs": [
+        "scripts/main.js: UPCOMING_PROJECTS Hex Colour Book"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    },
+    {
+      "id": "ep-series",
+      "display_name": "EP_01 / EP_02 / EP_03",
+      "tier": 3,
+      "aliases": [],
+      "collection_approval": "Owner-approved P00 collection",
+      "description": "Three related music projects collected in one repository.",
+      "purpose_and_audience": "Creative music project; public audience and release strategy not established.",
+      "development_status": "EP_01 repository README confirms nested EP_01, EP_02 and EP_03 folders. Work remains private; no released recordings or artwork verified.",
+      "release_status_verified_as_of": "2026-12-10",
+      "technologies": [
+        "Audio production; exact DAW not established"
+      ],
+      "website": null,
+      "public_source_repositories": [],
+      "download_or_release_destination": null,
+      "product_or_purchase_destination": null,
+      "documentation": [],
+      "demonstrations": [],
+      "repository_visibility": "private; details withheld",
+      "local_repository_location": "See ignored owner discovery record; no absolute source paths in public inventory",
+      "branding_maturity": "No visual cover or approved identity located in the scoped collection.",
+      "available_asset_ids": [
+        "ep-series-missing"
+      ],
+      "showcase_opportunity": "Owner-selected cover artwork only; unreleased recordings remain excluded.",
+      "relationships": [],
+      "uncertainties": [
+        "Release names, artist identity, cover artwork and external destinations need owner input."
+      ],
+      "evidence_refs": [
+        "ep-series-source"
+      ],
+      "confidence": "confirmed from source documentation; publication and live availability qualifications retained",
+      "publishable_metadata": false
+    }
+  ]
+}
