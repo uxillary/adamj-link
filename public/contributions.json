@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-09T09:38:32.626Z",
+  "generatedAt": "2026-12-10T02:23:14.065Z",
   "items": [
+    {
+      "id": "29634731557",
+      "repo": "greg-ai",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/greg-ai/commit/90634610cc7d6e6004b4c6f8136f346b50eae6b2",
+      "shortRef": "9063461",
+      "timeAgo": "20 hours ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Ai voice model training for \"Greg\" Scottish AI",
+        "language": "Python",
+        "stars": 2
+      },
+      "commitMeta": {
+        "additions": 1675,
+        "deletions": 202,
+        "filesChanged": 39
+      }
+    },
+    {
+      "id": "29632708486",
+      "repo": "tray-xmr",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/tray-xmr/commit/b18efa8cf8e3d6985ef11468b760e738181f478f",
+      "shortRef": "b18efa8",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
+        "language": "Rust",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 138,
+        "deletions": 41,
+        "filesChanged": 26
+      }
+    },
     {
       "id": "29588758299",
       "repo": "zenplay",
@@ -8,7 +48,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/223ed529ef59fca3e34fa39d3c0100860cf4e015",
       "shortRef": "223ed52",
-      "timeAgo": "3 hours ago",
+      "timeAgo": "20 hours ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -48,7 +88,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/greg-ai/commit/acf43b7a7df7a48dfa32fdef45aa9988c81aa2e1",
       "shortRef": "acf43b7",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Ai voice model training for \"Greg\" Scottish AI",
@@ -68,7 +108,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/06e8c54a604d9c9942974e4977481da690983749",
       "shortRef": "06e8c54",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -88,7 +128,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/a60259cafaa7161f25d1068865e0903586076f9e",
       "shortRef": "a60259c",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
@@ -139,46 +179,6 @@
         "additions": 1414,
         "deletions": 121,
         "filesChanged": 36
-      }
-    },
-    {
-      "id": "29374835183",
-      "repo": "tray-xmr",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/2da4f5fec0001202c9c5300d8b333d2b92a11c8c",
-      "shortRef": "2da4f5f",
-      "timeAgo": "3 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 891,
-        "deletions": 121,
-        "filesChanged": 14
-      }
-    },
-    {
-      "id": "29347541101",
-      "repo": "font-size-tweak",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/font-size-tweak/commit/6cc0bc6bd83938ca7967063f9e53896f31ddc62a",
-      "shortRef": "6cc0bc6",
-      "timeAgo": "3 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
-        "language": "HTML",
-        "stars": 11
-      },
-      "commitMeta": {
-        "additions": 959,
-        "deletions": 16,
-        "filesChanged": 21
       }
     }
   ]
