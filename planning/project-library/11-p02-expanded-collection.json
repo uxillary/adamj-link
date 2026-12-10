@@ -13,7 +13,7 @@
   "revision": "r03",
   "latest_requested_variant_count": 2,
   "refined_cover_count": 6,
-  "current_accepted_direction_count": 5,
+  "current_accepted_direction_count": 20,
   "compositions": [
     {
       "project_id": "font-size-tweak-pro",
@@ -198,7 +198,7 @@
       "display_name": "Ember",
       "tier": 1,
       "concept": "A little living fire \u2014 the accepted Foundry scene with a stronger industrial sans title",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "authentic-art",
       "ingredient_refs": [
@@ -539,7 +539,7 @@
       "display_name": "404cache / Infinite Curios",
       "tier": 2,
       "concept": "The curious archive \u2014 blue identity floating above a layered editorial archive",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "authentic-art",
       "ingredient_refs": [
@@ -614,7 +614,7 @@
       "display_name": "Hex Labs / Hex2",
       "tier": 2,
       "concept": "Carbon / signal \u2014 woven graphite, machined hex edges and the authentic indigo-blue Hex Labs identity",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "authentic-art",
       "ingredient_refs": [
@@ -711,7 +711,7 @@
       "display_name": "Font Size Tweak Free",
       "tier": 2,
       "concept": "Clear and straightforward \u2014 the authentic Free identity in an airy blue-green typographic space",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "authentic-art",
       "ingredient_refs": [
@@ -787,7 +787,7 @@
       "display_name": "Automated",
       "tier": 2,
       "concept": "Signals over time \u2014 a clean automation map with flowing violet connections",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -864,7 +864,7 @@
       "display_name": "Get Optimized",
       "tier": 2,
       "concept": "Search in neon \u2014 source-site Space Grotesk, navy/cyan/pink and the authentic book",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "authentic-art",
       "ingredient_refs": [
@@ -946,7 +946,7 @@
       "display_name": "Virtual Stock Market",
       "tier": 2,
       "concept": "After-hours exchange \u2014 Orbitron, phosphor cyan and a restrained cyberpunk terminal",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1036,7 +1036,7 @@
       "display_name": "Synthtax",
       "tier": 2,
       "concept": "A mix in code \u2014 typographic rhythm and stacked audio-like geometry",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1108,7 +1108,7 @@
       "display_name": "Gregg AI",
       "tier": 2,
       "concept": "The recording room \u2014 quiet studio light and an abstract voice field",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1185,7 +1185,7 @@
       "display_name": "Pure Scottish",
       "tier": 3,
       "concept": "Pure personality \u2014 authentic League Spartan, turquoise and the playful repeated-word rhythm of the source book",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1263,7 +1263,7 @@
       "display_name": "Utility Platform",
       "tier": 3,
       "concept": "The practical toolkit \u2014 tactile modules on a clean orange workbench",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1334,7 +1334,7 @@
       "display_name": "Offline Knowledge USB",
       "tier": 3,
       "concept": "A pocket of knowledge \u2014 an abstract portable archive in graphite and copper",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1405,7 +1405,7 @@
       "display_name": "tease",
       "tier": 3,
       "concept": "A knowing kiss \u2014 full hot-pink kiss lips, a tilted emoji-like silhouette and charcoal negative space",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1483,7 +1483,7 @@
       "display_name": "Hex Colour Book",
       "tier": 3,
       "concept": "Colour as an object \u2014 an editorial specimen with bold title typography",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1548,7 +1548,7 @@
       "display_name": "EP_01 / EP_02 / EP_03",
       "tier": 3,
       "concept": "Three connected atmospheres \u2014 an abstract music-series triptych",
-      "approval_state": "owner-visual-review-pending",
+      "approval_state": "owner-direction-accepted",
       "publication_authorised": false,
       "composition_mode": "typography-abstract",
       "ingredient_refs": [
@@ -1614,5 +1614,7 @@
       "official_new_branding": false,
       "no_new_ai_artwork": true
     }
-  ]
+  ],
+  "collection_direction_acceptance": "P03 owner brief: all 20 existing bespoke capsule covers visually accepted; preserve designs",
+  "acceptance_as_of": "2026-12-10"
 }

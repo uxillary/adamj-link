@@ -1,4 +1,4 @@
-# Project Library — discovery and capsule art
+# Project Library — discovery, capsule art and design prototype
 
 10 December 2026 · `redesign/project-library` · baseline `0a1baf7e9a` (local `main`, equal to the existing local `origin/main` tracking ref at start).
 
@@ -64,3 +64,19 @@ The new comparison image is `.local/project-library/p02/collection-extension/com
 Other work changed Font Size Tweak Pro, ZenPlay and Pure Scottish during discovery. P01 made no writes in those repositories. Their original/final states are recorded separately; no reset or restoration was attempted. The Pro historical media now resolve through the preserved four-pane archive, approved orbital sources are pinned remotely, and the Sudoku review image was refreshed to the newer local ZP05B capture. ZenPlay's latest Sudoku/Word Search work still awaits owner visual acceptance. Recheck source deltas when beginning P02 rather than assuming this inventory freezes other active projects.
 
 Latest cover variants: [R03 — carbon-fibre Hex Labs and kiss-mouth tease](14-p02-carbon-and-kiss-variants.md). Refresh the local gallery to see them; previous R02 art is linked beside the new covers.
+
+## Current milestone — P03
+
+All twenty P02 cover directions are now visually accepted. The [P03 high-fidelity prototype and validation report](15-p03-design-prototype.md) is ready for owner visual review at http://127.0.0.1:43804/. Self-contained files and full-page desktop/tablet/mobile captures are in `.local/project-library/p03/`. The [proposed public asset set](16-p03-proposed-assets.json) is planning only. Earlier review-state statements above are historical; cover originals and source holds remain preserved, and publication is not authorised. Production website files remain unchanged.
+
+## Current review — P03.1 alongside P03
+
+The owner accepts the P03 overall direction and wants to compare a focused refinement before choosing. [P03.1 delivery and evidence](17-p031-visual-refinement.md) preserves the original prototype as A and adds B separately. Open http://127.0.0.1:43805/compare.html for complete-page desktop/tablet/mobile comparisons and both working versions. Production integration remains unauthorised.
+
+## Selected design — option B
+
+The owner selected **B — refined P03.1** on 10 December 2026. The active local design is http://127.0.0.1:43805/. The original P03 files and screenshots are archived unchanged at `.local/project-library/archive/p03-original/`; view them through http://127.0.0.1:43805/archive/original/. The comparison page now serves as design history. [Selection and archive details](17-p031-visual-refinement.md#owner-selection).
+
+## Current milestone — P04 owner review
+
+The unified-design-system amendment is implemented locally on `redesign/project-library`. [P04 integration and verification](18-p04-shared-design-system.md) describes the shared tokens/components, static catalogue, approved public derivatives and regression checks. Review the integrated site at http://127.0.0.1:43807/projects. The [shared design-system document](../../docs/design-system.md) covers conventions and future homepage integration. Earlier “unchanged production files” statements above describe their historical milestones. The homepage remains unchanged; nothing has been committed or published. **Owner acceptance is required before P05.**

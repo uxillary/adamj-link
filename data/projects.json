@@ -1,0 +1,914 @@
+{
+  "schemaVersion": 1,
+  "reviewedAt": "2026-12-10",
+  "projects": [
+    {
+      "id": "font-size-tweak-pro",
+      "name": "Font Size Tweak Pro",
+      "tier": 1,
+      "category": "Tools",
+      "status": "Commercial edition",
+      "line": "Your Windows. A clearer view.",
+      "description": "Fine-tune classic Windows text sizes with reversible changes, named presets and a clearer view of everyday work.",
+      "technologies": [
+        "Tauri 2",
+        "Rust",
+        "React",
+        "TypeScript",
+        "Vite"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://fontsizetweak.pro/"
+        },
+        {
+          "label": "Setup guide",
+          "url": "https://fontsizetweak.pro/setup/"
+        }
+      ],
+      "accent": "#9296d8",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/font-size-tweak-pro/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/font-size-tweak-pro/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/font-size-tweak-pro/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Font Size Tweak Pro project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "brand": {
+          "src": "/public/project-library/brand/font-size-tweak-pro.webp",
+          "alt": "Font Size Tweak Pro brand symbol",
+          "width": 78,
+          "height": 78
+        }
+      }
+    },
+    {
+      "id": "zenplay",
+      "name": "ZenPlay",
+      "tier": 1,
+      "category": "Games",
+      "status": "Playable PWA",
+      "line": "A little play. A calmer pace.",
+      "description": "Eight familiar games in a calm, installable collection, with offline play and optional accounts.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "PWA",
+        "optional Supabase"
+      ],
+      "links": [
+        {
+          "label": "Play ZenPlay",
+          "url": "https://playadfree.games"
+        },
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/zenplay"
+        }
+      ],
+      "accent": "#a4ad7f",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/zenplay/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/zenplay/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/zenplay/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "ZenPlay project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "tier": 1,
+      "category": "Tools",
+      "status": "In development",
+      "line": "A small spark. A living workshop.",
+      "description": "A Windows-first Monero mining manager with transparent controls and a character-led workshop starring Squish.",
+      "technologies": [
+        "Tauri 2",
+        "Rust",
+        "React",
+        "TypeScript",
+        "Vite",
+        "XMRig integration"
+      ],
+      "links": [
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/tray-xmr"
+        }
+      ],
+      "accent": "#d9a16d",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/ember/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/ember/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/ember/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Ember project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "character": {
+          "id": "ember",
+          "state": "static",
+          "poster": "/public/project-library/ember/300.webp"
+        }
+      }
+    },
+    {
+      "id": "aiide-elma",
+      "name": "AIIDE / Elma",
+      "tier": 1,
+      "category": "AI & audio",
+      "status": "Developer preview",
+      "line": "Think. Build. Explore.",
+      "description": "A local AI development companion with repository-aware chat and code changes you can review.",
+      "technologies": [
+        "Tauri 2",
+        "Rust",
+        "React",
+        "TypeScript",
+        "Vite",
+        "Ollama"
+      ],
+      "links": [
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/AIIDE"
+        }
+      ],
+      "accent": "#87c89d",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/aiide-elma/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/aiide-elma/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/aiide-elma/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "AIIDE / Elma project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "character": {
+          "id": "aiide-elma",
+          "state": "static",
+          "poster": "/public/project-library/aiide-elma/300.webp"
+        }
+      }
+    },
+    {
+      "id": "maintenance-goblin",
+      "name": "Maintenance Goblin",
+      "tier": 1,
+      "category": "Tools",
+      "status": "Released · v0.2.0",
+      "line": "A useful little troublemaker.",
+      "description": "A Windows helper for built-in maintenance tools, with explained actions and conservative defaults.",
+      "technologies": [
+        "Python",
+        "Windows native tools",
+        "PyInstaller",
+        "desktop GUI"
+      ],
+      "links": [
+        {
+          "label": "View release",
+          "url": "https://github.com/uxillary/maintenance-goblin/releases/latest"
+        },
+        {
+          "label": "Visit website",
+          "url": "https://uxillary.github.io/maintenance-goblin/"
+        },
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/maintenance-goblin"
+        }
+      ],
+      "accent": "#abbc7c",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/maintenance-goblin/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/maintenance-goblin/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/maintenance-goblin/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Maintenance Goblin project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "clipsift",
+      "name": "ClipSift",
+      "tier": 1,
+      "category": "AI & audio",
+      "status": "Alpha · v0.1.0",
+      "line": "Find the moments that matter.",
+      "description": "A local CCTV review aid that samples frames and uses AI to organise clips for human review.",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "CUDA",
+        "Gemma 3 4B",
+        "PyInstaller"
+      ],
+      "links": [
+        {
+          "label": "Alpha release",
+          "url": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0"
+        },
+        {
+          "label": "Visit website",
+          "url": "https://uxillary.github.io/clipsift/"
+        },
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/clipsift"
+        }
+      ],
+      "accent": "#7dbdb6",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/clipsift/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/clipsift/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/clipsift/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "ClipSift project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "brand": {
+          "src": "/public/project-library/brand/clipsift.webp",
+          "alt": "ClipSift brand symbol",
+          "width": 78,
+          "height": 78
+        }
+      }
+    },
+    {
+      "id": "infinite-curios",
+      "name": "404cache / Infinite Curios",
+      "tier": 2,
+      "category": "Web & design",
+      "status": "Website",
+      "line": "A place for the curious.",
+      "description": "A digital workshop for useful browser tools, project notes and unexpected discoveries.",
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "MDX",
+        "Contentlayer"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://infinite-curios.pages.dev"
+        }
+      ],
+      "accent": "#82afd5",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/infinite-curios/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/infinite-curios/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/infinite-curios/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "404cache / Infinite Curios project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "hex-labs",
+      "name": "Hex Labs / Hex2",
+      "tier": 2,
+      "category": "Web & design",
+      "status": "Website / pre-launch",
+      "line": "Build. Understand. Explore.",
+      "description": "Practical browser tools and learning at Hex Labs, alongside the separate HEX colour-reference project.",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "static browser tools"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://hex-labs.pages.dev"
+        }
+      ],
+      "accent": "#9c9ee2",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/hex-labs/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/hex-labs/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/hex-labs/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Hex Labs / Hex2 project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "font-size-tweak-free",
+      "name": "Font Size Tweak Free",
+      "tier": 2,
+      "category": "Tools",
+      "status": "Released · v1.1.0",
+      "line": "A clearer everyday Windows.",
+      "description": "A free portable utility for classic Windows font metrics, with a sample preview and restore controls.",
+      "technologies": [
+        "Python",
+        "Tkinter",
+        "Windows registry",
+        "PyInstaller"
+      ],
+      "links": [
+        {
+          "label": "View release",
+          "url": "https://github.com/uxillary/font-size-tweak/releases/latest"
+        },
+        {
+          "label": "Visit website",
+          "url": "https://uxillary.github.io/font-size-tweak/"
+        },
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/font-size-tweak"
+        }
+      ],
+      "accent": "#79bdb9",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/font-size-tweak-free/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/font-size-tweak-free/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/font-size-tweak-free/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Font Size Tweak Free project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "automated",
+      "name": "Automated",
+      "tier": 2,
+      "category": "Web & design",
+      "status": "Public dashboard",
+      "line": "Useful signals, collected.",
+      "description": "GitHub-powered dashboards and automation for project metrics and website preview captures.",
+      "technologies": [
+        "Node.js",
+        "GitHub Actions",
+        "GitHub Pages",
+        "Playwright",
+        "Sharp",
+        "Python"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://uxillary.github.io/automated/"
+        },
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/automated"
+        }
+      ],
+      "accent": "#aaa2d3",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/automated/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/automated/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/automated/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Automated project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "get-optimized",
+      "name": "Get Optimized",
+      "tier": 2,
+      "category": "Publishing",
+      "status": "Book & website",
+      "line": "Make sense of search.",
+      "description": "A practical SEO book by A J Charles, with a companion learning-resource website.",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "Tailwind CSS",
+        "static content"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://get-optimized.pages.dev"
+        }
+      ],
+      "accent": "#79bfd6",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/get-optimized/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/get-optimized/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/get-optimized/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Get Optimized project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "virtual-stock-market",
+      "name": "Virtual Stock Market",
+      "tier": 2,
+      "category": "Games",
+      "status": "In development",
+      "line": "Trade. Collect. Explore.",
+      "description": "A fictional browser market game with local progress, a playful economy and recovered-software minigames.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "localStorage"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://404cache.pages.dev"
+        }
+      ],
+      "accent": "#7bbfc2",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/virtual-stock-market/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/virtual-stock-market/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/virtual-stock-market/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Virtual Stock Market project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "synthtax",
+      "name": "Synthtax",
+      "tier": 2,
+      "category": "AI & audio",
+      "status": "Prototype",
+      "line": "Compose with code.",
+      "description": "A code-first music mix engine built around text commands, YAML and Python audio rendering.",
+      "technologies": [
+        "Python",
+        "pydub",
+        "FFmpeg",
+        "YAML"
+      ],
+      "links": [
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/synthtax"
+        }
+      ],
+      "accent": "#b49bcc",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/synthtax/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/synthtax/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/synthtax/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Synthtax project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "gregg-ai",
+      "name": "Gregg AI",
+      "tier": 2,
+      "category": "AI & audio",
+      "status": "Research / prototype",
+      "line": "A voice, finding its shape.",
+      "description": "Local voice experiments and a desktop recording studio for calibration, review and non-destructive trimming.",
+      "technologies": [
+        "Python",
+        "Qwen3-TTS",
+        "PyTorch",
+        "local desktop studio"
+      ],
+      "links": [
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/greg-ai"
+        }
+      ],
+      "accent": "#9ab4af",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/gregg-ai/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/gregg-ai/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/gregg-ai/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Gregg AI project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "pure-scottish",
+      "name": "Pure Scottish",
+      "tier": 3,
+      "category": "Publishing",
+      "status": "Book in progress",
+      "line": "Scots words. Big personality.",
+      "description": "An illustrated, humorous collection of Scots vocabulary and Scottish slang, currently in development.",
+      "technologies": [
+        "Canva authoring",
+        "PNG/PDF exports",
+        "print/KDP planning"
+      ],
+      "links": [],
+      "accent": "#73c7ce",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/pure-scottish/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/pure-scottish/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/pure-scottish/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Pure Scottish project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "utility-platform",
+      "name": "Utility Platform",
+      "tier": 3,
+      "category": "Tools",
+      "status": "In development",
+      "line": "Small tools. Useful answers.",
+      "description": "A growing collection of practical browser tools, fixes, diagnostics and generators. Working title.",
+      "technologies": [
+        "Astro",
+        "React",
+        "TypeScript",
+        "static browser utilities"
+      ],
+      "links": [],
+      "accent": "#d9a17f",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/utility-platform/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/utility-platform/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/utility-platform/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Utility Platform project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "offline-knowledge-usb",
+      "name": "Offline Knowledge USB",
+      "tier": 3,
+      "category": "Tools",
+      "status": "Windows MVP",
+      "line": "Useful knowledge. No connection.",
+      "description": "An offline-first knowledge and utility platform, currently focused on a portable Windows MVP.",
+      "technologies": [
+        "Electron",
+        "React",
+        "TypeScript",
+        "esbuild",
+        "Debian Live research"
+      ],
+      "links": [],
+      "accent": "#b7b197",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/offline-knowledge-usb/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/offline-knowledge-usb/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/offline-knowledge-usb/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Offline Knowledge USB project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "tease",
+      "name": "tease",
+      "tier": 3,
+      "category": "Publishing",
+      "status": "In development",
+      "line": "A little creative mischief.",
+      "description": "A local-first publishing workspace for draft variations, destination plans and creator-confirmed outcomes.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "IndexedDB"
+      ],
+      "links": [],
+      "accent": "#db9cba",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/tease/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/tease/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/tease/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "tease project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "hex-colour-book",
+      "name": "Hex Colour Book",
+      "tier": 3,
+      "category": "Publishing",
+      "status": "Concept",
+      "line": "Colour, collected.",
+      "description": "A visual publishing concept exploring hexadecimal colour through design and reference.",
+      "technologies": [],
+      "links": [],
+      "accent": "#8aaae2",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/hex-colour-book/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/hex-colour-book/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/hex-colour-book/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Hex Colour Book project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    },
+    {
+      "id": "ep-series",
+      "name": "EP_01 / EP_02 / EP_03",
+      "tier": 3,
+      "category": "AI & audio",
+      "status": "Work in progress",
+      "line": "Three connected atmospheres.",
+      "description": "EP_01, EP_02 and EP_03: three related music projects collected as one series. Unreleased work in progress.",
+      "technologies": [],
+      "links": [],
+      "accent": "#aaa1cf",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/ep-series/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/ep-series/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/ep-series/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "EP_01 / EP_02 / EP_03 project cover",
+          "fit": "contain"
+        },
+        "motion": null
+      }
+    }
+  ]
+}

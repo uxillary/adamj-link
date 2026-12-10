@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en-GB" class="dark" data-radius="square">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projects — Adam J | adamj.link</title>
+<meta name="description" content="Selected work, shipped tools and projects currently being built by Adam Johnston." />
+<meta name="robots" content="index,follow" />
+<link rel="canonical" href="https://adamj.link/projects" />
+<meta property="og:title" content="Projects — Adam J | adamj.link" />
+<meta property="og:description" content="Selected work, shipped tools and projects currently being built by Adam Johnston." />
+<meta property="og:image" content="https://adamj.link/public/404cache-page.png" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://adamj.link/projects" />
+<meta property="og:site_name" content="adamj.link" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="shortcut icon" href="/public/favicon.ico" sizes="any" />
+<meta name="color-scheme" content="dark light" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0a" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="/scripts/theme.js">
+</script>
+<script src="https://cdn.tailwindcss.com">
+</script>
+<script src="/scripts/tailwind-config.js">
+</script>
+<link rel="stylesheet" href="/styles/main.css?v=p04" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Projects — Adam J","url":"https://adamj.link/projects","isPartOf":{"@type":"WebSite","name":"adamj.link","url":"https://adamj.link/"},"author":{"@type":"Person","name":"Adam Johnston","url":"https://adamj.link/"}}</script>
+<link rel="stylesheet" href="/styles/project-components.css?v=p04">
+<link rel="stylesheet" href="/styles/projects.css?v=p04">
+</head>
+<body class="secondary-page project-library-page selection:bg-brand/30 selection:text-white">
+<a href="#main" class="skip">Skip to content</a>
+{{SITE_HEADER}}
+<main id="main" class="project-library">
+<div id="library">
+<header class="intro">
+<div>
+<p class="eyebrow">The project library <span class="mint-dot" aria-hidden="true">
+</span>
+</p>
+<h1>Things worth exploring.</h1>
+<p>Software, small worlds and creative experiments.<br>Designed with care. Built with a point of view.</p>
+</div>
+<div class="collection-note">
+<span class="mono">A collection by Adam Johnston</span>
+<p>20 projects <b>·</b> 6 flagships <b>·</b> Always curious</p>
+<a href="#workshop">A peek inside the workshop <span aria-hidden="true">↘</span>
+</a>
+</div>
+</header>
+<div class="browse-bar" hidden>
+<div class="filters" role="group" aria-label="Filter projects by category">
+<button type="button" data-filter="All" aria-pressed="true">All projects <span>20</span>
+</button>
+<button type="button" data-filter="Tools" aria-pressed="false">Tools</button>
+<button type="button" data-filter="Games" aria-pressed="false">Games</button>
+<button type="button" data-filter="AI & audio" aria-pressed="false">AI & audio</button>
+<button type="button" data-filter="Web & design" aria-pressed="false">Web & design</button>
+<button type="button" data-filter="Publishing" aria-pressed="false">Publishing</button>
+</div>
+<label class="search">
+<span class="sr-only">Search projects</span>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+<circle cx="10" cy="10" r="6"/>
+<path d="m15 15 5 5"/>
+</svg>
+<input type="search" placeholder="Find a project" autocomplete="off" id="search">
+</label>
+</div>
+<p class="sr-only" id="results" role="status" aria-live="polite">20 projects</p>
+<div class="empty" hidden>
+<h2>No projects found.</h2>
+<p>Try another word or explore the whole collection.</p>
+<button type="button" id="reset">Show all projects</button>
+</div>{{PROJECT_SECTIONS}}<section class="archive">
+<details>
+<summary>
+<span>From the archive</span>
+<span class="mono">4 earlier projects <b aria-hidden="true">＋</b>
+</span>
+</summary>
+<p>Earlier tools and experiments, kept within reach.</p>
+<div class="archive-links">
+<a href="https://github.com/uxillary/build-lore" target="_blank" rel="noopener noreferrer">Build-Lore <span aria-hidden="true">↗</span>
+</a>
+<a href="https://github.com/uxillary/astro-genesis" target="_blank" rel="noopener noreferrer">Astrogenesis <span aria-hidden="true">↗</span>
+</a>
+<a href="https://github.com/uxillary/codex-assist" target="_blank" rel="noopener noreferrer">Codex Assist <span aria-hidden="true">↗</span>
+</a>
+<a href="https://uxillary.github.io/automated/" target="_blank" rel="noopener noreferrer">YouTube Channel Tracker <span aria-hidden="true">↗</span>
+</a>
+</div>
+<a class="archive-more" href="/#projects">More from the workspace →</a>
+</details>
+</section>
+<aside class="closing">
+<h2>Made to be useful.<br>Built to have character.</h2>
+<p>Have something in mind?<br>
+<a href="mailto:mail@adamj.link">Let's talk <span aria-hidden="true">↗</span>
+</a>
+</p>
+</aside>
+</div>{{STATIC_DETAILS}}<article id="project-view" hidden tabindex="-1">
+</article>
+</main>
+<script type="application/json" id="project-data">{{PROJECT_DATA}}</script>
+{{SITE_FOOTER}}
+<script src="/scripts/main.js?v=p04">
+</script>
+<script src="/scripts/project-library.js?v=p04" defer>
+</script>
+</body>
+</html>

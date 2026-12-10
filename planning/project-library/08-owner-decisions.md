@@ -1,5 +1,11 @@
 # Owner decisions and remaining evidence
 
+## P04 unified foundation — current acceptance gate
+
+The owner's 10 December amendment directs local integration of accepted prototype B into the existing website, with reusable design foundations and a shared metadata/media contract. [The P04 record](18-p04-shared-design-system.md) and [design-system document](../../docs/design-system.md) are ready for review. This updates earlier “P04 not authorised/not started” statements, which remain historical records of prior milestones.
+
+Accept or request changes to the integrated library and shared foundations before P05. The homepage has not been redesigned. Selected character hooks remain static, source/prototype art is preserved, and no commit, push, merge or deployment has occurred. Outstanding naming, rights and release decisions remain qualified as in B; local integration does not resolve those publication gates.
+
 The owner authorised recommended flagship preparation, then clarified P02 as bespoke cover art. Six concepts are prepared for visual review; see [the P02 record](09-p02-creative-direction.md). Earlier source decisions below remain relevant where unresolved. Nothing has been automatically published.
 
 ## P02 current review
@@ -64,3 +70,15 @@ No access issue prevents reviewing P01. Missing art, exact public-use approvals 
 The owner requested source-site sans type and technical colour for Get Optimized, terminal/cyberpunk styling for Virtual Stock Market, different Ember typography, a stronger Hex Labs treatment, faithful Pure Scottish branding and a more sensual tease cover. These six local revisions are prepared in [the R02 delivery](13-p02-cover-refinements.md). They await visual review; all original versions are preserved. Existing source holds and the prohibition on website changes, commits, pushes and deployment remain in force. The five unchanged current flagship directions retain their earlier acceptance.
 
 R03 owner direction: incorporate carbon fibre into Hex Labs while retaining its logo, and use kiss-emoji-like lips for tease. [Both local variants are prepared](14-p02-carbon-and-kiss-variants.md). The latest kiss-mouth instruction supersedes the earlier lip-bite request. Previous versions and source holds are preserved; publication remains unauthorised.
+
+## P03 — Full cover acceptance and local prototype
+
+The owner explicitly accepted all twenty existing P02 capsule designs and authorised a standalone high-fidelity local library prototype. Current acceptance records now reflect all twenty directions; publication remains unauthorised. [The P03 prototype](15-p03-design-prototype.md) is ready with inline selection and a separate detail-view comparison. The remaining decision is visual acceptance of the page hierarchy, shelf scale and interaction before P04. No cover redesign or production integration was authorised.
+
+## P03.1 — Preserve A and compare refinement B
+
+The owner likes the P03 prototype as it is and accepts its overall direction, while requesting a focused refinement to compare before choosing. The original A is preserved unchanged. [P03.1 B and the A/B comparison](17-p031-visual-refinement.md) are ready. The remaining decision is A, B or a bounded combination; P04 and public integration remain unauthorised. All twenty approved cover designs and existing source holds remain settled and preserved.
+
+## P03.1 — Final visual choice
+
+10 December 2026: the owner selected **option B — refined P03.1** and requested archiving the original. B is now the active local design; the original P03 prototype, screenshots and records are preserved under `.local/project-library/archive/p03-original/`. Historical comparison evidence remains available. P03/P03.1 visual selection is complete. P04 implementation, production changes, commits, pushes and deployment remain unauthorised.
