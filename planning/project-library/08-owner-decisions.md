@@ -1,6 +1,16 @@
 # Owner decisions and remaining evidence
 
-P01 is prepared for review. These questions do not invalidate confirmed source evidence; they bound what P02 may curate and what later milestones may publish. Nothing has been automatically published.
+The owner authorised recommended flagship preparation, then clarified P02 as bespoke cover art. Six concepts are prepared for visual review; see [the P02 record](09-p02-creative-direction.md). Earlier source decisions below remain relevant where unresolved. Nothing has been automatically published.
+
+## P02 current review
+
+- The owner accepted the six flagship visual directions and requested the other projects. Their artwork is preserved unchanged; publication remains unauthorised.
+- Accept or revise the fourteen new compositions, scale relationships, working-name treatments and provisional secondary lines in [the expanded collection](12-p02-collection-extension.md).
+- Synthtax's legacy wordmark visibly reads “synthax”; the new cover uses the approved Synthtax name in provisional typography while that image remains held.
+- Pro orbital identity and Ember accepted art retain their existing approval. New cover composition approval remains pending.
+- Goblin uses an authentic native-resolution head extraction; a larger original is still missing.
+- Heritage, pending Sudoku/Word Search visuals, Store placeholders, private screenshots, CCTV subjects, book pages, creator material and music remain held.
+- Existing name/grouping decisions below can remain open during this visual review; no additional projects were added.
 
 ## Identity and collection decisions
 
@@ -48,3 +58,9 @@ P01 is prepared for review. These questions do not invalidate confirmed source e
 - Concurrent work changed Font Size Tweak Pro, ZenPlay and Pure Scottish during P01, including a new Pure Scottish commit. P01 made no source writes or Git mutations there. Before/after states and immutable selected-media snapshots are retained; an unchanged-state claim is not made for those three repositories. Recheck source deltas at P02.
 
 No access issue prevents reviewing P01. Missing art, exact public-use approvals and later implementation remain explicit owner decisions.
+
+## R02 — Owner-requested cover refinements
+
+The owner requested source-site sans type and technical colour for Get Optimized, terminal/cyberpunk styling for Virtual Stock Market, different Ember typography, a stronger Hex Labs treatment, faithful Pure Scottish branding and a more sensual tease cover. These six local revisions are prepared in [the R02 delivery](13-p02-cover-refinements.md). They await visual review; all original versions are preserved. Existing source holds and the prohibition on website changes, commits, pushes and deployment remain in force. The five unchanged current flagship directions retain their earlier acceptance.
+
+R03 owner direction: incorporate carbon fibre into Hex Labs while retaining its logo, and use kiss-emoji-like lips for tease. [Both local variants are prepared](14-p02-carbon-and-kiss-variants.md). The latest kiss-mouth instruction supersedes the earlier lip-bite request. Previous versions and source holds are preserved; publication remains unauthorised.

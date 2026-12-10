@@ -1,4 +1,4 @@
-# Project Library — P01 discovery
+# Project Library — discovery and capsule art
 
 10 December 2026 · `redesign/project-library` · baseline `0a1baf7e9a` (local `main`, equal to the existing local `origin/main` tracking ref at start).
 
@@ -53,8 +53,14 @@ The local scan covered relevant artwork/source/output directories and excluded d
 - Offline Knowledge USB's remote Windows MVP is substantially newer than the local OfflineOracle placeholder. The latter is not a current versioned checkout.
 - Automated already has eight successful captures relevant to the approved collection. Capture timestamps can be much older than the manifest timestamp.
 
-P01 discovery outputs are prepared for owner review. Asset/publication approval and all later milestones remain pending.
+P01 discovery informed the owner's authorised P02 work. The refined P02 direction is selective, bespoke cover art. See [P02 creative direction and all 20 concepts](09-p02-creative-direction.md) and the [six-cover manifest](10-p02-capsule-manifest.json).
+
+Open `.local/project-library/p02/capsules/index.html` for the **complete 20-cover gallery**, with realistic thumbnail shelves and full-size previews. The owner accepted the original six flagship directions. Six requested R02 refinements are now shown, including revised Ember typography; all original art is preserved separately. Five unchanged current flagship directions retain acceptance; the remaining current covers await visual review. See [the six cover refinements and comparisons](13-p02-cover-refinements.md). See [the collection extension](12-p02-collection-extension.md) and [complete manifest](11-p02-expanded-collection.json).
+
+The new comparison image is `.local/project-library/p02/collection-extension/comparison-new.jpg`; the original flagship comparison remains at `.local/project-library/p02/capsules/comparison.jpg`. No new AI artwork, production redesign or animation system was made. All full-size art, layers and private provenance remain ignored locally, and held source artwork stays excluded.
 
 ## Concurrent source changes
 
 Other work changed Font Size Tweak Pro, ZenPlay and Pure Scottish during discovery. P01 made no writes in those repositories. Their original/final states are recorded separately; no reset or restoration was attempted. The Pro historical media now resolve through the preserved four-pane archive, approved orbital sources are pinned remotely, and the Sudoku review image was refreshed to the newer local ZP05B capture. ZenPlay's latest Sudoku/Word Search work still awaits owner visual acceptance. Recheck source deltas when beginning P02 rather than assuming this inventory freezes other active projects.
+
+Latest cover variants: [R03 — carbon-fibre Hex Labs and kiss-mouth tease](14-p02-carbon-and-kiss-variants.md). Refresh the local gallery to see them; previous R02 art is linked beside the new covers.
