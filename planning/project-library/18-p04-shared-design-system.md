@@ -1,6 +1,6 @@
 # P04 — Integrated library and shared design foundations
 
-10 December 2026 · `redesign/project-library` · **Implemented locally; awaiting owner acceptance before P05.**
+10 December 2026 · `redesign/project-library` · **OWNER ACCEPTED in the P05 brief.** The implementation evidence below records P04's completed local work; [P05 prototype evidence](19-p05-living-artwork.md) was followed by [owner-accepted local integration](21-p05-accepted-integration.md).
 
 The owner's unified-design-system amendment extends P04 from a page integration to a practical foundation for the future adamj.link redesign. Accepted B / P03.1 supplies the capsule, lighting, hierarchy and detail treatments. This work does not redesign the homepage or publish the website.
 
@@ -47,4 +47,4 @@ The regression subset compares key computed styles and geometry for every DOM el
 
 **76 of 78 pre-existing website files remain byte-identical.** Only `projects/index.html` and `styles/main.css` changed among those files. The homepage, other page HTML, shared scripts, API handlers and existing assets are unchanged. All forty cover hashes pass. `node --check scripts/project-library.js`, `node scripts/build-project-library.mjs --check` and `git diff --check` pass. No dependencies were installed.
 
-This is local implementation verification, not the broader P07 screen-reader, real-device, contrast/zoom or production performance audit. P05 has not started. **Stop here for owner acceptance of P04.** No commit, push, merge or deployment was performed.
+This is local implementation verification, not the broader P07 screen-reader, real-device, contrast/zoom or production performance audit. P04 stopped for owner acceptance, which the owner subsequently gave in the P05 brief. The P04 implementation pass performed no commit, push, merge or deployment.

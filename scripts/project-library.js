@@ -1,17 +1,20 @@
+import {createProjectArtwork} from './project-artwork.js';
+
 (() => {
  const projects=JSON.parse(document.querySelector('#project-data').textContent).projects, byId=new Map(projects.map(p=>[p.id,p]));
  const cards=[...document.querySelectorAll('[data-project]')], panel=document.querySelector('#selection');
  const library=document.querySelector('#library'), view=document.querySelector('#project-view');
+ const artwork=createProjectArtwork({projects,cards,panel,view});
  let selected=null,filter='All',lastCard=null;
  const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  function actions(p){return p.links.map((l,i)=>`<a class="${i?'text-link':'primary-link'}" href="${escape(l.url)}" target="_blank" rel="noopener noreferrer">${escape(l.label)} ↗</a>`).join('')}
  function tech(p,compact=false){return `<div class="tech-list" aria-label="${compact?'Key technologies':'Technologies'}">${(compact?p.technologies.slice(0,4):p.technologies).map(t=>`<span>${escape(t)}</span>`).join('')}</div>`}
- function close(restore=false){panel.hidden=true;cards.forEach(c=>c.setAttribute('aria-expanded','false'));selected=null;if(restore&&lastCard)lastCard.focus({preventScroll:true})}
+ function close(restore=false,keepArtwork=false){panel.hidden=true;cards.forEach(c=>c.setAttribute('aria-expanded','false'));selected=null;if(!keepArtwork)artwork.closeSelection();if(restore&&lastCard)lastCard.focus({preventScroll:true})}
  function select(id,keyboard=false,refresh=false){
   const p=byId.get(id),card=cards.find(c=>c.dataset.project===id);if(!p||!card)return;
   if(selected===id&&!refresh){close(true);return}
   const anchorTop=card.getBoundingClientRect().top;
-  close();lastCard=card;selected=id;
+  close(false,refresh);lastCard=card;selected=id;
   // Insert after the selected visual row, in natural keyboard/reading order.
   const grid=card.parentElement, siblings=[...grid.querySelectorAll(':scope > .project-capsule')].filter(c=>!c.hidden),top=card.getBoundingClientRect().top;
   const row=siblings.filter(c=>Math.abs(c.getBoundingClientRect().top-top)<6);row.at(-1).after(panel);
@@ -21,6 +24,7 @@
   // Keep the invoking cover anchored when the previous panel was above it.
   const delta=card.getBoundingClientRect().top-anchorTop;if(Math.abs(delta)>1)window.scrollBy({top:delta,behavior:'instant'});
   document.querySelector('#selection-announcement').textContent=`${p.name} details opened after this row.`;
+  artwork.select(id);
   if(keyboard){panel.focus({preventScroll:true});const box=panel.getBoundingClientRect();if(box.top<80||box.bottom>innerHeight)panel.scrollIntoView({block:'nearest',behavior:'instant'})}
  }
  cards.forEach(c=>{
@@ -46,6 +50,7 @@
   library.hidden=!!p;view.hidden=!p;
   if(p){view.classList.add('project-detail');view.style.setProperty('--project-accent',p.accent);view.innerHTML=`<a class="back-library" href="#library">← Back to the collection</a><div class="project-full"><img src="${escape(p.media.cover.srcset.at(-1).src)}" width="600" height="900" alt="${escape(p.name)} project cover"><div><p class="eyebrow">${escape(p.category)} / ${p.tier===3?'In the Workshop':'The project library'}</p><h1>${escape(p.name)}</h1><p class="lead">${escape(p.line)}</p><p class="description">${escape(p.description)}</p><p class="state">${escape(p.status)}</p>${tech(p)}<div class="detail-actions">${actions(p)}</div><p class="project-note">${p.links.length?'Explore the documented project destinations above for more about the work.':'This project is still taking shape. A public website, source or download is not yet available.'}</p></div></div>`;document.title=`${p.name} — Adam J | adamj.link`;view.focus({preventScroll:true});window.scrollTo(0,0)}
   else{document.title='Projects — Adam J | adamj.link';if(location.hash==='#library'&&lastCard){lastCard.scrollIntoView({block:'center'});lastCard.focus({preventScroll:true})}}
+  artwork.showView(p||null);
  }
  let layoutWidth=innerWidth;window.addEventListener('hashchange',route);window.addEventListener('resize',()=>{if(innerWidth===layoutWidth)return;layoutWidth=innerWidth;if(selected){const hadFocus=panel.contains(document.activeElement);select(selected,false,true);if(hadFocus)panel.focus({preventScroll:true})}});route();
  document.querySelector('.static-details').hidden=true;

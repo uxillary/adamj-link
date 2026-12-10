@@ -1,10 +1,20 @@
 # Owner decisions and remaining evidence
 
-## P04 unified foundation — current acceptance gate
+## P05.1 — integrated result awaiting acceptance
+
+P05 prototype acceptance is recorded. The latest owner direction approves retained/manual and Random options, and Ember's core correction; P05.1 preserves those exact choices and the existing saved preferences. [Integration verification](22-p051-living-artwork-integration.md) adds per-project enable switches and independent reversal, whole-page, performance and regression evidence. Accept the integrated result before P06. Physical-device backgrounding and broader assistive-technology review remain outstanding; no gallery work or publication has been started.
+
+## P05 living artwork — owner accepted
+
+The owner explicitly accepted the P05 animations on 10 December 2026, requested correction of Ember's misplaced core, and said the options could remain switchable or random. [Accepted integration and correction](21-p05-accepted-integration.md) implements both manual options and a Random mode. Living/Idle remains the initial default, and preferences persist. P04's earlier acceptance also stands. No other projects or the homepage are animated.
+
+Static, Gentle, Living, Expressive and Random are available in the library; Elma also retains Idle/Working/Random choices. Random chooses only approved combinations once per fresh activation. Ember's core now shares the Foundry's original scene coordinates, including the static/failure poster. Tending remains excluded where contact alignment is wrong. Local integration is authorised; commit/push/merge/deployment are not.
+
+## P04 unified foundation — accepted
 
 The owner's 10 December amendment directs local integration of accepted prototype B into the existing website, with reusable design foundations and a shared metadata/media contract. [The P04 record](18-p04-shared-design-system.md) and [design-system document](../../docs/design-system.md) are ready for review. This updates earlier “P04 not authorised/not started” statements, which remain historical records of prior milestones.
 
-Accept or request changes to the integrated library and shared foundations before P05. The homepage has not been redesigned. Selected character hooks remain static, source/prototype art is preserved, and no commit, push, merge or deployment has occurred. Outstanding naming, rights and release decisions remain qualified as in B; local integration does not resolve those publication gates.
+The integrated library and shared foundations are now owner accepted. The homepage has not been redesigned. Full-library character hooks remain static while the private P05 prototypes are reviewed. Outstanding naming, rights and release decisions remain qualified as in B; local integration does not resolve those publication gates.
 
 The owner authorised recommended flagship preparation, then clarified P02 as bespoke cover art. Six concepts are prepared for visual review; see [the P02 record](09-p02-creative-direction.md). Earlier source decisions below remain relevant where unresolved. Nothing has been automatically published.
 

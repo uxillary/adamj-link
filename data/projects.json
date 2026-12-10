@@ -131,15 +131,15 @@
       "accent": "#d9a16d",
       "media": {
         "cover": {
-          "src": "/public/project-library/ember/300.webp",
+          "src": "/public/project-library/ember/300-core-r2.webp",
           "srcset": [
             {
-              "src": "/public/project-library/ember/300.webp",
+              "src": "/public/project-library/ember/300-core-r2.webp",
               "width": 300,
               "height": 450
             },
             {
-              "src": "/public/project-library/ember/600.webp",
+              "src": "/public/project-library/ember/600-core-r2.webp",
               "width": 600,
               "height": 900
             }
@@ -149,11 +149,158 @@
           "alt": "Ember project cover",
           "fit": "contain"
         },
-        "motion": null,
+        "motion": {
+          "version": 1,
+          "approval": "owner-accepted",
+          "canvas": {
+            "width": 600,
+            "height": 900
+          },
+          "layers": [
+            {
+              "id": "01-background",
+              "src": "/public/project-library/ember/motion/01-background.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 288,
+              "sha256": "3344815f6c0e39001169596620e23c93d57b23c79c488778a0d8a1bd313508f1",
+              "effect": null
+            },
+            {
+              "id": "02-foundry",
+              "src": "/public/project-library/ember/motion/02-foundry.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 72410,
+              "sha256": "e1e2cfa0140f932bd5562baba8f21812b610b58ca77567cd17cfca7bbdb939da",
+              "effect": null
+            },
+            {
+              "id": "03-warmth",
+              "src": "/public/project-library/ember/motion/03-warmth-r2.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 78748,
+              "sha256": "0a1743c37ddd5d0f091f0045e705ce2ddc62edac522e0ca670f3ecb486f84d0d",
+              "effect": "light"
+            },
+            {
+              "id": "04-crystal",
+              "src": "/public/project-library/ember/motion/04-crystal-r2.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 1924,
+              "sha256": "86f625a339f7dfda2456319814de6b3b3b358922b5423f016896d747b591d93a",
+              "effect": "light"
+            },
+            {
+              "id": "character-shadow",
+              "src": "/public/project-library/ember/motion/character-shadow.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 16658,
+              "sha256": "788aa1f3bff5d9afa18665af35edd505f8be8d8c369aa2d1136fd9ef8fb929d8",
+              "effect": null
+            },
+            {
+              "id": "character",
+              "kind": "sprite"
+            },
+            {
+              "id": "06-branding",
+              "src": "/public/project-library/ember/motion/06-branding.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 3924,
+              "sha256": "1966bfbc11578258c2b28f0c0771e4b20e95bc036354dcc3e70d3ee1a1c98dd8",
+              "effect": null
+            },
+            {
+              "id": "07-embers",
+              "src": "/public/project-library/ember/motion/07-embers.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 358,
+              "sha256": "a77a607a6d10068149c87bf93d5ee89cf64e468fbbefd10c4e708ddb10bad6d3",
+              "effect": "particles"
+            }
+          ],
+          "character": {
+            "x": 156,
+            "y": 311,
+            "width": 288,
+            "height": 288,
+            "pixelScale": 9,
+            "pivot": [
+              16,
+              32
+            ]
+          },
+          "clips": {
+            "idle": {
+              "src": "/public/project-library/ember/motion/idle.webp",
+              "width": 160,
+              "height": 32,
+              "bytes": 1870,
+              "sha256": "795cf33cadc8e09bb6fbd0bd96b9ab350e531436d991f93c3b9784ef2a435df5",
+              "cellWidth": 32,
+              "cellHeight": 32,
+              "frames": 5,
+              "frameMs": 500,
+              "sequence": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                2,
+                2,
+                1,
+                3,
+                3,
+                2,
+                4,
+                4,
+                3,
+                2,
+                1
+              ]
+            }
+          },
+          "defaultClip": "idle",
+          "treatments": {
+            "gentle": {
+              "lightLow": 1,
+              "lightHigh": 1,
+              "lightMs": 6400,
+              "depthPx": 0,
+              "particlePx": 0,
+              "particleMs": 10000
+            },
+            "living": {
+              "lightLow": 0.92,
+              "lightHigh": 1,
+              "lightMs": 8000,
+              "depthPx": 0,
+              "particlePx": 3,
+              "particleMs": 12000
+            },
+            "expressive": {
+              "lightLow": 0.8,
+              "lightHigh": 1,
+              "lightMs": 6400,
+              "depthPx": 0,
+              "particlePx": 8,
+              "particleMs": 9000
+            }
+          },
+          "enabled": true,
+          "defaultTreatment": "living"
+        },
         "character": {
           "id": "ember",
-          "state": "static",
-          "poster": "/public/project-library/ember/300.webp"
+          "state": "available",
+          "poster": "/public/project-library/ember/300-core-r2.webp"
         }
       }
     },
@@ -200,10 +347,161 @@
           "alt": "AIIDE / Elma project cover",
           "fit": "contain"
         },
-        "motion": null,
+        "motion": {
+          "version": 1,
+          "approval": "owner-accepted",
+          "canvas": {
+            "width": 600,
+            "height": 900
+          },
+          "layers": [
+            {
+              "id": "01-background",
+              "src": "/public/project-library/aiide-elma/motion/01-background.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 274,
+              "sha256": "59b64bd3adff1ca409f8388d1aedca64ea90bf5b58d1f4de066dc46b74518d85",
+              "effect": null
+            },
+            {
+              "id": "02-digital-aperture",
+              "src": "/public/project-library/aiide-elma/motion/02-digital-aperture.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 3612,
+              "sha256": "536477880ee24ba90607f48081a5f8ba3197357fba2f5180d4c294631fc4a7e5",
+              "effect": "depth"
+            },
+            {
+              "id": "03-green-light",
+              "src": "/public/project-library/aiide-elma/motion/03-green-light.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 32108,
+              "sha256": "e2aa42fb14f8f8d488042544b73bfdaf65636d60f2a804249c7149dd09ff091c",
+              "effect": "light"
+            },
+            {
+              "id": "character-shadow",
+              "src": "/public/project-library/aiide-elma/motion/character-shadow.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 17636,
+              "sha256": "5c21b30902e486e87a58228545e3d1fb55406fa8e07b0e659b16a729e3b605f9",
+              "effect": null
+            },
+            {
+              "id": "character",
+              "kind": "sprite"
+            },
+            {
+              "id": "05-focus-details",
+              "src": "/public/project-library/aiide-elma/motion/05-focus-details.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 184,
+              "sha256": "4bf6b55ba9a3185a51e512d9e14830c61b45b0858453306d79071152f798aae5",
+              "effect": null
+            },
+            {
+              "id": "06-branding",
+              "src": "/public/project-library/aiide-elma/motion/06-branding.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 3672,
+              "sha256": "01c335cfd2a58520803ff2321034d6ff81e025b18a646a387ca8a1bbbb8b5729",
+              "effect": null
+            }
+          ],
+          "character": {
+            "x": 106,
+            "y": 294,
+            "width": 400,
+            "height": 400,
+            "pixelScale": 4,
+            "pivot": [
+              50,
+              100
+            ]
+          },
+          "clips": {
+            "idle": {
+              "src": "/public/project-library/aiide-elma/motion/idle.webp",
+              "width": 800,
+              "height": 100,
+              "bytes": 82698,
+              "sha256": "760225eeb93407a7c833b9a56211c81ff71e41e8a82e9c08a644d13bc47ad259",
+              "cellWidth": 100,
+              "cellHeight": 100,
+              "frames": 8,
+              "frameMs": 300,
+              "sequence": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            "working": {
+              "src": "/public/project-library/aiide-elma/motion/working.webp",
+              "width": 800,
+              "height": 100,
+              "bytes": 86836,
+              "sha256": "5668b79f7cf8e7ed7f1c31c14b3c78161a595ead59cdf36703b58cdcfa7f4fdb",
+              "cellWidth": 100,
+              "cellHeight": 100,
+              "frames": 8,
+              "frameMs": 200,
+              "sequence": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          },
+          "defaultClip": "idle",
+          "treatments": {
+            "gentle": {
+              "lightLow": 1,
+              "lightHigh": 1,
+              "lightMs": 6400,
+              "depthPx": 0,
+              "particlePx": 0,
+              "particleMs": 10000
+            },
+            "living": {
+              "lightLow": 0.9,
+              "lightHigh": 1,
+              "lightMs": 6400,
+              "depthPx": 0,
+              "particlePx": 0,
+              "particleMs": 12000
+            },
+            "expressive": {
+              "lightLow": 0.77,
+              "lightHigh": 1,
+              "lightMs": 5600,
+              "depthPx": 3,
+              "particlePx": 0,
+              "particleMs": 9000
+            }
+          },
+          "enabled": true,
+          "defaultTreatment": "living"
+        },
         "character": {
           "id": "aiide-elma",
-          "state": "static",
+          "state": "available",
           "poster": "/public/project-library/aiide-elma/300.webp"
         }
       }
@@ -213,7 +511,7 @@
       "name": "Maintenance Goblin",
       "tier": 1,
       "category": "Tools",
-      "status": "Released · v0.2.0",
+      "status": "Released Â· v0.2.0",
       "line": "A useful little troublemaker.",
       "description": "A Windows helper for built-in maintenance tools, with explained actions and conservative defaults.",
       "technologies": [
@@ -265,7 +563,7 @@
       "name": "ClipSift",
       "tier": 1,
       "category": "AI & audio",
-      "status": "Alpha · v0.1.0",
+      "status": "Alpha Â· v0.1.0",
       "line": "Find the moments that matter.",
       "description": "A local CCTV review aid that samples frames and uses AI to organise clips for human review.",
       "technologies": [
@@ -412,7 +710,7 @@
       "name": "Font Size Tweak Free",
       "tier": 2,
       "category": "Tools",
-      "status": "Released · v1.1.0",
+      "status": "Released Â· v1.1.0",
       "line": "A clearer everyday Windows.",
       "description": "A free portable utility for classic Windows font metrics, with a sample preview and restore controls.",
       "technologies": [

@@ -77,6 +77,14 @@ The owner accepts the P03 overall direction and wants to compare a focused refin
 
 The owner selected **B — refined P03.1** on 10 December 2026. The active local design is http://127.0.0.1:43805/. The original P03 files and screenshots are archived unchanged at `.local/project-library/archive/p03-original/`; view them through http://127.0.0.1:43805/archive/original/. The comparison page now serves as design history. [Selection and archive details](17-p031-visual-refinement.md#owner-selection).
 
-## Current milestone — P04 owner review
+## P04 — owner accepted
 
-The unified-design-system amendment is implemented locally on `redesign/project-library`. [P04 integration and verification](18-p04-shared-design-system.md) describes the shared tokens/components, static catalogue, approved public derivatives and regression checks. Review the integrated site at http://127.0.0.1:43807/projects. The [shared design-system document](../../docs/design-system.md) covers conventions and future homepage integration. Earlier “unchanged production files” statements above describe their historical milestones. The homepage remains unchanged; nothing has been committed or published. **Owner acceptance is required before P05.**
+The owner explicitly accepted the integrated library and shared foundations in the P05 brief. [P04 integration and verification](18-p04-shared-design-system.md) describes the shared tokens/components, static catalogue, approved public derivatives and regression checks. The integrated site remains at http://127.0.0.1:43807/projects. The [shared design-system document](../../docs/design-system.md) covers conventions and future homepage integration. Earlier milestone statements remain historical.
+
+## P05 — accepted and integrated locally
+
+Open **http://127.0.0.1:43807/projects** for the integrated library with accepted Elma/Ember animation, retained settings and Random mode. The owner requested correction of Ember's core; the same registered core is now used in static and animated views. [Acceptance, correction and integration checks](21-p05-accepted-integration.md) describe the final behaviour. The [original prototype report](19-p05-living-artwork.md) retains provenance/performance evidence, and [the shared player contract](../../docs/living-artwork.md) explains reuse. The comparison remains at http://127.0.0.1:43808/ with the corrected Ember art. Original source art is preserved. The homepage is unchanged; P06 has not started. No commit, push, merge or deployment was performed.
+
+## Current milestone — P05.1 integration review
+
+[P05.1 verification and remaining limitations](22-p051-living-artwork-integration.md) is ready for owner acceptance. The same local website link works; approved artwork, native timing, retained/Random options and the core correction are unchanged. Each character can now be disabled independently through `media.motion.enabled` without deleting its configuration or assets. Whole-page, reversal and existing-page checks pass; new transfer/runtime measurements are recorded. **Stop for owner acceptance before P06.**

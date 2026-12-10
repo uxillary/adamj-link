@@ -3,6 +3,7 @@
 import {readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => readFileSync(path.join(root, name), 'utf8').replace(/\r\n/g, '\n');
@@ -28,9 +29,14 @@ if (JSON.stringify([1,2,3].map(t => projects.filter(p => p.tier === t).length)) 
 for (const p of projects) {
   if (!/^[a-z0-9-]+$/.test(p.id) || !/^#[0-9a-f]{6}$/i.test(p.accent)) throw Error(`Invalid project identity: ${p.id}`);
   for (const link of p.links) if (new URL(link.url).protocol !== 'https:') throw Error(`Invalid destination: ${p.id}`);
-  for (const asset of [p.media.cover, ...p.media.cover.srcset, p.media.brand].filter(Boolean)) {
+  const motion = p.media.motion;
+  if (motion && (motion.version !== 1 || motion.approval !== 'owner-accepted')) throw Error(`Unaccepted motion configuration: ${p.id}`);
+  if (motion && (typeof motion.enabled !== 'boolean' || !motion.treatments[motion.defaultTreatment] || !motion.clips[motion.defaultClip])) throw Error(`Invalid motion defaults or enable switch: ${p.id}`);
+  const motionAssets = motion ? [...motion.layers.filter(layer => layer.kind !== 'sprite'), ...Object.values(motion.clips)] : [];
+  for (const asset of [p.media.cover, ...p.media.cover.srcset, p.media.brand, ...motionAssets].filter(Boolean)) {
     if (!asset.src.startsWith('/public/project-library/') || asset.src.includes('..')) throw Error(`Invalid media path: ${p.id}`);
-    readFileSync(path.join(root, asset.src));
+    const bytes = readFileSync(path.join(root, asset.src));
+    if (asset.sha256 && createHash('sha256').update(bytes).digest('hex') !== asset.sha256) throw Error(`Media hash mismatch: ${asset.src}`);
   }
 }
 const image = (p, first) => {
@@ -41,7 +47,7 @@ const image = (p, first) => {
     : '(max-width:600px) calc((100vw - 54px)/2), (max-width:1100px) 28vw, 195px';
   return `<img src="${esc(c.src)}" srcset="${esc(c.srcset.map(v => `${v.src} ${v.width}w`).join(', '))}" sizes="${sizes}" width="${c.width}" height="${c.height}" alt="${esc(c.alt)}" ${first ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 };
-const capsule = p => `<a class="project-capsule" href="#project-${p.id}" data-project="${p.id}" style="--project-accent:${p.accent}" data-motion="static"${p.media.character ? ` data-character="${p.media.character.id}"` : ''} aria-label="Explore ${esc(p.name)}">
+const capsule = p => `<a class="project-capsule" href="#project-${p.id}" data-project="${p.id}" style="--project-accent:${p.accent}" data-motion="${p.media.motion && p.media.motion.enabled !== false ? 'available' : 'static'}"${p.media.character ? ` data-character="${p.media.character.id}"` : ''} aria-label="Explore ${esc(p.name)}">
   <span class="cover">${image(p, p === projects[0])}<span class="cover-fallback" hidden>${esc(p.name)}</span><span class="selection-mark" aria-hidden="true">↗</span></span>
   <span class="card-label">${p.tier === 1 ? `<span class="card-category">${esc(p.category)}</span>` : ''}<strong>${esc(p.name)}</strong>${p.tier === 1 ? `<span class="card-note">${esc(p.line)}</span>` : ''}<span>${esc(p.status)}</span>${p.tier === 1 ? '<span class="card-open" aria-hidden="true">Explore project <b>↗</b></span>' : ''}</span>
 </a>`;
