@@ -1,0 +1,34 @@
+/* Opt-in shared gallery; theme comes from the site's existing tokens. */
+.media-gallery{color:var(--text);font:var(--type-body)/var(--leading-body) var(--font-sans);min-width:0}
+.media-gallery .gallery-announcement{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.media-gallery .gallery-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:var(--space-4)}
+.media-gallery .gallery-heading h2{font-size:var(--type-title)}
+.media-gallery .gallery-count{font:11px var(--font-mono);color:var(--text-soft);white-space:nowrap}
+.media-gallery figure{margin:0}
+.media-gallery .gallery-stage{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:clamp(230px,49vw,590px);padding:12px 12px 32px;background:color-mix(in srgb,var(--surface) 65%,var(--surface-raised));border:1px solid var(--border);border-radius:var(--radius-surface);cursor:zoom-in;color:var(--text-soft)}
+.media-gallery .gallery-stage::after{content:'View full size ↗';position:absolute;bottom:8px;right:12px;font:10px var(--font-sans);color:var(--text-soft)}
+.media-gallery .gallery-stage img{position:relative;display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:var(--shadow-card)}
+.gallery-loading{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px;color:var(--text-soft);font-size:12px}
+.media-gallery figcaption{display:grid;min-height:4.5em;padding:12px 0;font-size:12px;color:var(--text-soft);line-height:1.6}
+.media-gallery .gallery-caption-item{grid-area:1/1;visibility:hidden}
+.media-gallery .gallery-caption-item.is-current{visibility:visible}
+.media-gallery .gallery-navigation{display:flex;justify-content:space-between;gap:16px;align-items:start}
+.media-gallery .gallery-thumbs{display:flex;flex-wrap:wrap;gap:8px}
+.media-gallery .gallery-thumbs button{width:100px;min-height:80px;padding:6px;border:1px solid var(--border);background:var(--surface-raised);border-radius:var(--radius-control);color:var(--text-soft);font:11px var(--font-sans);cursor:pointer}
+.media-gallery .gallery-thumbs button[aria-pressed="true"]{border-color:var(--project-ink,var(--brand-ink));color:var(--text);box-shadow:inset 0 -2px var(--project-ink,var(--brand-ink))}
+.media-gallery .gallery-thumbs img{display:block;height:48px;width:100%;object-fit:contain;margin-bottom:6px}
+.media-gallery .gallery-arrows,.media-viewer .viewer-footer>div{display:flex;gap:6px}
+.media-gallery .gallery-arrows{margin-left:auto}
+.media-gallery .gallery-arrows button,.media-viewer button,.media-viewer a{min-width:44px;min-height:44px;padding:10px 14px;border:1px solid var(--border);border-radius:var(--radius-control);background:var(--surface-raised);color:var(--text);font:12px var(--font-sans);cursor:pointer}
+.media-gallery :is(button,a):focus-visible,.media-viewer :is(button,a):focus-visible{outline:var(--focus-width) solid var(--brand-ink);outline-offset:4px}
+.media-viewer{width:min(1400px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);padding:20px;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:var(--radius-surface);font:14px/1.6 var(--font-sans);overscroll-behavior:contain}
+.media-viewer::backdrop{background:#000c}
+html:has(.media-viewer[open]){overflow:hidden}
+.media-viewer .viewer-header,.media-viewer .viewer-footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.media-viewer .viewer-footer{flex-wrap:wrap}
+.media-viewer .viewer-original{margin-left:auto}
+.media-viewer .viewer-image{position:relative;display:flex;align-items:center;justify-content:center;height:calc(100dvh - 250px);min-height:160px;margin:12px 0;background:var(--surface-raised)}
+.media-viewer .viewer-image img{position:relative;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.media-viewer .viewer-caption{font-size:12px;color:var(--text-soft);margin:12px 0}
+.media-viewer a{display:inline-flex;align-items:center;text-decoration:none}
+@media(max-width:600px){.media-gallery .gallery-navigation{flex-wrap:wrap}.media-gallery .gallery-thumbs button{width:78px}.media-viewer{padding:12px}.media-viewer .viewer-title{font-size:11px}}

@@ -83,8 +83,18 @@ The owner explicitly accepted the integrated library and shared foundations in t
 
 ## P05 — accepted and integrated locally
 
-Open **http://127.0.0.1:43807/projects** for the integrated library with accepted Elma/Ember animation, retained settings and Random mode. The owner requested correction of Ember's core; the same registered core is now used in static and animated views. [Acceptance, correction and integration checks](21-p05-accepted-integration.md) describe the final behaviour. The [original prototype report](19-p05-living-artwork.md) retains provenance/performance evidence, and [the shared player contract](../../docs/living-artwork.md) explains reuse. The comparison remains at http://127.0.0.1:43808/ with the corrected Ember art. Original source art is preserved. The homepage is unchanged; P06 has not started. No commit, push, merge or deployment was performed.
+Open **http://127.0.0.1:43807/projects** for the integrated library with accepted Elma/Ember animation, retained settings and Random mode. The owner requested correction of Ember's core; the same registered core is now used in static and animated views. [Acceptance, correction and integration checks](21-p05-accepted-integration.md) describe the final behaviour. The [original prototype report](19-p05-living-artwork.md) retains provenance/performance evidence, and [the shared player contract](../../docs/living-artwork.md) explains reuse. The comparison remains at http://127.0.0.1:43808/ with the corrected Ember art. Original source art is preserved. The homepage is unchanged; the later P06 work is recorded below. No commit, push, merge or deployment was performed.
 
-## Current milestone — P05.1 integration review
+## P05.1 — owner accepted
 
-[P05.1 verification and remaining limitations](22-p051-living-artwork-integration.md) is ready for owner acceptance. The same local website link works; approved artwork, native timing, retained/Random options and the core correction are unchanged. Each character can now be disabled independently through `media.motion.enabled` without deleting its configuration or assets. Whole-page, reversal and existing-page checks pass; new transfer/runtime measurements are recorded. **Stop for owner acceptance before P06.**
+The owner confirmed “ok continue plz” after reviewing the integrated result and discussing its motion controls. [P05.1 verification](22-p051-living-artwork-integration.md) remains the accepted baseline. All character geometry, timing, treatments, manual/Random choices and independent enable switches are preserved.
+
+## P06 — owner accepted
+
+Owner refinements applied 11 December: the collection/search bar is aligned and transparent, the motion-settings toolbar is removed, and a single floating Play/Pause control starts on Play for every page visit. The catalogue, approved artwork and shared animation engine are preserved; 112 focused responsive/interaction/lifecycle checks pass. See the latest-owner-refinement section in the P06 report.
+
+[P06 details, galleries and discovery](23-p06-details-galleries-discovery.md) records the refined inline/expanded details, shared gallery, selected public media, navigation and verification. Open http://127.0.0.1:43807/projects; compare the accepted P05.1 baseline at http://127.0.0.1:43809/projects and retained P05 motion environment at http://127.0.0.1:43808/. This acceptance gate was subsequently satisfied by the explicit P07 owner brief. No commit, push, merge or deployment is authorised.
+
+## Current milestone — P07 qualification and H01 handover
+
+The P07 owner brief explicitly accepts P06. [P07 qualification, visual evidence and manual checklist](24-p07-qualification.md) are ready for review. The preview remains http://127.0.0.1:43807/projects; the complete accepted P06 working-tree baseline is separately previewable at http://127.0.0.1:43810/projects. [H01 homepage brief](../homepage/H01-brief.md) is prepared without changing the homepage. **Stop for owner acceptance before H01.** No commits, pushes, merges or deployments.

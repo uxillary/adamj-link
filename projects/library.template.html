@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 <script src="/scripts/theme.js">
 </script>
+<script>document.documentElement.classList.add('project-library-js');</script>
 <script src="https://cdn.tailwindcss.com">
 </script>
 <script src="/scripts/tailwind-config.js">
@@ -32,6 +33,7 @@
 <link rel="stylesheet" href="/styles/project-components.css?v=p04">
 <link rel="stylesheet" href="/styles/projects.css?v=p04">
 <link rel="stylesheet" href="/styles/living-artwork.css?v=p05">
+<link rel="stylesheet" href="/styles/media-gallery.css?v=p06">
 </head>
 <body class="secondary-page project-library-page selection:bg-brand/30 selection:text-white">
 <a href="#main" class="skip">Skip to content</a>
@@ -63,7 +65,7 @@
 <button type="button" data-filter="Web & design" aria-pressed="false">Web & design</button>
 <button type="button" data-filter="Publishing" aria-pressed="false">Publishing</button>
 </div>
-<label class="search">
+<div class="discovery-controls"><label class="collection-filter"><span class="sr-only">Explore a collection</span><select id="discovery-collection"><option value="">Every collection</option><option value="released">Released software</option><option value="web">Web applications</option><option value="developer">Developer tools</option><option value="creative">Creative work</option><option value="workshop">In the workshop</option></select></label><label class="search">
 <span class="sr-only">Search projects</span>
 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
 <circle cx="10" cy="10" r="6"/>
@@ -71,6 +73,7 @@
 </svg>
 <input type="search" placeholder="Find a project" autocomplete="off" id="search">
 </label>
+</div>
 </div>
 <p class="sr-only" id="results" role="status" aria-live="polite">20 projects</p>
 <div class="empty" hidden>

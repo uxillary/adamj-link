@@ -1,6 +1,6 @@
 # P05.1 — Living artwork integration verification
 
-10 December 2026 · `redesign/project-library` · **Implemented locally; awaiting owner acceptance before P06.**
+10 December 2026 · `redesign/project-library` · **OWNER ACCEPTED before P06.** The owner confirmed “ok continue plz” after the integrated review and motion-controls discussion. The verification below remains the P05.1 record; P06 retains its exact animation/media configuration.
 
 ## Approved selection and working preview
 
@@ -54,4 +54,4 @@ Normal labelled controls remain keyboard/touch operable, with visible focus, pau
 
 Physical-device backgrounding, mobile energy/GPU behaviour and broader assistive-technology testing remain outstanding. Hidden-document handling is verified through the native visibility listener with a controlled hidden state in a real browser; the prior headless window-minimize experiment could not reproduce physical OS backgrounding.
 
-The source project repositories and Automated workflows remain untouched. Syntax, generated-page/hash verification and whitespace checks pass. Evidence, isolated fixtures, measurements and complete-page captures stay ignored under `.local/project-library/p051/`. No dependencies were installed. No commit, push, merge or deployment was performed. **Stop for owner acceptance of P05.1 before P06.**
+The source project repositories and Automated workflows remain untouched. Syntax, generated-page/hash verification and whitespace checks pass. Evidence, isolated fixtures, measurements and complete-page captures stay ignored under `.local/project-library/p051/`. No dependencies were installed. No commit, push, merge or deployment was performed. **The P05.1 acceptance gate has since been satisfied by the owner; see the P06 report for the next gate.**

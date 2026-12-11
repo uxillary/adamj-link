@@ -2,7 +2,7 @@ import {LivingArtworkController} from './living-artwork.js';
 
 // Projects-page wiring only. The reusable player knows nothing about this page,
 // its selection panel, settings storage or editorial layout.
-export function createProjectArtwork({projects, cards, panel, view}) {
+export function createProjectArtwork({projects, cards, view}) {
   const controller = new LivingArtworkController();
   const byId = new Map(projects.map(project => [project.id, project]));
   const handles = new Map();
@@ -14,24 +14,21 @@ export function createProjectArtwork({projects, cards, panel, view}) {
   const settings = {
     mode: modes.includes(saved.mode) ? saved.mode : projects.find(available)?.media.motion.defaultTreatment || 'living',
     clip: ['idle', 'working', 'random'].includes(saved.clip) ? saved.clip : 'idle',
-    paused: saved.paused === true,
+    // Owner refinement: every page visit starts static, with an explicit Play.
+    // Keep the approved treatment/clip preferences without exposing the lab UI.
+    paused: true,
   };
   let selectedId = null, detailHandle = null, showingView = false;
-  const toolbar = document.createElement('div');
-  toolbar.className = 'artwork-toolbar';
-  toolbar.setAttribute('role', 'group');
-  toolbar.setAttribute('aria-label', 'Project artwork controls');
-  toolbar.innerHTML = `<label>Artwork <select aria-label="Artwork treatment"><option value="off">Static</option><option value="gentle">Gentle</option><option value="living">Living</option><option value="expressive">Expressive</option><option value="random">Random</option></select></label><label>Elma <select aria-label="Elma animation"><option value="idle">Idle</option><option value="working">Working</option><option value="random">Random</option></select></label><button type="button" class="artwork-toggle"></button><span class="artwork-status" role="status" aria-live="polite"></span>`;
-  document.querySelector('.browse-bar').after(toolbar);
-  const modeSelect = toolbar.querySelector('[aria-label="Artwork treatment"]');
-  const clipSelect = toolbar.querySelector('[aria-label="Elma animation"]');
-  const toggle = toolbar.querySelector('button');
   const floatingToggle = document.createElement('button');
   floatingToggle.type = 'button';
   floatingToggle.className = 'artwork-utility-toggle utility-control r focus-ring';
   floatingToggle.hidden = true;
   document.querySelector('.utility-controls').prepend(floatingToggle);
-  const status = toolbar.querySelector('.artwork-status');
+  const status = document.createElement('span');
+  status.className = 'sr-only';
+  status.setAttribute('role', 'status');
+  status.setAttribute('aria-live', 'polite');
+  document.querySelector('.project-library').append(status);
   const pick = values => values[Math.floor(Math.random() * values.length)];
   const persist = () => { try { localStorage.setItem(storageKey, JSON.stringify(settings)); } catch {} };
 
@@ -54,57 +51,52 @@ export function createProjectArtwork({projects, cards, panel, view}) {
   }
 
   function sync() {
-    modeSelect.value = settings.mode;
-    clipSelect.value = settings.mode === 'random' ? 'random' : settings.clip;
-    clipSelect.disabled = settings.mode === 'random' || controller.reduced.matches;
     const item = controller.desired;
     const state = item ? controller.getState(item).state : 'static';
-    toggle.disabled = controller.reduced.matches || settings.mode === 'off';
-    toggle.textContent = settings.paused ? 'Resume' : 'Pause';
-    toggle.setAttribute('aria-label', settings.paused ? 'Resume artwork' : 'Pause artwork');
-    toggle.setAttribute('aria-pressed', String(settings.paused));
-    floatingToggle.hidden = handles.size === 0 || controller.reduced.matches || settings.mode === 'off' || (!item && !settings.paused);
-    floatingToggle.disabled = toggle.disabled;
-    floatingToggle.setAttribute('aria-label', toggle.getAttribute('aria-label'));
-    floatingToggle.title = toggle.getAttribute('aria-label');
-    floatingToggle.innerHTML = settings.paused ? '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 8 5-8 5z" fill="currentColor"/></svg>' : '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM10 3h3v10h-3z" fill="currentColor"/></svg>';
+    floatingToggle.hidden = handles.size === 0;
+    floatingToggle.disabled = controller.reduced.matches;
+    const label = controller.reduced.matches ? 'Artwork motion disabled by reduced-motion preference' : settings.paused ? 'Play artwork' : 'Pause artwork';
+    floatingToggle.setAttribute('aria-label', label);
+    floatingToggle.title = label;
+    floatingToggle.innerHTML = settings.paused || controller.reduced.matches ? '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="m5 3 8 5-8 5z" fill="currentColor"/></svg>' : '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM10 3h3v10h-3z" fill="currentColor"/></svg>';
     if (controller.reduced.matches) status.textContent = 'Static · reduced motion';
     else if (settings.mode === 'off') status.textContent = 'Static artwork';
     else if (settings.paused) status.textContent = 'Artwork paused';
     else if (state === 'playing') status.textContent = `${byId.get(item.projectId).name} · ${item.treatment} · ${item.clip}`;
     else if (state === 'loading') status.textContent = 'Loading artwork…';
     else if (state === 'failed') status.textContent = 'Static artwork · preview unavailable';
-    else status.textContent = 'Hover or select a character project';
+    else status.textContent = 'Artwork enabled · hover or select Ember or Elma';
   }
 
   for (const card of cards) {
     const project = byId.get(card.dataset.project);
     if (available(project)) handles.set(project.id, register(card.querySelector('.cover'), project));
   }
-  toolbar.hidden = handles.size === 0;
   // Events bubble from both the persistent shelves and recreated detail view.
   document.querySelector('.project-library').addEventListener('artworkstatechange', sync);
   controller.reduced.addEventListener('change', sync);
   function currentSurface() { return showingView ? detailHandle : handles.get(selectedId); }
-  function applySettings({reconfigure = true} = {}) {
+  function applyPlayback() {
     persist();
-    const active = controller.desired || currentSurface();
-    if (reconfigure && active === controller.desired && active && settings.mode !== 'off') configure(active);
-    if (settings.mode === 'off' || settings.paused) {
-      if (controller.desired) settings.paused && settings.mode !== 'off' ? controller.pause() : controller.stop();
+    const active = controller.desired || currentSurface() || (!showingView && [...handles.values()].find(item => {
+      const box = item.root.getBoundingClientRect();
+      return box.width > 0 && box.bottom > 0 && box.top < innerHeight;
+    }));
+    if (settings.paused) {
+      controller.pause();
     } else if (active) {
-      controller.play(active);
+      controller.play(active, {source: active === currentSurface() ? 'explicit' : controller.desired?.source || 'hover'});
     }
     sync();
   }
-  modeSelect.addEventListener('change', () => { settings.mode = modeSelect.value; applySettings(); });
-  clipSelect.addEventListener('change', () => { settings.clip = clipSelect.value; applySettings(); });
-  toggle.addEventListener('click', () => { settings.paused = !settings.paused; applySettings({reconfigure: false}); });
-  floatingToggle.addEventListener('click', () => { settings.paused = !settings.paused; applySettings({reconfigure: false}); });
+  floatingToggle.addEventListener('click', () => {
+    settings.paused = !settings.paused;
+    if (!settings.paused && settings.mode === 'off') settings.mode = projects.find(available).media.motion.defaultTreatment;
+    applyPlayback();
+  });
   sync();
 
-  // The same visible controls accompany a directly addressable project view.
-  const home = toolbar.parentElement;
+  // The same utility control serves shelves and directly addressable details.
   return {
     select(id) {
       selectedId = id;
@@ -128,15 +120,11 @@ export function createProjectArtwork({projects, cards, panel, view}) {
         image.replaceWith(surface);
         surface.append(image);
         detailHandle = register(surface, project);
-        view.prepend(toolbar);
         controller.play(detailHandle);
-      } else if (project) toolbar.hidden = true;
-      else {
-        home.querySelector('.browse-bar').after(toolbar);
-        toolbar.hidden = handles.size === 0;
       }
-      if (available(project)) toolbar.hidden = false;
       sync();
     },
+    suspend() { if (controller.desired) controller.pause(); },
+    resume() { const item = currentSurface();if(item && !settings.paused && settings.mode !== 'off' && !controller.reduced.matches) controller.play(item); },
   };
 }

@@ -1,6 +1,6 @@
 # Project Library roadmap
 
-10 December 2026. Updated for the owner's P02 creative clarification: selective bespoke cover art leads the next iteration. P01's inventory is a resource pool, not an asset implementation checklist. Later implementation remains separately authorised.
+11 December 2026. P06 is explicitly owner accepted; P07 is qualified locally and ready for owner review. P01 remains a resource pool and earlier milestone evidence is retained. H01 and any production release remain separately authorised.
 
 | Milestone | Scope | Completion / acceptance gate | State |
 | --- | --- | --- | --- |
@@ -11,9 +11,10 @@
 | P03.1 — Focused visual refinement | Separate B prototype; per-project light, compact details, three-column flagship comparison and refreshed metadata | Owner chooses A, B or a bounded combination before P04 | **COMPLETE — option B selected; original A archived** |
 | P04 — Project library implementation | Static semantic catalogue, shared design tokens/capsule/media components, unified site shell and deliberate tier hierarchy | Accepted B integrated; current systems preserved; core browsing works without enhancements; shared foundations documented | **OWNER ACCEPTED — 10 December 2026** |
 | P05 — Living artwork | Authentic Elma and Ember/Squish; shared sprite/layer lifecycle; retained treatments/random choices; corrected core registration | Owner accepts prototypes, authorises retained/random options and requests core alignment correction; integrated locally with existing browsing preserved | **OWNER ACCEPTED; integrated locally — 10 December 2026** |
-| P05.1 — Living artwork integration verification | Preserve the exact accepted media/choices; catalogue enable switches; complete-page, fallback, reversal, performance and regression checks | Owner accepts the integrated result and documented limitations before P06 | **Implemented and verified locally — awaiting owner acceptance** |
-| P06 — Details, galleries, navigation and filtering | Readable project detail treatments, screenshot galleries, aliases/relationships and collection navigation | Keyboard/touch galleries and filters; honest status/actions; stable IDs and sensible return navigation | Not started |
-| P07 — Responsive, accessibility, performance and visual polish | Real device/reflow/contrast/motion/performance review and refinement | Proportionate functional tests plus owner visual acceptance; no private data; actual media/load budgets measured | Not started |
+| P05.1 — Living artwork integration verification | Preserve the exact accepted media/choices; catalogue enable switches; complete-page, fallback, reversal, performance and regression checks | Owner accepts the integrated result and documented limitations before P06 | **OWNER ACCEPTED — 10 December 2026** |
+| P06 — Details, galleries, navigation and filtering | Readable project detail treatments, screenshot galleries, aliases/relationships and collection navigation | Keyboard/touch galleries and filters; honest status/actions; stable IDs and sensible return navigation | **OWNER ACCEPTED — 11 December 2026** |
+| P07 — Responsive, accessibility, performance and visual polish | Final focused qualification; contrast, semantics, native zoom, measured load/cache/runtime, visual and functional regressions | Owner accepts the final library and explicitly reviews outstanding spoken screen-reader/physical-device/deployed checks | **Implemented and qualified locally — awaiting owner acceptance** |
+| H01 — Homepage design exploration | Carry accepted library foundations into a separately reviewed homepage comparison; preserve current content/data/contact | P07 owner acceptance and explicit H01 authorisation before implementation | **Handover brief prepared; design work not started** |
 | P08 — Owner acceptance and controlled production release | Final review, approved exact commit/assets, deployment and rollback procedure | Explicit owner approval before commit/push/merge/deploy as applicable; verify intended production result and rollback readiness | Not started |
 
 ## Discovery-driven sequencing
@@ -26,4 +27,4 @@ Plan Automated as a resilient enhancement using explicit aliases and local poste
 
 ## Stop condition
 
-The owner explicitly accepted the P05 animations, requested Ember's core registration correction and allowed retained/manual or random choices. [P05.1 integration verification](22-p051-living-artwork-integration.md) preserves those exact treatments and adds explicit independent enable switches. Original art, accepted P04 baseline and P05 comparison remain preserved. **Stop for owner acceptance of P05.1 before P06; P06 has not started.** The homepage, source repositories and Automated workflows remain unchanged. No commit, push, merge or deployment is authorised by this integration.
+The owner explicitly accepted P06 in the P07 brief, including the latest transparent filters and single floating Play/Pause control. [P07 qualification](24-p07-qualification.md) records targeted contrast/semantics fixes, measured transfer/CLS improvements, preserved artwork, native 200/400% zoom, regression checks and an outstanding manual acceptance checklist. [H01 homepage brief](../homepage/H01-brief.md) is preparation only. **Stop for owner acceptance before implementing H01.** The current homepage, source project repositories, backend handlers and Automated workflows remain unchanged. No commit, push, merge or deployment is authorised by this work.
