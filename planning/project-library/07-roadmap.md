@@ -33,3 +33,11 @@ The owner selected H01 B and authorised H02: “I like B, lets go with that and 
 ## Homepage owner refinement during P08
 
 The owner requested all seven stats visible, projects kept on Projects, Writing removed from navigation, two compact blog entries and a more visual GitHub activity treatment. [The local revision](../homepage/H02-stats-refinement.md) awaits visual acceptance; H02’s original acceptance remains historical. The original approved contact challenge is retained in the isolated source. No commit/publication is authorised.
+
+## Later local exploration — selected D
+
+11 December 2026: the owner selected the separate D showcase prototype and asked to archive B/C, reduce Workshop card size and enrich featured information using FSTP as the reference. [The refined local D](25-selected-d-prototype-refinement.md) preserves that review state. B, C and D1 remain available for fallback.
+
+## D actual-page integration
+
+The owner subsequently authorised implementing D on the actual Projects page. [The local integration](26-d-website-integration.md) passes 288 browser checks and preserves the previous website snapshot, B/C/D archives, covers/motion, homepage and shared shell. Next: owner visual review of the actual page. Screenshot publication holds remain; an older P08 candidate does not include D. No commit, push, merge or deployment is authorised.

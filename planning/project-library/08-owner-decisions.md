@@ -92,3 +92,11 @@ The owner likes the P03 prototype as it is and accepts its overall direction, wh
 ## P03.1 — Final visual choice
 
 10 December 2026: the owner selected **option B — refined P03.1** and requested archiving the original. B is now the active local design; the original P03 prototype, screenshots and records are preserved under `.local/project-library/archive/p03-original/`. Historical comparison evidence remains available. P03/P03.1 visual selection is complete. P04 implementation, production changes, commits, pushes and deployment remain unauthorised.
+
+## 11 December — D selected as the next prototype direction
+
+The owner selected D, requested archiving B and C, and requested a smaller Workshop shelf and FSTP-like featured information/media. [The refined D prototype and archive](25-selected-d-prototype-refinement.md) are ready. This is local prototype authorisation only: the integrated website, source repositories and existing release candidate remain unchanged. No website replacement or deployment is authorised by this choice.
+
+## 11 December — D actual Projects page authorised
+
+The owner explicitly requested: “can we implement D on the actual projects page? keep the archived versions so we can go back, and no commits, pushes or deployments yet”. This supersedes the preceding prototype-only boundary for local website integration. [Implementation and verification](26-d-website-integration.md) are complete; B/C/D prototypes and the previous website snapshot are preserved. Publication holds on the nine current app captures remain separate. No Git publication or deployment is authorised.

@@ -2,7 +2,7 @@ import {LivingArtworkController} from './living-artwork.js';
 
 // Projects-page wiring only. The reusable player knows nothing about this page,
 // its selection panel, settings storage or editorial layout.
-export function createProjectArtwork({projects, cards, view}) {
+export function createProjectArtwork({projects, cards, view, feature}) {
   const controller = new LivingArtworkController();
   const byId = new Map(projects.map(project => [project.id, project]));
   const handles = new Map();
@@ -18,7 +18,7 @@ export function createProjectArtwork({projects, cards, view}) {
     // Keep the approved treatment/clip preferences without exposing the lab UI.
     paused: true,
   };
-  let selectedId = null, detailHandle = null, showingView = false;
+  let selectedId = null, detailHandle = null, featureHandle = null, showingView = false;
   const floatingToggle = document.createElement('button');
   floatingToggle.type = 'button';
   floatingToggle.className = 'artwork-utility-toggle utility-control r focus-ring';
@@ -75,7 +75,7 @@ export function createProjectArtwork({projects, cards, view}) {
   // Events bubble from both the persistent shelves and recreated detail view.
   document.querySelector('.project-library').addEventListener('artworkstatechange', sync);
   controller.reduced.addEventListener('change', sync);
-  function currentSurface() { return showingView ? detailHandle : handles.get(selectedId); }
+  function currentSurface() { return showingView ? detailHandle : featureHandle || handles.get(selectedId); }
   function applyPlayback() {
     persist();
     const active = controller.desired || currentSurface() || (!showingView && [...handles.values()].find(item => {
@@ -98,15 +98,24 @@ export function createProjectArtwork({projects, cards, view}) {
 
   // The same utility control serves shelves and directly addressable details.
   return {
+    showFeature(project) {
+      controller.stop();
+      if(featureHandle){controller.unregister(featureHandle);featureHandle=null;}
+      if(available(project)){
+        featureHandle=register(feature.querySelector('.feature-poster'),project);
+        if(!showingView)controller.play(featureHandle);
+      }
+      sync();
+    },
     select(id) {
       selectedId = id;
-      const item = handles.get(id);
+      const item = featureHandle?.projectId===id ? featureHandle : handles.get(id);
       if (item) controller.play(item);
       sync();
     },
     closeSelection() {
       selectedId = null;
-      if (!showingView) controller.stop();
+      if (!showingView) {controller.stop();if(featureHandle)controller.play(featureHandle);}
       sync();
     },
     showView(project) {

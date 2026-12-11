@@ -207,7 +207,28 @@
       ],
       "discovery": [
         "released"
-      ]
+      ],
+      "featured": {
+        "platform": "Windows desktop",
+        "description": "Make supported classic Windows text easier to read without changing your display scaling. Save a comfortable setup, preview changes and restore previous sizes.",
+        "facts": [
+          "Adjust supported Windows text areas",
+          "Save and return to named presets",
+          "Preview changes and restore earlier sizes"
+        ],
+        "note": "Targets classic Windows text areas; modern apps may use their own text settings.",
+        "summary": "Make supported classic Windows text easier to read without changing your display scaling. Save a comfortable setup, preview changes and restore previous sizes.",
+        "links": [
+          {
+            "label": "Visit website",
+            "url": "https://fontsizetweak.pro/"
+          },
+          {
+            "label": "Setup guide",
+            "url": "https://fontsizetweak.pro/setup/"
+          }
+        ]
+      }
     },
     {
       "id": "zenplay",
@@ -398,7 +419,28 @@
       "aliases": [],
       "discovery": [
         "web"
-      ]
+      ],
+      "featured": {
+        "platform": "Browser · installable PWA",
+        "description": "Eight familiar games in a calm, ad-free collection. Play in your browser, install the app and return offline once its offline copy is ready.",
+        "facts": [
+          "Eight familiar games",
+          "Installable with offline play",
+          "Optional accounts and display preferences"
+        ],
+        "note": "Optional account features require a connection; local play stays on your device.",
+        "summary": "Eight familiar games in a calm, ad-free collection. Play in your browser, install the app and return offline once its offline copy is ready.",
+        "links": [
+          {
+            "label": "Play ZenPlay",
+            "url": "https://playadfree.games"
+          },
+          {
+            "label": "View source",
+            "url": "https://github.com/uxillary/zenplay"
+          }
+        ]
+      }
     },
     {
       "id": "ember",
@@ -596,7 +638,155 @@
           "state": "available",
           "poster": "/public/project-library/ember/300-core-r2.webp"
         },
-        "gallery": []
+        "gallery": [
+          {
+            "id": "ember-session-preview",
+            "type": "image",
+            "title": "Session overview",
+            "alt": "Ember — Session overview. Current development interface, captured 11 December 2026. Simulated telemetry in the isolated app preview; no mining ran.",
+            "caption": "Current development interface, captured 11 December 2026. Simulated telemetry in the isolated app preview; no mining ran.",
+            "src": "/public/project-library/ember/current-preview/ember-session-preview-900.webp",
+            "width": 1440,
+            "height": 889,
+            "srcset": [
+              {
+                "src": "/public/project-library/ember/current-preview/ember-session-preview-480.webp",
+                "width": 480,
+                "height": 296,
+                "bytes": 15250,
+                "sha256": "752f0db10401ac2ce88a7b06ba5ecc04aeb0bd42b6775553a566132341e9a31b"
+              },
+              {
+                "src": "/public/project-library/ember/current-preview/ember-session-preview-900.webp",
+                "width": 900,
+                "height": 556,
+                "bytes": 42906,
+                "sha256": "9fec6553b1acbd8b2aa7cc5bc7f5aa61977c2f3cbdaad2108167e08041ad0207"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/ember/current-preview/ember-session-preview-thumb.webp",
+              "width": 180,
+              "height": 111,
+              "bytes": 3628,
+              "sha256": "cd7d53e6a81e5440ee1a9fe747094bc8576fb6c2328bcc16a3d2f80acfa87c20"
+            },
+            "full": {
+              "src": "/public/project-library/ember/current-preview/ember-session-preview-full.webp",
+              "width": 1440,
+              "height": 889,
+              "bytes": 87946,
+              "sha256": "01bc42ad9196928f8e08cc71268655f6c0b93495776affe25ae224e593607a4e"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-frontend-isolated-telemetry-fixtures",
+              "sourceUrl": "https://github.com/uxillary/tray-xmr",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          },
+          {
+            "id": "ember-overview",
+            "type": "image",
+            "title": "Ready to begin",
+            "alt": "Ember — Ready to begin. Current Home interface in the isolated Ready preview. Mining remains stopped; no wallet or real telemetry is shown.",
+            "caption": "Current Home interface in the isolated Ready preview. Mining remains stopped; no wallet or real telemetry is shown.",
+            "src": "/public/project-library/ember/current-preview/ember-overview-900.webp",
+            "width": 1440,
+            "height": 889,
+            "srcset": [
+              {
+                "src": "/public/project-library/ember/current-preview/ember-overview-480.webp",
+                "width": 480,
+                "height": 296,
+                "bytes": 14650,
+                "sha256": "62888897397ffd57e769a103314a2b2793ada67d40614f87e1797b1574a29bbe"
+              },
+              {
+                "src": "/public/project-library/ember/current-preview/ember-overview-900.webp",
+                "width": 900,
+                "height": 556,
+                "bytes": 41470,
+                "sha256": "9fd9a68d83668eb401a39e8ba7a5b02e549ca531b8b8d2301744777269bb99cd"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/ember/current-preview/ember-overview-thumb.webp",
+              "width": 180,
+              "height": 111,
+              "bytes": 3412,
+              "sha256": "9a97ab061685bd2b911586a3a3364672cefd074b1fabc59b5c4ff15169eefee4"
+            },
+            "full": {
+              "src": "/public/project-library/ember/current-preview/ember-overview-full.webp",
+              "width": 1440,
+              "height": 889,
+              "bytes": 87402,
+              "sha256": "ca8369c1c2f4be24c4d555d399bbd044cab664f18a5cf8e496d5b7125fe7bd17"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-frontend-isolated-telemetry-fixtures",
+              "sourceUrl": "https://github.com/uxillary/tray-xmr",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          },
+          {
+            "id": "ember-statistics",
+            "type": "image",
+            "title": "Session statistics",
+            "alt": "Ember — Session statistics. Current Statistics interface with simulated observations. Example rates, submissions and pool data are not measured results.",
+            "caption": "Current Statistics interface with simulated observations. Example rates, submissions and pool data are not measured results.",
+            "src": "/public/project-library/ember/current-preview/ember-statistics-900.webp",
+            "width": 1440,
+            "height": 889,
+            "srcset": [
+              {
+                "src": "/public/project-library/ember/current-preview/ember-statistics-480.webp",
+                "width": 480,
+                "height": 296,
+                "bytes": 14310,
+                "sha256": "e36672de434007f83d27b9525ec7aad1aa66918bc9b9407f3c13bf6bdbb601a8"
+              },
+              {
+                "src": "/public/project-library/ember/current-preview/ember-statistics-900.webp",
+                "width": 900,
+                "height": 556,
+                "bytes": 37180,
+                "sha256": "f10276b28b1b9ae5f9a610f9c2973b712f59d4f2edbd56a3059e6446df615116"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/ember/current-preview/ember-statistics-thumb.webp",
+              "width": 180,
+              "height": 111,
+              "bytes": 3110,
+              "sha256": "b46fed2f7b9a038ea14ec282a488a99c84a88652fce82524d048a31550990782"
+            },
+            "full": {
+              "src": "/public/project-library/ember/current-preview/ember-statistics-full.webp",
+              "width": 1440,
+              "height": 889,
+              "bytes": 71394,
+              "sha256": "798c81a73b1768c65468d335476a2726e5fdaa1926fbb0f0ba0d5ecbb55924f4"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-frontend-isolated-telemetry-fixtures",
+              "sourceUrl": "https://github.com/uxillary/tray-xmr",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          }
+        ]
       },
       "details": {
         "capabilities": [
@@ -612,7 +802,38 @@
         "XMR",
         "tray-xmr"
       ],
-      "discovery": []
+      "discovery": [],
+      "featured": {
+        "platform": "Windows · in development",
+        "description": "A Windows-first workspace for explicit, supervised Monero mining, local telemetry and a personal workshop starring Squish.",
+        "facts": [
+          "Start and Stop remain explicit user actions.",
+          "Local session telemetry and performance history.",
+          "Squish’s Workshop reflects the app’s lifecycle."
+        ],
+        "note": "No qualified application release is currently published. Use the public repository for project information and distribution progress.",
+        "steps": [
+          [
+            "Review the setup",
+            "Consult the project documentation before running development software."
+          ],
+          [
+            "Start explicitly",
+            "Mining is an intentional, supervised action."
+          ],
+          [
+            "Stay in control",
+            "Monitor locally and keep Stop and Quit under your control."
+          ]
+        ],
+        "summary": "A Windows-first workspace for explicit, supervised Monero mining, local telemetry and a personal workshop starring Squish.",
+        "links": [
+          {
+            "label": "Project & progress",
+            "url": "https://github.com/uxillary/tray-xmr"
+          }
+        ]
+      }
     },
     {
       "id": "aiide-elma",
@@ -814,7 +1035,155 @@
           "state": "available",
           "poster": "/public/project-library/aiide-elma/300.webp"
         },
-        "gallery": []
+        "gallery": [
+          {
+            "id": "elma-workspace",
+            "type": "image",
+            "title": "Local workspace",
+            "alt": "AIIDE / Elma — Local workspace. Current mainline frontend, captured 11 December 2026. Empty workspace with Ollama offline; no AI request was made.",
+            "caption": "Current mainline frontend, captured 11 December 2026. Empty workspace with Ollama offline; no AI request was made.",
+            "src": "/public/project-library/aiide-elma/current-preview/elma-workspace-900.webp",
+            "width": 1440,
+            "height": 950,
+            "srcset": [
+              {
+                "src": "/public/project-library/aiide-elma/current-preview/elma-workspace-480.webp",
+                "width": 480,
+                "height": 317,
+                "bytes": 6932,
+                "sha256": "c865959e0be02c5b2f3f84b74ed998a0761149cff374f981dd177b728b2c7a8c"
+              },
+              {
+                "src": "/public/project-library/aiide-elma/current-preview/elma-workspace-900.webp",
+                "width": 900,
+                "height": 594,
+                "bytes": 18496,
+                "sha256": "6d8f40285a17aaf9df258f215beb0be5c6183a31da428730ad31dda20a69e388"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/aiide-elma/current-preview/elma-workspace-thumb.webp",
+              "width": 180,
+              "height": 119,
+              "bytes": 1700,
+              "sha256": "cb55e26480f1a481cba6f9924a25c9f4ce0c81df5c0c4174fc6ab4b42b1bb76a"
+            },
+            "full": {
+              "src": "/public/project-library/aiide-elma/current-preview/elma-workspace-full.webp",
+              "width": 1440,
+              "height": 950,
+              "bytes": 39040,
+              "sha256": "117fac0e86a9663bec9997089cc0fc80aafe3668940bf4ac613252708c075a94"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-frontend-isolated-repository-fixtures",
+              "sourceUrl": "https://github.com/uxillary/AIIDE",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          },
+          {
+            "id": "elma-project",
+            "type": "image",
+            "title": "Project explorer",
+            "alt": "AIIDE / Elma — Project explorer. Current interface with an isolated sample repository fixture. File names, Git status and paths are sample data; Ollama is offline.",
+            "caption": "Current interface with an isolated sample repository fixture. File names, Git status and paths are sample data; Ollama is offline.",
+            "src": "/public/project-library/aiide-elma/current-preview/elma-project-900.webp",
+            "width": 1440,
+            "height": 950,
+            "srcset": [
+              {
+                "src": "/public/project-library/aiide-elma/current-preview/elma-project-480.webp",
+                "width": 480,
+                "height": 317,
+                "bytes": 8104,
+                "sha256": "21034ee9e296b06b2a5415e0e82d98779d5f0d97b87c5b4eea49affa54e094e7"
+              },
+              {
+                "src": "/public/project-library/aiide-elma/current-preview/elma-project-900.webp",
+                "width": 900,
+                "height": 594,
+                "bytes": 21792,
+                "sha256": "67849666f8a957fa1a7318379883e2b8e7c9d48f50904d7e38715e816700f9bd"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/aiide-elma/current-preview/elma-project-thumb.webp",
+              "width": 180,
+              "height": 119,
+              "bytes": 1902,
+              "sha256": "64758d91e812045708e0638ea8a47281dcef074d789b646c84f04a8aabc5d44c"
+            },
+            "full": {
+              "src": "/public/project-library/aiide-elma/current-preview/elma-project-full.webp",
+              "width": 1440,
+              "height": 950,
+              "bytes": 45144,
+              "sha256": "e6a4b983e14ed1884aaf126720794b02eec281e086d7dcc7ea1a127394170ca4"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-frontend-isolated-repository-fixtures",
+              "sourceUrl": "https://github.com/uxillary/AIIDE",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          },
+          {
+            "id": "elma-file-review",
+            "type": "image",
+            "title": "Read-only file view",
+            "alt": "AIIDE / Elma — Read-only file view. Current read-only viewer with sample README content. The repository bridge is isolated; no real project files or Git operations are used.",
+            "caption": "Current read-only viewer with sample README content. The repository bridge is isolated; no real project files or Git operations are used.",
+            "src": "/public/project-library/aiide-elma/current-preview/elma-file-review-900.webp",
+            "width": 1440,
+            "height": 950,
+            "srcset": [
+              {
+                "src": "/public/project-library/aiide-elma/current-preview/elma-file-review-480.webp",
+                "width": 480,
+                "height": 317,
+                "bytes": 7226,
+                "sha256": "05b517820a5925f676a2b1b2135f7824ce05885c509760da8f48c6beaa899de6"
+              },
+              {
+                "src": "/public/project-library/aiide-elma/current-preview/elma-file-review-900.webp",
+                "width": 900,
+                "height": 594,
+                "bytes": 20732,
+                "sha256": "041b0bcd68d0af4c0b94de4a4a9d62f752fd8c46cbe77e7bb3f23227332ff974"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/aiide-elma/current-preview/elma-file-review-thumb.webp",
+              "width": 180,
+              "height": 119,
+              "bytes": 1682,
+              "sha256": "0161f086f4811cb93e22a101e0494148f9316a5cc5f0a9c26896b04835cb2bc6"
+            },
+            "full": {
+              "src": "/public/project-library/aiide-elma/current-preview/elma-file-review-full.webp",
+              "width": 1440,
+              "height": 950,
+              "bytes": 42808,
+              "sha256": "1c9c61218884f838df1926451130d033657d5b3d734cccc2dabd9251ad50a8e9"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-frontend-isolated-repository-fixtures",
+              "sourceUrl": "https://github.com/uxillary/AIIDE",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          }
+        ]
       },
       "details": {
         "capabilities": [
@@ -831,7 +1200,38 @@
       ],
       "discovery": [
         "developer"
-      ]
+      ],
+      "featured": {
+        "platform": "Windows · developer preview",
+        "description": "Explore a repository, ask a local AI model for help and review proposed code changes with Elma. An early development companion, with a deliberately controlled editing workflow.",
+        "facts": [
+          "Project tree and read-only file inspection.",
+          "Local Ollama chat with bounded repository context.",
+          "Review proposed file changes before applying."
+        ],
+        "note": "Developer setup requires Git, Ollama, a local model and the development toolchain. This is not a standalone end-user install.",
+        "steps": [
+          [
+            "Open a repository",
+            "Work with bounded local files and repository context."
+          ],
+          [
+            "Ask your local model",
+            "Use repository-aware chat through Ollama."
+          ],
+          [
+            "Review a proposed edit",
+            "Inspect a one-file change before choosing Apply or Reject."
+          ]
+        ],
+        "summary": "Explore a repository, ask a local AI model for help and review proposed code changes with Elma. An early development companion, with a deliberately controlled editing workflow.",
+        "links": [
+          {
+            "label": "View source",
+            "url": "https://github.com/uxillary/AIIDE"
+          }
+        ]
+      }
     },
     {
       "id": "maintenance-goblin",
@@ -987,7 +1387,32 @@
       "aliases": [],
       "discovery": [
         "released"
-      ]
+      ],
+      "featured": {
+        "platform": "Windows desktop",
+        "description": "Familiar Windows maintenance tools in one clear interface. Read what each action does, choose what to run and review the log afterwards.",
+        "facts": [
+          "Explained built-in Windows tools",
+          "Choose the maintenance actions you need",
+          "Review progress and maintenance logs"
+        ],
+        "note": "Screenshots show the published v0.2.0 interface. Source development may contain newer work.",
+        "summary": "Familiar Windows maintenance tools in one clear interface. Read what each action does, choose what to run and review the log afterwards.",
+        "links": [
+          {
+            "label": "View release",
+            "url": "https://github.com/uxillary/maintenance-goblin/releases/latest"
+          },
+          {
+            "label": "Visit website",
+            "url": "https://uxillary.github.io/maintenance-goblin/"
+          },
+          {
+            "label": "View source",
+            "url": "https://github.com/uxillary/maintenance-goblin"
+          }
+        ]
+      }
     },
     {
       "id": "clipsift",
@@ -1050,7 +1475,155 @@
           "width": 78,
           "height": 78
         },
-        "gallery": []
+        "gallery": [
+          {
+            "id": "clipsift-idle",
+            "type": "image",
+            "title": "Scan workspace",
+            "alt": "ClipSift — Scan workspace. Current source GUI, captured on Windows 11 December 2026. Idle with empty results, isolated preferences and inference disabled.",
+            "caption": "Current source GUI, captured on Windows 11 December 2026. Idle with empty results, isolated preferences and inference disabled.",
+            "src": "/public/project-library/clipsift/current-preview/clipsift-idle-900.webp",
+            "width": 1282,
+            "height": 933,
+            "srcset": [
+              {
+                "src": "/public/project-library/clipsift/current-preview/clipsift-idle-480.webp",
+                "width": 480,
+                "height": 349,
+                "bytes": 13118,
+                "sha256": "af9da9411a7476020557fbb57079fb7658c97924783ed93652c785e8375fd28e"
+              },
+              {
+                "src": "/public/project-library/clipsift/current-preview/clipsift-idle-900.webp",
+                "width": 900,
+                "height": 655,
+                "bytes": 32440,
+                "sha256": "77db490eab796aedaa30840a6df2edaa748f451f8ce6b2f3f84fe069e4f3d6ef"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/clipsift/current-preview/clipsift-idle-thumb.webp",
+              "width": 180,
+              "height": 131,
+              "bytes": 3470,
+              "sha256": "4409723364533b90b3d7ad4cfe5709b95258d33f7ce925e1e5be246bdb4d4407"
+            },
+            "full": {
+              "src": "/public/project-library/clipsift/current-preview/clipsift-idle-full.webp",
+              "width": 1282,
+              "height": 933,
+              "bytes": 55830,
+              "sha256": "d71bbd6c96d3d7ae17243c996d9f715758a3ccfad050ce697c8bfbb0ab08e50e"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-native-gui-idle-and-labelled-detail-crops",
+              "sourceUrl": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          },
+          {
+            "id": "clipsift-configuration",
+            "type": "image",
+            "title": "Scan configuration",
+            "alt": "ClipSift — Scan configuration. Detail crop of the same current idle GUI: folder, device, sampling and frame controls. No footage or private absolute paths are loaded.",
+            "caption": "Detail crop of the same current idle GUI: folder, device, sampling and frame controls. No footage or private absolute paths are loaded.",
+            "src": "/public/project-library/clipsift/current-preview/clipsift-configuration-900.webp",
+            "width": 1233,
+            "height": 227,
+            "srcset": [
+              {
+                "src": "/public/project-library/clipsift/current-preview/clipsift-configuration-480.webp",
+                "width": 480,
+                "height": 88,
+                "bytes": 3422,
+                "sha256": "007189a19f034b984412ee8c805daa36318bd2aa4528557bdf04e78a8215ea69"
+              },
+              {
+                "src": "/public/project-library/clipsift/current-preview/clipsift-configuration-900.webp",
+                "width": 900,
+                "height": 166,
+                "bytes": 8746,
+                "sha256": "c2b40813c606409ca69672c6546a4bc515bcf559bd5bf8dbcd9c8745a656a81a"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/clipsift/current-preview/clipsift-configuration-thumb.webp",
+              "width": 180,
+              "height": 33,
+              "bytes": 886,
+              "sha256": "f6a4f0579e839d3b313f20c024d957a15b03f8687c6259f837a1ceb8a27ff336"
+            },
+            "full": {
+              "src": "/public/project-library/clipsift/current-preview/clipsift-configuration-full.webp",
+              "width": 1233,
+              "height": 227,
+              "bytes": 14664,
+              "sha256": "dc251f4c2a5a4cd77fc21d9865c2e30b8586b86db8ce716e5e2136c5daa9f2e0"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-native-gui-idle-and-labelled-detail-crops",
+              "sourceUrl": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          },
+          {
+            "id": "clipsift-evidence-workspace",
+            "type": "image",
+            "title": "Evidence workspace",
+            "alt": "ClipSift — Evidence workspace. Detail crop of the same idle GUI: filters, result queue and evidence preview. Empty panels show the genuine unpopulated interface, not scan results.",
+            "caption": "Detail crop of the same idle GUI: filters, result queue and evidence preview. Empty panels show the genuine unpopulated interface, not scan results.",
+            "src": "/public/project-library/clipsift/current-preview/clipsift-evidence-workspace-900.webp",
+            "width": 1233,
+            "height": 382,
+            "srcset": [
+              {
+                "src": "/public/project-library/clipsift/current-preview/clipsift-evidence-workspace-480.webp",
+                "width": 480,
+                "height": 149,
+                "bytes": 5720,
+                "sha256": "b934f6cfc6d1691cefedd383965024e03d805b40ba42e61a59e6fff2fc1c406a"
+              },
+              {
+                "src": "/public/project-library/clipsift/current-preview/clipsift-evidence-workspace-900.webp",
+                "width": 900,
+                "height": 279,
+                "bytes": 14520,
+                "sha256": "89b6db875886790fd4fe4a6d70941090750b31c91564c260e014834adb7098e9"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/clipsift/current-preview/clipsift-evidence-workspace-thumb.webp",
+              "width": 180,
+              "height": 56,
+              "bytes": 1408,
+              "sha256": "5137c839acf5e6d47eb44e753218c82518da4d9a04d258a0860324a34a36b54b"
+            },
+            "full": {
+              "src": "/public/project-library/clipsift/current-preview/clipsift-evidence-workspace-full.webp",
+              "width": 1233,
+              "height": 382,
+              "bytes": 26220,
+              "sha256": "0d4bf2bca397a358746853c9fdef77fe880f2f790866251e6ae8f6c5d8ad12ec"
+            },
+            "fit": "contain",
+            "provenance": {
+              "clearance": "owner-accepted-local-integration",
+              "publication": "hold",
+              "captureDate": "2026-12-11",
+              "captureMode": "current-native-gui-idle-and-labelled-detail-crops",
+              "sourceUrl": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0",
+              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+            }
+          }
+        ]
       },
       "details": {
         "capabilities": [
@@ -1072,6 +1645,49 @@
           "publishedAt": "2026-09-13",
           "url": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0"
         }
+      },
+      "featured": {
+        "platform": "Windows · alpha",
+        "description": "Review a folder of CCTV clips locally. Sample frames, organise clips into a review queue and inspect the evidence yourself.",
+        "facts": [
+          "Folder-based scanning with sampling controls.",
+          "Filter results into a review queue.",
+          "Inspect evidence alongside each result."
+        ],
+        "note": "Alpha software. Follow the documented Windows and model setup. AI classifications are review aids and need human review.",
+        "steps": [
+          [
+            "Choose local footage",
+            "Work from existing video files without modifying the originals."
+          ],
+          [
+            "Build a review queue",
+            "Sample frames and organise clips with AI assistance."
+          ],
+          [
+            "Check the evidence",
+            "Inspect the results yourself; automated labels are not proof."
+          ]
+        ],
+        "summary": "Review a folder of CCTV clips locally. Sample frames, organise clips into a review queue and inspect the evidence yourself.",
+        "links": [
+          {
+            "label": "Alpha release",
+            "url": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0"
+          },
+          {
+            "label": "Visit website",
+            "url": "https://uxillary.github.io/clipsift/"
+          },
+          {
+            "label": "View source",
+            "url": "https://github.com/uxillary/clipsift"
+          },
+          {
+            "label": "Watch walkthrough",
+            "url": "https://www.youtube.com/watch?v=yNnWoigpHvA"
+          }
+        ]
       }
     },
     {
@@ -1441,7 +2057,7 @@
       "description": "A fictional browser market game with local progress, a playful economy and recovered-software minigames.",
       "technologies": [
         "React",
-        "TypeScript",
+        "JavaScript",
         "Vite",
         "localStorage"
       ],
@@ -1454,23 +2070,36 @@
       "accent": "#7bbfc2",
       "media": {
         "cover": {
-          "src": "/public/project-library/virtual-stock-market/300.webp",
+          "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/virtual-stock-market/300.webp",
+              "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 26348,
+              "sha256": "b461120cbfb525509f011abd6cece67faa205213bf656865e8700745be934959"
             },
             {
-              "src": "/public/project-library/virtual-stock-market/600.webp",
+              "src": "/public/project-library/virtual-stock-market/v2-404cache/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 72054,
+              "sha256": "e82d9de53e70f15fba9eecb8f9ddba364e00e910f763902dd0c5182f554591b9"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Virtual Stock Market project cover",
-          "fit": "contain"
+          "alt": "Virtual Stock Market — 404cache command-centre windows, network nodes and digital collectibles",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "hold",
+            "createdAt": "2026-12-11",
+            "sourceSha256": "2a0ac8571778dd2b71a5580742abdcd3b6b871ac54af1ed2c2d79b72a216cb8b",
+            "reference": "404cache Collector Command Centre V2",
+            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained."
+          }
         },
         "motion": null,
         "gallery": []
@@ -1481,9 +2110,12 @@
           "Local progress",
           "Recovered-software minigames"
         ],
-        "note": "In development; this is a fictional market game."
+        "note": "The 404cache browser-game project: a fictional market and digital-world prototype with local progress."
       },
-      "aliases": [],
+      "aliases": [
+        "404cache",
+        "404cache stocks"
+      ],
       "discovery": [
         "web"
       ]
@@ -1906,6 +2538,74 @@
       "discovery": [
         "creative",
         "workshop"
+      ]
+    },
+    {
+      "id": "blackvein",
+      "name": "Blackvein",
+      "tier": 3,
+      "category": "Games",
+      "status": "In development",
+      "line": "Extract. Bind. Ascend.",
+      "description": "An occult industrial creature RPG. Explore a pixel-art frontier, reclaim lost creatures and put an abandoned settlement back to work.",
+      "technologies": [
+        "TypeScript",
+        "Phaser",
+        "Vite"
+      ],
+      "links": [],
+      "accent": "#bd8867",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/blackvein/v1/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/blackvein/v1/300.webp",
+              "width": 300,
+              "height": 450,
+              "bytes": 55904,
+              "sha256": "f025f587029ce1f5a836879464682e5f47d31e383d232abec36fbf641dd40402"
+            },
+            {
+              "src": "/public/project-library/blackvein/v1/600.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 191270,
+              "sha256": "b98bc3137430862da74051f99440ffa50101f787da4d8e568a389bb150d6407a"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Blackvein — violet stone title above its foundry, hooded explorer and mineral turtle companion",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "hold",
+            "createdAt": "2026-12-11",
+            "sourceSha256": "b8a19212c382f3d370a40d35c95e7e9b2885ce6c964e3910b9231c7bc39e3227",
+            "reference": "current Blackvein brand kit",
+            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained."
+          }
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Creature exploration and turn-based encounters",
+          "Idle production and settlement restoration",
+          "A shared fictional game economy"
+        ],
+        "note": "A local development prototype. Blackvein is a working title; platform releases are still in development."
+      },
+      "aliases": [
+        "Deepvein",
+        "crypto-game"
+      ],
+      "discovery": [
+        "workshop",
+        "creative"
       ]
     }
   ]

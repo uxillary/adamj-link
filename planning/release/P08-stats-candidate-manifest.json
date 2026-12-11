@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "candidateId": "be33282bd20a603ccbb4f2c1dcf4474e94f8e699408f2aa14195cb60eb8f89d1",
+  "candidateId": "3c78058045a31018711d75620a09219a2267f33b37e489ebf6d44ec64f2dae1d",
   "textConvention": "UTF-8 text uses LF; binary/font/image bytes are copied unchanged",
-  "baseCommit": "03a554a0db6141268a7110fef5dacd02fba212ec",
+  "baseCommit": "9267eef6fef1a16738dccbf4cd2e3e127855ffc5",
   "branch": "redesign/project-library",
   "assets": 185,
   "functions": 3,
-  "totalBytes": 47625818,
+  "totalBytes": 47630454,
   "files": [
     {
       "source": "404.html",
@@ -1146,8 +1146,8 @@
       "source": "scripts/gh-contribs.js",
       "role": "asset",
       "path": "assets/scripts/gh-contribs.js",
-      "sha256": "4779bfa212214a172de117250ddddf4b02b1fcb059fc8242e1f3a77a77109d59",
-      "bytes": 10822
+      "sha256": "c1bf8f20f20d8288eb12c1ea79fc635d81dae3413031b7d4a888def05aa01323",
+      "bytes": 11767
     },
     {
       "source": "scripts/homepage.js",
@@ -1244,8 +1244,8 @@
       "source": "styles/homepage.css",
       "role": "asset",
       "path": "assets/styles/homepage.css",
-      "sha256": "2eeee6d3122440354121c8ef89f52233b21c5e49d478677c11257f3f95bfd6bb",
-      "bytes": 24885
+      "sha256": "e85cb09020bdb91e65a0ef127c063ac1e32fbb3f6c233963cc7aae796757db6b",
+      "bytes": 28576
     },
     {
       "source": "styles/living-artwork.css",

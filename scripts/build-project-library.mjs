@@ -4,12 +4,13 @@ import {readFileSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
+import {renderFeaturedProject,libraryProject} from './project-details.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = name => readFileSync(path.join(root, name), 'utf8').replace(/\r\n/g, '\n');
 const catalogue = JSON.parse(read('data/projects.json'));
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const projects = catalogue.projects;
+const projects = catalogue.projects.map(libraryProject);
 // The generated homepage is the shared shell authority. H02 carries the
 // accepted B header/footer through this existing compile-time path.
 const homepage = read('index.html');
@@ -22,8 +23,8 @@ const siteHeader = extract(/<header class="site-header"[\s\S]*?<\/header>/)
   .replace('href="/projects"', 'href="/projects" aria-current="page"');
 const siteFooter = extract(/<footer class="site-footer">[\s\S]*?<\/footer>/) + '\n' +
   extract(/<div class="utility-controls site-utilities"[\s\S]*?<\/div>/);
-if (catalogue.schemaVersion !== 1 || projects.length !== 20 || new Set(projects.map(p => p.id)).size !== 20) throw Error('Expected the approved twenty unique projects');
-if (JSON.stringify([1,2,3].map(t => projects.filter(p => p.tier === t).length)) !== '[6,8,6]') throw Error('Expected 6/8/6 tiers');
+if (catalogue.schemaVersion !== 1 || !projects.length || new Set(projects.map(p => p.id)).size !== projects.length) throw Error('Expected unique project records');
+if (projects.filter(p=>p.tier===1).length!==6 || projects.some(p=>![1,2,3].includes(p.tier))) throw Error('Preserve the six flagships and supported collection tiers');
 for (const p of projects) {
   if (!/^[a-z0-9-]+$/.test(p.id) || !/^#[0-9a-f]{6}$/i.test(p.accent)) throw Error(`Invalid project identity: ${p.id}`);
   for (const link of p.links) if (new URL(link.url).protocol !== 'https:') throw Error(`Invalid destination: ${p.id}`);
@@ -35,7 +36,8 @@ for (const p of projects) {
   if (!Array.isArray(p.details?.capabilities) || p.details.capabilities.length > 3 || !Array.isArray(p.aliases) || !Array.isArray(p.discovery) || p.discovery.some(value=>!['released','web','developer','creative','workshop'].includes(value))) throw Error(`Invalid details/discovery: ${p.id}`);
   if (new Set(gallery.map(m=>m.id)).size !== gallery.length) throw Error(`Duplicate gallery media: ${p.id}`);
   for (const media of gallery) {
-    if (media.type !== 'image' || !media.alt || !media.caption || !media.title || media.width < 1 || media.height < 1 || !media.srcset?.some(asset=>asset.src===media.src) || !['published-first-party','public-site-capture'].includes(media.provenance?.clearance) || new URL(media.provenance.sourceUrl).protocol !== 'https:') throw Error(`Unreviewed gallery media: ${p.id}`);
+    const local = media.provenance?.clearance === 'owner-accepted-local-integration' && media.provenance.publication === 'hold' && media.provenance.captureDate && media.provenance.captureMode;
+    if (media.type !== 'image' || !media.alt || !media.caption || !media.title || media.width < 1 || media.height < 1 || !media.srcset?.some(asset=>asset.src===media.src) || !(local || ['published-first-party','public-site-capture'].includes(media.provenance?.clearance)) || new URL(media.provenance.sourceUrl).protocol !== 'https:') throw Error(`Unreviewed gallery media: ${p.id}`);
   }
   const galleryAssets = gallery.flatMap(media=>[...media.srcset, media.thumbnail, media.full]);
   if (galleryAssets.some(asset=>asset.width < 1 || asset.height < 1 || !asset.bytes || !/^[a-f0-9]{64}$/.test(asset.sha256))) throw Error(`Incomplete gallery derivative: ${p.id}`);
@@ -48,16 +50,19 @@ for (const p of projects) {
 }
 const image = (p, first) => {
   const c = p.media.cover;
-  // B uses side captions above 1250px, then full-width covers in 3/4/6-column shelves.
-  const sizes = p.tier === 1 ? '(max-width:600px) calc((100vw - 54px)/2), (max-width:1250px) 220px, 200px'
+  const sizes = p.tier === 1 ? '(max-width:600px) 54px, (max-width:1180px) 28vw, 160px'
     : p.tier === 2 ? '(max-width:600px) calc((100vw - 54px)/2), (max-width:1100px) 22vw, 260px'
-    : '(max-width:600px) calc((100vw - 54px)/2), (max-width:1100px) 28vw, 195px';
+    : '(max-width:600px) 82px, (max-width:1180px) 98px, 108px';
   return `<img src="${esc(c.src)}" srcset="${esc(c.srcset.map(v => `${v.src} ${v.width}w`).join(', '))}" sizes="${sizes}" width="${c.width}" height="${c.height}" alt="${esc(c.alt)}" ${first ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 };
 const capsule = p => `<a class="project-capsule" href="#project/${p.id}" data-project="${p.id}" style="--project-accent:${p.accent}" data-motion="${p.media.motion && p.media.motion.enabled !== false ? 'available' : 'static'}"${p.media.character ? ` data-character="${p.media.character.id}"` : ''} aria-label="Explore ${esc(p.name)}">
   <span class="cover">${image(p, p === projects[0])}<span class="cover-fallback" hidden>${esc(p.name)}</span><span class="selection-mark" aria-hidden="true">↗</span></span>
   <span class="card-label">${p.tier === 1 ? `<span class="card-category">${esc(p.category)}</span>` : ''}<strong>${esc(p.name)}</strong>${p.tier === 1 ? `<span class="card-note">${esc(p.line)}</span>` : ''}<span>${esc(p.status)}</span>${p.tier === 1 ? '<span class="card-open" aria-hidden="true">Explore project <b>↗</b></span>' : ''}</span>
 </a>`;
+const first=projects[0],firstMedia=first.media.gallery[0];
+// Ship the initial showcase as HTML too: no blank hero or shelf jump while
+// enhancement loads. Without JS these links open genuine full-size images.
+const initialGallery=`<div class="gallery-heading"><span class="gallery-title">${esc(firstMedia.title)}</span><a class="gallery-enlarge" href="${esc(firstMedia.full.src)}">Full screen ↗</a></div><figure><a class="gallery-stage" href="${esc(firstMedia.full.src)}"><img src="${esc(firstMedia.src)}" srcset="${esc([...firstMedia.srcset,firstMedia.full].map(v=>`${v.src} ${v.width}w`).join(', '))}" sizes="(max-width:600px) calc(100vw - 72px), (max-width:780px) 85vw, (max-width:1180px) 45vw, 660px" width="${firstMedia.width}" height="${firstMedia.height}" alt="${esc(firstMedia.alt)}" decoding="async" fetchpriority="high"></a><figcaption>${first.media.gallery.map((m,i)=>`<span class="gallery-caption-item${i===0?' is-current':''}"${i?' aria-hidden="true"':''}>${esc(m.caption)}</span>`).join('')}</figcaption></figure><div class="gallery-thumbs" style="--gallery-columns:3">${first.media.gallery.map(m=>`<a class="static-thumb" href="${esc(m.full.src)}"><img src="${esc(m.thumbnail.src)}" width="${m.thumbnail.width}" height="${m.thumbnail.height}" alt="" loading="lazy"><span>${esc(m.title)}</span></a>`).join('')}</div>`;
 const groups = [
   ['featured','featured','01 / Selected work','Independent by design.','Six projects with a world of their own.'],
   ['collection','collection','02 / The collection','More to discover.','Useful tools, curious ideas and creative work.'],
@@ -67,7 +72,7 @@ const sections = groups.map(([id,cls,kicker,title,description], i) => {
   const items = projects.filter(p => p.tier === i+1);
   return `<section class="project-section ${cls}" id="${id}" aria-labelledby="heading-${i+1}">
 <div class="section-heading"><div><p class="eyebrow">${kicker}</p><h2 id="heading-${i+1}">${title}</h2><p>${description}</p></div><span class="section-count">${String(items.length).padStart(2,'0')} projects</span></div>
-<div class="capsule-grid grid-${i+1}">${items.map(capsule).join('\n')}</div></section>`;
+${i===0?`<div id="feature-stage" class="project-detail feature-stage" style="--project-accent:${first.accent}" role="region" aria-labelledby="feature-title" tabindex="-1">${renderFeaturedProject(first,{galleryMarkup:initialGallery})}</div><div class="feature-navigation" hidden><span id="feature-count" class="mono"></span><div><button type="button" id="feature-prev" aria-label="Previous featured project">←</button><button type="button" id="feature-next" aria-label="Next featured project">→</button></div></div>`:''}<div class="capsule-grid grid-${i+1}"${i===2?` style="--workshop-count:${items.length}"`:''}>${items.map(capsule).join('\n')}</div></section>`;
 }).join('\n') + '\n<p id="selection-announcement" class="sr-only" role="status" aria-live="polite"></p><section id="selection" class="project-detail detail-panel" aria-labelledby="selection-title" tabindex="-1" hidden></section>';
 const details = `<section class="static-details" id="project-summaries" aria-labelledby="summaries-title"><h2 id="summaries-title">Explore the projects</h2>${projects.map(p => `<article id="project/${p.id}"><span id="project-${p.id}"></span><h3>${esc(p.name)}</h3><p>${esc(p.status)} · ${esc(p.category)}</p><p>${esc(p.description)}</p><ul>${p.details.capabilities.map(c=>`<li>${esc(c)}</li>`).join('')}</ul>${p.details.note?`<p>${esc(p.details.note)}</p>`:''}${p.technologies.length ? `<p>${p.technologies.map(esc).join(' · ')}</p>` : ''}${p.links.length ? p.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ↗</a>`).join('') : '<p>A public website, source or download is not yet available.</p>'}${p.media.gallery?.length?`<details><summary>Project screenshots</summary><ul>${p.media.gallery.map(m=>`<li><a href="${esc(m.full.src)}">${esc(m.title)} — view image</a><p>${esc(m.caption)}</p></li>`).join('')}</ul></details>`:''}<a href="#${groups[p.tier-1][0]}">Back to the collection ↑</a></article>`).join('\n')}</section>`;
 const output = '<!-- Generated by scripts/build-project-library.mjs from data/projects.json and projects/library.template.html. -->\n' + read('projects/library.template.html')
@@ -75,10 +80,11 @@ const output = '<!-- Generated by scripts/build-project-library.mjs from data/pr
   .replace('{{STATIC_DETAILS}}', details)
   .replace('{{SITE_HEADER}}', siteHeader)
   .replace('{{SITE_FOOTER}}', siteFooter)
+  .replaceAll('{{PROJECT_COUNT}}', String(projects.length))
   .replace('{{PROJECT_DATA}}', JSON.stringify(catalogue).replace(/</g, '\\u003c'));
 if (process.argv.includes('--check')) {
   if (read('projects/index.html') !== output) throw Error('Project page is stale. Run node scripts/build-project-library.mjs');
-  console.log('Project catalogue, media paths and generated page are current (20 projects; 6/8/6).');
+  console.log(`Project catalogue, media paths and generated page are current (${projects.length} projects; ${[1,2,3].map(t=>projects.filter(p=>p.tier===t).length).join('/')}).`);
 } else {
   writeFileSync(path.join(root, 'projects/index.html'), output);
   console.log('Generated projects/index.html from the shared catalogue.');

@@ -104,3 +104,9 @@ The owner accepted P07, then selected H01 B / Living Creative Hub and explicitly
 ## P08 — controlled release preparation
 
 The owner accepted H02 and selected the original H02 challenge for this release. [P08 candidate, commit scope and rollback gates](../release/P08-release-readiness.md) exclude the concurrent verification redesign without overwriting it. The reviewed release preview is http://127.0.0.1:43817/. No commit, push, merge or deployment has been performed.
+
+## Selected D — actual Projects page
+
+The owner selected **D** on 11 December 2026 and subsequently explicitly authorised implementing it on the actual Projects page. [D website integration, verification and rollback](26-d-website-integration.md): http://127.0.0.1:43818/projects. The [independent refined prototype](25-selected-d-prototype-refinement.md) remains at port 43807; B/C/D1 archives are unchanged. The smaller Workshop shelf, featured galleries and compact controls are integrated locally. Commits, pushes and deployment remain unauthorised; current app captures retain publication holds.
+
+The later [homepage hierarchy and artwork refinement](../homepage/H03-hierarchy-and-project-media.md) adds Blackvein to Workshop (21 projects total), replaces its homepage VSM slot and versions the VSM capsule using 404cache's source branding. Get Optimized's Projects capsule remains intact while the homepage restores the original book image. New art and existing screenshot publication holds remain in place; all prototypes and rollback snapshots are preserved.
