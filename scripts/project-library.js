@@ -7,19 +7,6 @@ import {escape,actions,tech,projectHref,renderProjectShowcase} from './project-d
  const cards=[...document.querySelectorAll('[data-project]')], panel=document.querySelector('#selection');
  const library=document.querySelector('#library'), view=document.querySelector('#project-view');
  const artwork=createProjectArtwork({projects,cards,panel,view});
- // Keep compact keyboard targets clear of the fixed utility stack at high
- // browser zoom. Large cover surfaces retain their normal scroll behaviour.
- document.addEventListener('focusin',event=>{
-  const target=event.target;
-  if(!target.closest('.project-library'))return;
-  requestAnimationFrame(()=>{
-   if(document.activeElement!==target||document.querySelector('dialog[open]'))return;
-   const box=target.getBoundingClientRect(),utility=document.querySelector('.utility-controls').getBoundingClientRect();
-   const header=document.querySelector('body>header').getBoundingClientRect();
-   if(box.height>innerHeight-header.bottom-16)return;
-   if(box.right>utility.left&&box.left<utility.right&&box.bottom>utility.top&&box.top<utility.bottom){window.scrollBy({top:box.bottom-utility.top+8,behavior:'instant'})}
-  });
- });
  let selected=null,filter='All',lastCard=null,gallery=null,showingDetail=false,detailId=null,returnScroll=0,returnViaHistory=false;
  function close(restore=false,keepArtwork=false){panel.hidden=true;cards.forEach(c=>c.setAttribute('aria-expanded','false'));selected=null;if(!keepArtwork)artwork.closeSelection();if(restore&&lastCard)lastCard.focus({preventScroll:true})}
  function select(id,keyboard=false,refresh=false){

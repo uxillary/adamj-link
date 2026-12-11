@@ -1,6 +1,6 @@
 # H01 — Homepage design exploration brief
 
-Prepared 11 December 2026 from the accepted Project Library and P07 qualification. **Do not implement until the owner accepts P07 and authorises H01.** This brief does not authorise commits, pushes, merges or deployment.
+Prepared 11 December 2026 from the accepted Project Library and P07 qualification. **Entry gate satisfied:** the owner explicitly accepted P07 and authorised H01 on 11 December 2026, retaining the documented manual checks as pending. The owner selected [H01 B](H01-prototypes.md) and authorised [H02 integration](H02-integration.md) on 11 December 2026. This brief does not authorise commits, pushes, merges or deployment.
 
 ## Objective and visual direction
 

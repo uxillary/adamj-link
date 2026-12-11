@@ -1,2 +1,12 @@
 # Local-only discovery records and visual review outputs
 .local/
+
+# Generated, allowlisted release output; never commit build products.
+dist/
+
+# Local credentials; production values belong in Cloudflare Pages settings.
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example

@@ -10,21 +10,18 @@ const read = name => readFileSync(path.join(root, name), 'utf8').replace(/\r\n/g
 const catalogue = JSON.parse(read('data/projects.json'));
 const esc = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const projects = catalogue.projects;
-// Existing homepage markup is the shell authority until a separately approved
-// site-wide template pass. Reuse it at generation time; no runtime HTML fetches.
+// The generated homepage is the shared shell authority. H02 carries the
+// accepted B header/footer through this existing compile-time path.
 const homepage = read('index.html');
 const extract = pattern => {
   const match = homepage.match(pattern);
   if (!match) throw Error('The shared homepage shell changed; review the library shell extraction');
   return match[0];
 };
-const siteHeader = extract(/<header class="relative sticky[\s\S]*?<\/header>/)
-  .replace('href="#writing"', 'href="/#writing"')
-  .replace('href="/projects"', 'href="/projects" aria-current="page"')
-  .replace('src="/public/AJ-inverted.png"', 'src="/public/brand/adamj-mark-64.webp" srcset="/public/brand/adamj-mark-64.webp 64w, /public/brand/adamj-mark-128.webp 128w" sizes="32px" width="32" height="32"')
-  .replace('h-px w-0 bg-brand', 'h-px w-full bg-brand');
+const siteHeader = extract(/<header class="site-header"[\s\S]*?<\/header>/)
+  .replace('href="/projects"', 'href="/projects" aria-current="page"');
 const siteFooter = extract(/<footer class="site-footer">[\s\S]*?<\/footer>/) + '\n' +
-  extract(/<div class="utility-controls[\s\S]*?<\/div>/).replace('role="group"', 'role="region"');
+  extract(/<div class="utility-controls site-utilities"[\s\S]*?<\/div>/);
 if (catalogue.schemaVersion !== 1 || projects.length !== 20 || new Set(projects.map(p => p.id)).size !== 20) throw Error('Expected the approved twenty unique projects');
 if (JSON.stringify([1,2,3].map(t => projects.filter(p => p.tier === t).length)) !== '[6,8,6]') throw Error('Expected 6/8/6 tiers');
 for (const p of projects) {

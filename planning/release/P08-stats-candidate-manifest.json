@@ -1,0 +1,1328 @@
+{
+  "schemaVersion": 1,
+  "candidateId": "be33282bd20a603ccbb4f2c1dcf4474e94f8e699408f2aa14195cb60eb8f89d1",
+  "textConvention": "UTF-8 text uses LF; binary/font/image bytes are copied unchanged",
+  "baseCommit": "03a554a0db6141268a7110fef5dacd02fba212ec",
+  "branch": "redesign/project-library",
+  "assets": 185,
+  "functions": 3,
+  "totalBytes": 47625818,
+  "files": [
+    {
+      "source": "404.html",
+      "role": "asset",
+      "path": "assets/404.html",
+      "sha256": "f329155cb5b24826f9b9d2db37b53f233d2f5d9d73cb419db667ee38ba7fafd3",
+      "bytes": 7073
+    },
+    {
+      "source": "_headers",
+      "role": "asset",
+      "path": "assets/_headers",
+      "sha256": "dc484aadf94bdf6c8b774330ca35b78e894510e21a4afd43bd115209b45cf020",
+      "bytes": 895
+    },
+    {
+      "source": "about.html",
+      "role": "asset",
+      "path": "assets/about.html",
+      "sha256": "b3e324374f3d77230f6cfebff01739240a7ddb9e38e20caecea4e71e2d1bcd63",
+      "bytes": 9386
+    },
+    {
+      "source": "contact.html",
+      "role": "asset",
+      "path": "assets/contact.html",
+      "sha256": "d0d1f0ed4e0bcd596a2dea28c1ce95bc2b0defe829cc08584b6e8f9336edc33f",
+      "bytes": 10555
+    },
+    {
+      "source": "data/homepage.json",
+      "role": "asset",
+      "path": "assets/data/homepage.json",
+      "sha256": "aa5f4d8246d57236cbac6e94aebf454ad7ac2b580c9416999d760bcfd509f73f",
+      "bytes": 96
+    },
+    {
+      "source": "data/projects.json",
+      "role": "asset",
+      "path": "assets/data/projects.json",
+      "sha256": "335af4a3bd0c5d6f2a4fabb6b76b000c0672dbc12ea25524fcacc2b4d07abd64",
+      "bytes": 58966
+    },
+    {
+      "source": "index.html",
+      "role": "asset",
+      "path": "assets/index.html",
+      "sha256": "205f8dbee363dd8a2f85cc2335dcf1677e3b03a7d6c141288568f96b1cd5a3cd",
+      "bytes": 15391
+    },
+    {
+      "source": "privacy.html",
+      "role": "asset",
+      "path": "assets/privacy.html",
+      "sha256": "d48c76d70d655e9da5993723fee0534d28207efa4cab0e2319a317cb16c42507",
+      "bytes": 9421
+    },
+    {
+      "source": "projects/index.html",
+      "role": "asset",
+      "path": "assets/projects/index.html",
+      "sha256": "892ee2ec79f0ae91de0c497a54cea3471ded47fc7dbded86e5d261b7843278b9",
+      "bytes": 80128
+    },
+    {
+      "source": "public/3d-cover-sm.png",
+      "role": "asset",
+      "path": "assets/public/3d-cover-sm.png",
+      "sha256": "9de6b70d261395e1eed3644c9ac1e614e6cd96c5f630f955e8fe2e5e989b3b74",
+      "bytes": 76265
+    },
+    {
+      "source": "public/404cache-card-subtitle.png",
+      "role": "asset",
+      "path": "assets/public/404cache-card-subtitle.png",
+      "sha256": "aa6822c5119100b8137387143e8edbe8e155eaaf1f7aa8c382a3e9d5d117bc7b",
+      "bytes": 1460156
+    },
+    {
+      "source": "public/404cache-card.png",
+      "role": "asset",
+      "path": "assets/public/404cache-card.png",
+      "sha256": "a3fd8286c746740007c4e5e703ed63ddbef30faff6e7b89dcd36ac865539a3c8",
+      "bytes": 175684
+    },
+    {
+      "source": "public/404cache-page.png",
+      "role": "asset",
+      "path": "assets/public/404cache-page.png",
+      "sha256": "5d8b5c57aaa7d5e87a18782be813e7145c290e8e334e78b77994024f9e698904",
+      "bytes": 197537
+    },
+    {
+      "source": "public/404cache-preview.png",
+      "role": "asset",
+      "path": "assets/public/404cache-preview.png",
+      "sha256": "9a9d41856d2fd91569d2dd4eb10526bf349834fcf18e643cd7ecfbc98497a14c",
+      "bytes": 422405
+    },
+    {
+      "source": "public/404cache-shadow-sm.png",
+      "role": "asset",
+      "path": "assets/public/404cache-shadow-sm.png",
+      "sha256": "2e4139757947e8de99d5a0c3244854caec8d0413fcc5e1b4658d2088539e9d62",
+      "bytes": 17624
+    },
+    {
+      "source": "public/404cache-shadow.png",
+      "role": "asset",
+      "path": "assets/public/404cache-shadow.png",
+      "sha256": "a2e9ef7c490ddd335af91019df7ab3a76ee7b5b188136ee93a480ac01c6ee359",
+      "bytes": 280192
+    },
+    {
+      "source": "public/404cache.png",
+      "role": "asset",
+      "path": "assets/public/404cache.png",
+      "sha256": "46b24011be01fb6b19d343166b4d5b58d53c6fa4b5d56272fcadded4c97e1f94",
+      "bytes": 140110
+    },
+    {
+      "source": "public/AJ-inverted.png",
+      "role": "asset",
+      "path": "assets/public/AJ-inverted.png",
+      "sha256": "8eb26d3268e615ce990cc916dc26877bdc75ea6ee4b375b8d081a5d15e1bcac2",
+      "bytes": 1378789
+    },
+    {
+      "source": "public/_headers",
+      "role": "asset",
+      "path": "assets/public/_headers",
+      "sha256": "0117dc1f1c8d7c846e654e91f805fda6b8c5881c49c0d6fdce15e5b9153f5c63",
+      "bytes": 91
+    },
+    {
+      "source": "public/aspartame-logo-caution.png",
+      "role": "asset",
+      "path": "assets/public/aspartame-logo-caution.png",
+      "sha256": "9551e86d8245284b30876f20963de6a78c5fd20187c075c3c7312d22e3f612d9",
+      "bytes": 124462
+    },
+    {
+      "source": "public/brand/adamj-mark-128.webp",
+      "role": "asset",
+      "path": "assets/public/brand/adamj-mark-128.webp",
+      "sha256": "a8e428757968309e540b56069e5eb7e01122daa5a74bab4b2d5bb330407af1d0",
+      "bytes": 3164
+    },
+    {
+      "source": "public/brand/adamj-mark-64.webp",
+      "role": "asset",
+      "path": "assets/public/brand/adamj-mark-64.webp",
+      "sha256": "19a7cdf4562f99f8263a48bd803de90d1c444cc07d979d58b43a8f761a81e7ac",
+      "bytes": 1318
+    },
+    {
+      "source": "public/clipsift-yt-thumb.png",
+      "role": "asset",
+      "path": "assets/public/clipsift-yt-thumb.png",
+      "sha256": "21628541fdbe34b858c2a47c68f59ee023059cb9eab2089635c09648f60473b5",
+      "bytes": 2113797
+    },
+    {
+      "source": "public/codex-assist.png",
+      "role": "asset",
+      "path": "assets/public/codex-assist.png",
+      "sha256": "bc1b374508b941a71ebddf79820bf3ac5b6312c0e9b265eee9da3c93c61edc50",
+      "bytes": 68637
+    },
+    {
+      "source": "public/contributions.json",
+      "role": "asset",
+      "path": "assets/public/contributions.json",
+      "sha256": "30e13303bd5749968a7d90c9f1a4b4e809ce9346cbce1192a2c33f03a35ed4fa",
+      "bytes": 5564
+    },
+    {
+      "source": "public/favicon.ico",
+      "role": "asset",
+      "path": "assets/public/favicon.ico",
+      "sha256": "83978770d3746eabb3f7ef2326b05ce587129fe8fca7ae2da442b1d10c3335c2",
+      "bytes": 1150
+    },
+    {
+      "source": "public/favicon/android-icon-144x144.png",
+      "role": "asset",
+      "path": "assets/public/favicon/android-icon-144x144.png",
+      "sha256": "50da02475703c6b2df9d1c4cf8394abdcfe116712fb27b6fee6fa2f0f9b2c9a4",
+      "bytes": 6184
+    },
+    {
+      "source": "public/favicon/android-icon-192x192.png",
+      "role": "asset",
+      "path": "assets/public/favicon/android-icon-192x192.png",
+      "sha256": "d7ab423d227bb3e29e4a0bed4fff37a1faff1e3d71a6661514cb3c54f139f2ed",
+      "bytes": 8459
+    },
+    {
+      "source": "public/favicon/android-icon-36x36.png",
+      "role": "asset",
+      "path": "assets/public/favicon/android-icon-36x36.png",
+      "sha256": "019dba08d500a09cdcd98155324d377a14f5ae055fb9e3434fc1d2b083d1943e",
+      "bytes": 1779
+    },
+    {
+      "source": "public/favicon/android-icon-48x48.png",
+      "role": "asset",
+      "path": "assets/public/favicon/android-icon-48x48.png",
+      "sha256": "3a7591eb026b2e6cb069225af719ca230b7cbf2bbc4d54f50f69d90f7667d0b7",
+      "bytes": 1858
+    },
+    {
+      "source": "public/favicon/android-icon-72x72.png",
+      "role": "asset",
+      "path": "assets/public/favicon/android-icon-72x72.png",
+      "sha256": "aa8b2670fda2853c6a3d1af03a16b6b29512720702d56a0fe95ef6a78a1c0f07",
+      "bytes": 2867
+    },
+    {
+      "source": "public/favicon/android-icon-96x96.png",
+      "role": "asset",
+      "path": "assets/public/favicon/android-icon-96x96.png",
+      "sha256": "9cdd36c00155242aa0197426d1ebd1822ce4cc3d7dc4d3f78db159d87a2b0435",
+      "bytes": 3829
+    },
+    {
+      "source": "public/favicon/apple-icon-114x114.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-114x114.png",
+      "sha256": "0fab939d15e3bf87ee01e02a889175f8d7ecdcc6a4c30c34efddff3d9a285e19",
+      "bytes": 4522
+    },
+    {
+      "source": "public/favicon/apple-icon-120x120.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-120x120.png",
+      "sha256": "994167b70b8a0fb392c7eca07f2b71f3576d13d24fed35cce1f667751f3f0b19",
+      "bytes": 4911
+    },
+    {
+      "source": "public/favicon/apple-icon-144x144.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-144x144.png",
+      "sha256": "50da02475703c6b2df9d1c4cf8394abdcfe116712fb27b6fee6fa2f0f9b2c9a4",
+      "bytes": 6184
+    },
+    {
+      "source": "public/favicon/apple-icon-152x152.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-152x152.png",
+      "sha256": "01532d33bb668f7372fce2e1609024b73d1c598dc1ed4dfff12c53f7931baf9c",
+      "bytes": 6592
+    },
+    {
+      "source": "public/favicon/apple-icon-180x180.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-180x180.png",
+      "sha256": "182b497c01c5e2c54559188401aedd61a29bad3560585f7d20142a66e3f54b1f",
+      "bytes": 8078
+    },
+    {
+      "source": "public/favicon/apple-icon-57x57.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-57x57.png",
+      "sha256": "f03b1f6de148684f4b0116e0322c47b88d97a0daf68dafe3e78d13b288a6aa1a",
+      "bytes": 2202
+    },
+    {
+      "source": "public/favicon/apple-icon-60x60.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-60x60.png",
+      "sha256": "680d3d759d22296a9aa7a1848db3fcef300d3a3fcb2bb2472989eeb4d44028a8",
+      "bytes": 2362
+    },
+    {
+      "source": "public/favicon/apple-icon-72x72.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-72x72.png",
+      "sha256": "aa8b2670fda2853c6a3d1af03a16b6b29512720702d56a0fe95ef6a78a1c0f07",
+      "bytes": 2867
+    },
+    {
+      "source": "public/favicon/apple-icon-76x76.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-76x76.png",
+      "sha256": "de0b5f9144d0be7dcef8889c08855d20dd728a1df240e595b8e1940b9d3c6c2b",
+      "bytes": 3000
+    },
+    {
+      "source": "public/favicon/apple-icon-precomposed.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon-precomposed.png",
+      "sha256": "b0fa5029cef4b0e41d972884bee6639bf963e513d149ad4ac55950eca0799f2f",
+      "bytes": 8982
+    },
+    {
+      "source": "public/favicon/apple-icon.png",
+      "role": "asset",
+      "path": "assets/public/favicon/apple-icon.png",
+      "sha256": "b0fa5029cef4b0e41d972884bee6639bf963e513d149ad4ac55950eca0799f2f",
+      "bytes": 8982
+    },
+    {
+      "source": "public/favicon/browserconfig.xml",
+      "role": "asset",
+      "path": "assets/public/favicon/browserconfig.xml",
+      "sha256": "da2caaf70e883c278988d4a37a299f6bd9fbd996db23c8c6324c224c26323aa3",
+      "bytes": 326
+    },
+    {
+      "source": "public/favicon/favicon-16x16.png",
+      "role": "asset",
+      "path": "assets/public/favicon/favicon-16x16.png",
+      "sha256": "6b364ed6c0b2e672a4f85001ad5e258531b979e700fa10c53ac75a3e3ecfd91d",
+      "bytes": 1046
+    },
+    {
+      "source": "public/favicon/favicon-32x32.png",
+      "role": "asset",
+      "path": "assets/public/favicon/favicon-32x32.png",
+      "sha256": "aa81d7503124fe79e8fc9f4596185b3c22400568d8bf15df58ce3f0a2f44fc82",
+      "bytes": 1639
+    },
+    {
+      "source": "public/favicon/favicon-96x96.png",
+      "role": "asset",
+      "path": "assets/public/favicon/favicon-96x96.png",
+      "sha256": "9cdd36c00155242aa0197426d1ebd1822ce4cc3d7dc4d3f78db159d87a2b0435",
+      "bytes": 3829
+    },
+    {
+      "source": "public/favicon/favicon.ico",
+      "role": "asset",
+      "path": "assets/public/favicon/favicon.ico",
+      "sha256": "83978770d3746eabb3f7ef2326b05ce587129fe8fca7ae2da442b1d10c3335c2",
+      "bytes": 1150
+    },
+    {
+      "source": "public/favicon/manifest.json",
+      "role": "asset",
+      "path": "assets/public/favicon/manifest.json",
+      "sha256": "85bca0c00e2aab82e1d5116c09fa2f11fa07e33b944c5a88dadc5e2e79934a70",
+      "bytes": 799
+    },
+    {
+      "source": "public/favicon/ms-icon-144x144.png",
+      "role": "asset",
+      "path": "assets/public/favicon/ms-icon-144x144.png",
+      "sha256": "50da02475703c6b2df9d1c4cf8394abdcfe116712fb27b6fee6fa2f0f9b2c9a4",
+      "bytes": 6184
+    },
+    {
+      "source": "public/favicon/ms-icon-150x150.png",
+      "role": "asset",
+      "path": "assets/public/favicon/ms-icon-150x150.png",
+      "sha256": "325a537decf3bdbdae69f7a86df090c4b3e7e127ecbac9e7aa70d0eb4d142d5a",
+      "bytes": 6588
+    },
+    {
+      "source": "public/favicon/ms-icon-310x310.png",
+      "role": "asset",
+      "path": "assets/public/favicon/ms-icon-310x310.png",
+      "sha256": "4843148d4d91b519a7e4082a0ddd50991efb00fc194b5c63a35b03d8ea683f96",
+      "bytes": 17710
+    },
+    {
+      "source": "public/favicon/ms-icon-70x70.png",
+      "role": "asset",
+      "path": "assets/public/favicon/ms-icon-70x70.png",
+      "sha256": "f69a379198240cd98f20b212b25edbb28d122f01e4663c73bf446e113e50ba4c",
+      "bytes": 2760
+    },
+    {
+      "source": "public/font-size-tweak.png",
+      "role": "asset",
+      "path": "assets/public/font-size-tweak.png",
+      "sha256": "5951094fc4dcf4cedd5ac30596f4371afda7f604aa783112c313d7f91742f66a",
+      "bytes": 25889
+    },
+    {
+      "source": "public/font-size.png",
+      "role": "asset",
+      "path": "assets/public/font-size.png",
+      "sha256": "82cf772b714192099cf16e04c8d4912a093edc26aa4e85d3d66368db010fa803",
+      "bytes": 35486
+    },
+    {
+      "source": "public/fonts/OFL.txt",
+      "role": "asset",
+      "path": "assets/public/fonts/OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "bytes": 4377
+    },
+    {
+      "source": "public/fonts/inter-latin.woff2",
+      "role": "asset",
+      "path": "assets/public/fonts/inter-latin.woff2",
+      "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90",
+      "bytes": 48368
+    },
+    {
+      "source": "public/gifs/404cache.gif",
+      "role": "asset",
+      "path": "assets/public/gifs/404cache.gif",
+      "sha256": "1252e548575a405c7d924b63a62b60a5b7a7ff6350a03e56791c702d01b385d6",
+      "bytes": 20575214
+    },
+    {
+      "source": "public/gifs/hexlabs.gif",
+      "role": "asset",
+      "path": "assets/public/gifs/hexlabs.gif",
+      "sha256": "bc4c1fa85f5601c9bd2ae6945e49e684882be7730d37b6735493f9086ae2f123",
+      "bytes": 15335352
+    },
+    {
+      "source": "public/goblin.png",
+      "role": "asset",
+      "path": "assets/public/goblin.png",
+      "sha256": "3626366140d2415aec21e12d98d7008226fab1e4a729b44c2bd706df3002c493",
+      "bytes": 46463
+    },
+    {
+      "source": "public/hex-labs-card.png",
+      "role": "asset",
+      "path": "assets/public/hex-labs-card.png",
+      "sha256": "9e5fa38dd0f8442887158703a93a6a931c9fb59da74c0dc0e82d0f43c876069c",
+      "bytes": 183186
+    },
+    {
+      "source": "public/hex-labs-thumb.png",
+      "role": "asset",
+      "path": "assets/public/hex-labs-thumb.png",
+      "sha256": "ca256679897f8c853a28d6afdab5dd0ff594e982d0ad29d837d313fb8395b233",
+      "bytes": 143757
+    },
+    {
+      "source": "public/icons.svg",
+      "role": "asset",
+      "path": "assets/public/icons.svg",
+      "sha256": "81d0215b2c361bcfec61be7086257b2946f599cfa9eac5a7d7bf9f2a9149db58",
+      "bytes": 6439
+    },
+    {
+      "source": "public/project-library/aiide-elma/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/300.webp",
+      "sha256": "fc7b16ba84e9f28853b470212f53ba7b2f9d264c92073ae81f3e15062df38eaa",
+      "bytes": 11402
+    },
+    {
+      "source": "public/project-library/aiide-elma/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/600.webp",
+      "sha256": "7390a040082afc97c2b4125aa57ecf65f42920d2f1cd498cc7e1a3e6aadfede6",
+      "bytes": 37018
+    },
+    {
+      "source": "public/project-library/aiide-elma/motion/01-background.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/motion/01-background.webp",
+      "sha256": "59b64bd3adff1ca409f8388d1aedca64ea90bf5b58d1f4de066dc46b74518d85",
+      "bytes": 274
+    },
+    {
+      "source": "public/project-library/aiide-elma/motion/02-digital-aperture.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/motion/02-digital-aperture.webp",
+      "sha256": "536477880ee24ba90607f48081a5f8ba3197357fba2f5180d4c294631fc4a7e5",
+      "bytes": 3612
+    },
+    {
+      "source": "public/project-library/aiide-elma/motion/03-green-light.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/motion/03-green-light.webp",
+      "sha256": "e2aa42fb14f8f8d488042544b73bfdaf65636d60f2a804249c7149dd09ff091c",
+      "bytes": 32108
+    },
+    {
+      "source": "public/project-library/aiide-elma/motion/05-focus-details.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/motion/05-focus-details.webp",
+      "sha256": "4bf6b55ba9a3185a51e512d9e14830c61b45b0858453306d79071152f798aae5",
+      "bytes": 184
+    },
+    {
+      "source": "public/project-library/aiide-elma/motion/06-branding.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/motion/06-branding.webp",
+      "sha256": "01c335cfd2a58520803ff2321034d6ff81e025b18a646a387ca8a1bbbb8b5729",
+      "bytes": 3672
+    },
+    {
+      "source": "public/project-library/aiide-elma/motion/character-shadow.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/motion/character-shadow.webp",
+      "sha256": "5c21b30902e486e87a58228545e3d1fb55406fa8e07b0e659b16a729e3b605f9",
+      "bytes": 17636
+    },
+    {
+      "source": "public/project-library/aiide-elma/motion/idle.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/motion/idle.webp",
+      "sha256": "760225eeb93407a7c833b9a56211c81ff71e41e8a82e9c08a644d13bc47ad259",
+      "bytes": 82698
+    },
+    {
+      "source": "public/project-library/aiide-elma/motion/working.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/aiide-elma/motion/working.webp",
+      "sha256": "5668b79f7cf8e7ed7f1c31c14b3c78161a595ead59cdf36703b58cdcfa7f4fdb",
+      "bytes": 86836
+    },
+    {
+      "source": "public/project-library/automated/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/automated/300.webp",
+      "sha256": "9a08321d956fa500a79d7ff70254c65ab517fb00d5346ccb71fe6802caf49304",
+      "bytes": 8892
+    },
+    {
+      "source": "public/project-library/automated/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/automated/600.webp",
+      "sha256": "4044029dfcee2b9cf6f489b416410304ba09da07c8cba2e1bdec2cbb115353de",
+      "bytes": 19354
+    },
+    {
+      "source": "public/project-library/brand/clipsift.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/brand/clipsift.webp",
+      "sha256": "b3bd679368a46b75e0d15c76360bb22e6a7e15f789aaae24aa5df0a7cb3b2e61",
+      "bytes": 4612
+    },
+    {
+      "source": "public/project-library/brand/font-size-tweak-pro.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/brand/font-size-tweak-pro.webp",
+      "sha256": "4748812738820bb8df8b13868374d0aac2e6c20e5e814abfc9be793a2db26bb3",
+      "bytes": 11362
+    },
+    {
+      "source": "public/project-library/clipsift/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/clipsift/300.webp",
+      "sha256": "ae03baf8362e31ef0643d732c3cfcc972bfd39031372939061ac5dfa89c083dd",
+      "bytes": 9190
+    },
+    {
+      "source": "public/project-library/clipsift/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/clipsift/600.webp",
+      "sha256": "bc7aa34d478bf5e513f6777ca921cb445c441682a6c1c8d04f8f7d593ab4b749",
+      "bytes": 25532
+    },
+    {
+      "source": "public/project-library/ember/300-core-r2.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/300-core-r2.webp",
+      "sha256": "99c8ed4845796242900eebdd746eea49c4e687795fc8987c6e00a82bb096348f",
+      "bytes": 27990
+    },
+    {
+      "source": "public/project-library/ember/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/300.webp",
+      "sha256": "6bc84c3ca2d2913ba3638d235bcf777d6f474813be96e5eb0064754917467f7f",
+      "bytes": 28310
+    },
+    {
+      "source": "public/project-library/ember/600-core-r2.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/600-core-r2.webp",
+      "sha256": "18b8ef843403c06a8220895068076594126083b9be71a970f67f74af5cd04dbd",
+      "bytes": 82264
+    },
+    {
+      "source": "public/project-library/ember/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/600.webp",
+      "sha256": "c66ad07d3403afd61ceaa82e7c0b73c99d2284f412ebbdcd5036d7a6b89265cf",
+      "bytes": 82802
+    },
+    {
+      "source": "public/project-library/ember/motion/01-background.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/motion/01-background.webp",
+      "sha256": "3344815f6c0e39001169596620e23c93d57b23c79c488778a0d8a1bd313508f1",
+      "bytes": 288
+    },
+    {
+      "source": "public/project-library/ember/motion/02-foundry.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/motion/02-foundry.webp",
+      "sha256": "e1e2cfa0140f932bd5562baba8f21812b610b58ca77567cd17cfca7bbdb939da",
+      "bytes": 72410
+    },
+    {
+      "source": "public/project-library/ember/motion/03-warmth-r2.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/motion/03-warmth-r2.webp",
+      "sha256": "0a1743c37ddd5d0f091f0045e705ce2ddc62edac522e0ca670f3ecb486f84d0d",
+      "bytes": 78748
+    },
+    {
+      "source": "public/project-library/ember/motion/04-crystal-r2.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/motion/04-crystal-r2.webp",
+      "sha256": "86f625a339f7dfda2456319814de6b3b3b358922b5423f016896d747b591d93a",
+      "bytes": 1924
+    },
+    {
+      "source": "public/project-library/ember/motion/06-branding.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/motion/06-branding.webp",
+      "sha256": "1966bfbc11578258c2b28f0c0771e4b20e95bc036354dcc3e70d3ee1a1c98dd8",
+      "bytes": 3924
+    },
+    {
+      "source": "public/project-library/ember/motion/07-embers.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/motion/07-embers.webp",
+      "sha256": "a77a607a6d10068149c87bf93d5ee89cf64e468fbbefd10c4e708ddb10bad6d3",
+      "bytes": 358
+    },
+    {
+      "source": "public/project-library/ember/motion/character-shadow.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/motion/character-shadow.webp",
+      "sha256": "788aa1f3bff5d9afa18665af35edd505f8be8d8c369aa2d1136fd9ef8fb929d8",
+      "bytes": 16658
+    },
+    {
+      "source": "public/project-library/ember/motion/idle.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ember/motion/idle.webp",
+      "sha256": "795cf33cadc8e09bb6fbd0bd96b9ab350e531436d991f93c3b9784ef2a435df5",
+      "bytes": 1870
+    },
+    {
+      "source": "public/project-library/ep-series/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ep-series/300.webp",
+      "sha256": "c69028b0961d5b89e15ab6f3049af4ab817142328917a02771e0c69cdd262b7f",
+      "bytes": 16646
+    },
+    {
+      "source": "public/project-library/ep-series/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/ep-series/600.webp",
+      "sha256": "deccb42d560bfbf56094e585f7630b572ce57f23751ef6835219376bd26d26ce",
+      "bytes": 57188
+    },
+    {
+      "source": "public/project-library/font-size-tweak-free/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-free/300.webp",
+      "sha256": "6aa9812c0ec9ff4a17141fb61b2241c083efb7846f070d219829ad3eb5e63381",
+      "bytes": 11740
+    },
+    {
+      "source": "public/project-library/font-size-tweak-free/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-free/600.webp",
+      "sha256": "1a0b3dac2d824ed15dbd2b0d0ae54850dc7d37b05b3f239ef5b1397723dc58e5",
+      "bytes": 33330
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/300.webp",
+      "sha256": "fecc3d5f2096fd7f9c5dff837f83de4f7820a4ff421ff6fa587c212e22f3f2a2",
+      "bytes": 19348
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/600.webp",
+      "sha256": "62327b5175abc3e216e7fd623e9ea17610948c9edf8ec3e15bc83407bf50e1a6",
+      "bytes": 56998
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/fine-tune-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/fine-tune-480.webp",
+      "sha256": "e156660f69865bd9f278ea32322614644a32be0908f3b79ea62efb461ce55b9c",
+      "bytes": 13000
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/fine-tune-900.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/fine-tune-900.webp",
+      "sha256": "b6a57e7c9d3e21723ee46d85c2eafe8d20c6405469ba55ae973a2536ec97d26f",
+      "bytes": 34942
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/fine-tune-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/fine-tune-full.webp",
+      "sha256": "bc4b4bd65daffe2ffdf8ee24803cce04a599f10cce3783cf32cfe311a72b4959",
+      "bytes": 62962
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/fine-tune-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/fine-tune-thumb.webp",
+      "sha256": "4efd9f1e94f93fa22de621091ed048b8dd29c4646a1ed9a6515707d8096e3df2",
+      "bytes": 3390
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/home-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/home-480.webp",
+      "sha256": "7e3b5cec7ed1a437ac591e5f45fd439b62105ec972dca137e87479e372d56c80",
+      "bytes": 14390
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/home-900.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/home-900.webp",
+      "sha256": "c38b8cb0a06095263c6c06e0ffabfd6cbcb809ebc18690738d90ee662c183387",
+      "bytes": 37670
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/home-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/home-full.webp",
+      "sha256": "adb73bd69acd0429087aede04d606bf2fe86d8350ff485e81f3333557a4c19be",
+      "bytes": 94172
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/home-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/home-thumb.webp",
+      "sha256": "2ec51c300909c8f988041169f523cd479025eb34489f66018bf51759293be748",
+      "bytes": 3492
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/preview-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/preview-480.webp",
+      "sha256": "7fcd7d27513763c70fb49f382a5fb9f4b34ee27fe0d76e0c3fbec803bfef4c90",
+      "bytes": 10858
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/preview-900.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/preview-900.webp",
+      "sha256": "661069815c75e55e76958e642ab6eee3ec2ce8389d32b76f5e768308857c6766",
+      "bytes": 28316
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/preview-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/preview-full.webp",
+      "sha256": "3618a1bcc442abd844420776c3fd4aa5d4895f1976781618778a907c5052e042",
+      "bytes": 54308
+    },
+    {
+      "source": "public/project-library/font-size-tweak-pro/gallery/preview-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/font-size-tweak-pro/gallery/preview-thumb.webp",
+      "sha256": "84804cb7a252fe11bbf5b881338a133abcbe209dfcb948e1612da8017a876a6a",
+      "bytes": 2892
+    },
+    {
+      "source": "public/project-library/get-optimized/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/get-optimized/300.webp",
+      "sha256": "a9a74e79d594e7b507e69b982a1adf0ca104cfe59bb1f8d825e52f80175d88fb",
+      "bytes": 18960
+    },
+    {
+      "source": "public/project-library/get-optimized/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/get-optimized/600.webp",
+      "sha256": "2a388358cef5b118650c00b27b207e1353c199328dc682076c15d3e712b20da2",
+      "bytes": 49862
+    },
+    {
+      "source": "public/project-library/gregg-ai/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/gregg-ai/300.webp",
+      "sha256": "80dd37df944f93afc8189568f181e5c7b6bf4e8ebca88f27377e4681ecab6177",
+      "bytes": 9268
+    },
+    {
+      "source": "public/project-library/gregg-ai/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/gregg-ai/600.webp",
+      "sha256": "f338b9510c66adc9410297f85fcbd619c6d7fb3846e6c8834a0f8b127e8bcefe",
+      "bytes": 23838
+    },
+    {
+      "source": "public/project-library/hex-colour-book/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/hex-colour-book/300.webp",
+      "sha256": "14986a0e72ae78b1786301742b9dd1465332ec9acaebc04f2ddb001f7f4a7247",
+      "bytes": 6556
+    },
+    {
+      "source": "public/project-library/hex-colour-book/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/hex-colour-book/600.webp",
+      "sha256": "1b5bbd1b91d74273c6c5aaedf3d42158aec0476e45a2c0fd33745d4e9a93ba74",
+      "bytes": 14862
+    },
+    {
+      "source": "public/project-library/hex-labs/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/hex-labs/300.webp",
+      "sha256": "d5dcef458142ae130082c97d18c04320bbd85d75e0b81e346edf0b48f329ae26",
+      "bytes": 33244
+    },
+    {
+      "source": "public/project-library/hex-labs/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/hex-labs/600.webp",
+      "sha256": "cdb9187ca141df6770cc7ce001a929ac2943c6cafa3543fa2509a7a2947d7a95",
+      "bytes": 110592
+    },
+    {
+      "source": "public/project-library/infinite-curios/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/infinite-curios/300.webp",
+      "sha256": "ccd5ff854c5437ad19d6a537d2663b44f7190b0a36ecf3c2f1d3265307911478",
+      "bytes": 9604
+    },
+    {
+      "source": "public/project-library/infinite-curios/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/infinite-curios/600.webp",
+      "sha256": "1d0f26fcc2ab3f0cf257f439256826345b1888627566d79007a3813d43a1b8e3",
+      "bytes": 24538
+    },
+    {
+      "source": "public/project-library/infinite-curios/gallery/website-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/infinite-curios/gallery/website-480.webp",
+      "sha256": "f1f960c03a9c10895682323da186a6322361d2d16cb15411c4c265aeca5656da",
+      "bytes": 11514
+    },
+    {
+      "source": "public/project-library/infinite-curios/gallery/website-900.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/infinite-curios/gallery/website-900.webp",
+      "sha256": "e901f09d0376c11eefd64b3337adbbe33ae9b8c73092e4f08db743b7cfcaf0cb",
+      "bytes": 27340
+    },
+    {
+      "source": "public/project-library/infinite-curios/gallery/website-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/infinite-curios/gallery/website-full.webp",
+      "sha256": "845a4a8ac374cc29f4bd0b8686670e7dd1516fac2f941d1a671d964841d060c2",
+      "bytes": 27870
+    },
+    {
+      "source": "public/project-library/infinite-curios/gallery/website-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/infinite-curios/gallery/website-thumb.webp",
+      "sha256": "855e86c469526da6d3bf49bb85a0032dbd12107a428680dae40b15c5d7753a77",
+      "bytes": 2992
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/300.webp",
+      "sha256": "280a76fb8c6009f1cd49622470266ab0dc655dfe9eaa4719d149884ae1463478",
+      "bytes": 12234
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/600.webp",
+      "sha256": "e8e4d0125bd94811d37d9295d596691f9f2c2a80fd0d05e73b794c79273a0172",
+      "bytes": 38426
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/gallery/log-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/gallery/log-480.webp",
+      "sha256": "5758ef52478bf07e95005d208ca7dffc7a9eedf0298788c921f972a977ea804e",
+      "bytes": 15190
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/gallery/log-900.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/gallery/log-900.webp",
+      "sha256": "713ad131d07b35ada65edb4857baf52c977089834a73b8f3c3ea1519994f8d30",
+      "bytes": 45332
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/gallery/log-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/gallery/log-full.webp",
+      "sha256": "bde7e97c7a1592bfd25acb508dc62fad46812d52e81590c5361e913c6a4562c3",
+      "bytes": 11636
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/gallery/log-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/gallery/log-thumb.webp",
+      "sha256": "80a9e8ee69166ed0b01aba76490a96b7b56d560c61d70c44d0250c08c2562796",
+      "bytes": 2538
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/gallery/overview-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/gallery/overview-480.webp",
+      "sha256": "468e0d9254fcd36cf3c37da4c654c4440088d8eb3bb695ec53e99d62d80a0781",
+      "bytes": 16656
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/gallery/overview-900.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/gallery/overview-900.webp",
+      "sha256": "70438a66ab7a2cf284efbbd39a39cb05dc606da65a619cbabd5fef6d82984b1b",
+      "bytes": 43632
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/gallery/overview-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/gallery/overview-full.webp",
+      "sha256": "ef82d0a2de73114f969b4f4cd59e6fc28df92baedbec3ea853172d80f1b83e77",
+      "bytes": 13278
+    },
+    {
+      "source": "public/project-library/maintenance-goblin/gallery/overview-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/maintenance-goblin/gallery/overview-thumb.webp",
+      "sha256": "93d221fdf0786aa19fc74bc7ccf9a406322095e7f68fc48862748d9b2f966189",
+      "bytes": 3566
+    },
+    {
+      "source": "public/project-library/offline-knowledge-usb/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/offline-knowledge-usb/300.webp",
+      "sha256": "431816eb98ef4395820d704cd6b8793567d26e61723145674730dc4ee293062e",
+      "bytes": 6846
+    },
+    {
+      "source": "public/project-library/offline-knowledge-usb/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/offline-knowledge-usb/600.webp",
+      "sha256": "870e7027764e5294b5aea73ded637214f5664e3c63e85b1d247f2bec682723fd",
+      "bytes": 14872
+    },
+    {
+      "source": "public/project-library/pure-scottish/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/pure-scottish/300.webp",
+      "sha256": "3527838a86978deda2f7b42dc217c10ba4991aa1ba31b94a95800c310b0bfa29",
+      "bytes": 18260
+    },
+    {
+      "source": "public/project-library/pure-scottish/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/pure-scottish/600.webp",
+      "sha256": "381cbb3f13ecac65cdce066d5d5d9f573fd7003d82a336665ba3ef38410afee7",
+      "bytes": 38876
+    },
+    {
+      "source": "public/project-library/synthtax/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/synthtax/300.webp",
+      "sha256": "ad07fa230637d700d42d8e74e424caecf1d75c4e1ed13807134090b16ea36b39",
+      "bytes": 8602
+    },
+    {
+      "source": "public/project-library/synthtax/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/synthtax/600.webp",
+      "sha256": "19c168f979b146fdd6b1253d9029f422fde522b75ba484dfac02726560dc03b7",
+      "bytes": 18198
+    },
+    {
+      "source": "public/project-library/tease/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/tease/300.webp",
+      "sha256": "594657cff74f7f28f41725e7c444c89d0efe33c68560cad668191c4bdcdc23f2",
+      "bytes": 9006
+    },
+    {
+      "source": "public/project-library/tease/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/tease/600.webp",
+      "sha256": "ca0ce17fff9b2ec5e42c52e14070355ba335ee1965fec36b709f7189c0c8c00f",
+      "bytes": 24078
+    },
+    {
+      "source": "public/project-library/utility-platform/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/utility-platform/300.webp",
+      "sha256": "55ee981ad5856b1651dae670a6f9146bcce191ee7a6ebaf424eaf2f4f74dca7a",
+      "bytes": 10108
+    },
+    {
+      "source": "public/project-library/utility-platform/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/utility-platform/600.webp",
+      "sha256": "d4f0190950c1122b1bc5d2c7f5ba54974b26191fa7632397b6d10ea9742c00f8",
+      "bytes": 21746
+    },
+    {
+      "source": "public/project-library/virtual-stock-market/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/virtual-stock-market/300.webp",
+      "sha256": "fac228cf037f540b10aa31e520ded5936e562be8f800c24a6bc57b0eb8d72fad",
+      "bytes": 12020
+    },
+    {
+      "source": "public/project-library/virtual-stock-market/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/virtual-stock-market/600.webp",
+      "sha256": "91b53de39b79cfd44cf40424c6216102b69293708674f884c23c0655afa0d2d2",
+      "bytes": 40272
+    },
+    {
+      "source": "public/project-library/zenplay/300.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/300.webp",
+      "sha256": "8fdb693b8d4040152dc098ac877084774e586748673dfda6c515eb6eab880809",
+      "bytes": 24922
+    },
+    {
+      "source": "public/project-library/zenplay/600.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/600.webp",
+      "sha256": "2408884ed102ad830bab189744051ff6c7e9def3719b298476e41440012f3061",
+      "bytes": 76090
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/mahjong-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/mahjong-480.webp",
+      "sha256": "25a82fe3189f91fda26d55af670e07b13c14bfb83895efce62508577f8d6290b",
+      "bytes": 27694
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/mahjong-900.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/mahjong-900.webp",
+      "sha256": "869b1dfd1e22ee0047f8a9cd14936208f4ebbbec2a30f00c6523c31d21b29772",
+      "bytes": 67118
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/mahjong-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/mahjong-full.webp",
+      "sha256": "befda71d333aea72d2fdcad7578dcea98b9c982604c4f27d41006b734406be1c",
+      "bytes": 621230
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/mahjong-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/mahjong-thumb.webp",
+      "sha256": "3b73658362ca555c67aa352a5455e4f6aded4adfa5a5fe21ff8788df3624fad9",
+      "bytes": 6300
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/solitaire-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/solitaire-480.webp",
+      "sha256": "3d34d6bb924c6b8af9bd740703f6e53ef3e92057548b8b255e925b4519e817e2",
+      "bytes": 14050
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/solitaire-900.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/solitaire-900.webp",
+      "sha256": "a6da0bd178837fda7202fbc196a8f811b89bb3137a8de8c02e753f093ccfdfeb",
+      "bytes": 36410
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/solitaire-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/solitaire-full.webp",
+      "sha256": "e4b68bb603643a7319753fdf1dd138858915d001a94d8a2c7af7b009d59f9d18",
+      "bytes": 776906
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/solitaire-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/solitaire-thumb.webp",
+      "sha256": "3d06ed84242b3aa521f206e39d4223391033fab5d64dd8a877baa8c235650a9b",
+      "bytes": 3692
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/sudoku-480.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/sudoku-480.webp",
+      "sha256": "b7fc7a34521efa950c33e406f28cbad9f71a15b91595e3c8bfdae039a6dd13c2",
+      "bytes": 29378
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/sudoku-full.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/sudoku-full.webp",
+      "sha256": "b3789d55b6a08e79c40af2161cd8ec9b44e9a08f20c2e79b28d1a58c41ac6c32",
+      "bytes": 50518
+    },
+    {
+      "source": "public/project-library/zenplay/gallery/sudoku-thumb.webp",
+      "role": "asset",
+      "path": "assets/public/project-library/zenplay/gallery/sudoku-thumb.webp",
+      "sha256": "58c019204940137fd1cb1828b08a5fbf0e87ee3bab28a62d6b9b2d78ff944c38",
+      "bytes": 9986
+    },
+    {
+      "source": "public/reddi-first.png",
+      "role": "asset",
+      "path": "assets/public/reddi-first.png",
+      "sha256": "226f3067ddc8685b787a88890be04c6ed09b3fcb1f1c008023f3e813adaeae2b",
+      "bytes": 71483
+    },
+    {
+      "source": "public/synthtax-preview.png",
+      "role": "asset",
+      "path": "assets/public/synthtax-preview.png",
+      "sha256": "0dca35c5f16bca51cc47f65557997684dfd6bd353b6ccac14770f9852958847a",
+      "bytes": 35672
+    },
+    {
+      "source": "public/youtube-tracker.png",
+      "role": "asset",
+      "path": "assets/public/youtube-tracker.png",
+      "sha256": "a2d882a905bc644556a940a636dbb8799c74c13c11655e52071ca2697d10ae60",
+      "bytes": 244986
+    },
+    {
+      "source": "robots.txt",
+      "role": "asset",
+      "path": "assets/robots.txt",
+      "sha256": "78877bca239387b6b7797b61e0c64a6985e82d94d7b305f120df4ed756bf54c8",
+      "bytes": 64
+    },
+    {
+      "source": "scripts/gh-contribs.js",
+      "role": "asset",
+      "path": "assets/scripts/gh-contribs.js",
+      "sha256": "4779bfa212214a172de117250ddddf4b02b1fcb059fc8242e1f3a77a77109d59",
+      "bytes": 10822
+    },
+    {
+      "source": "scripts/homepage.js",
+      "role": "asset",
+      "path": "assets/scripts/homepage.js",
+      "sha256": "84dcf5a9fbf9218f3b7e7ee96f8868c67650f2ae631dfd528815d6a89a16ddca",
+      "bytes": 492
+    },
+    {
+      "source": "scripts/human-challenge.js",
+      "role": "asset",
+      "path": "assets/scripts/human-challenge.js",
+      "sha256": "b91a8891df4ce44561746f3a5d01662bd387ef7f688ee6b93d55b8dbb62401c0",
+      "bytes": 3106
+    },
+    {
+      "source": "scripts/infinite-curios-posts.js",
+      "role": "asset",
+      "path": "assets/scripts/infinite-curios-posts.js",
+      "sha256": "00fbe17b0a59efee6c5d5755f4aa1262f551ab39ea8962398fb72f9f258a19f9",
+      "bytes": 2508
+    },
+    {
+      "source": "scripts/living-artwork.js",
+      "role": "asset",
+      "path": "assets/scripts/living-artwork.js",
+      "sha256": "142c3d3e763d7b0d5b5b025b974de8ef2c2de01ec4c4a8d3bde1def5a13bd75e",
+      "bytes": 12840
+    },
+    {
+      "source": "scripts/main.js",
+      "role": "asset",
+      "path": "assets/scripts/main.js",
+      "sha256": "779606a17e7c02c7c95b28433bf23bab6bda252fb3c7631daad1c2f71109f552",
+      "bytes": 21795
+    },
+    {
+      "source": "scripts/media-gallery.js",
+      "role": "asset",
+      "path": "assets/scripts/media-gallery.js",
+      "sha256": "bc84fa33cd7cb47d263a959fe42e29fd39e25d643f0cd9f55c4c12bd5201956d",
+      "bytes": 6427
+    },
+    {
+      "source": "scripts/project-artwork.js",
+      "role": "asset",
+      "path": "assets/scripts/project-artwork.js",
+      "sha256": "e6d1175fc89524a8642c2e220b0468f9f7ec2a449a2966037973339b4e7369a0",
+      "bytes": 6555
+    },
+    {
+      "source": "scripts/project-details.js",
+      "role": "asset",
+      "path": "assets/scripts/project-details.js",
+      "sha256": "d4e59baa5cf07ee8aa5a58ee8ea863228732faa46aff7a5b5214e743262eff36",
+      "bytes": 1945
+    },
+    {
+      "source": "scripts/project-library.js",
+      "role": "asset",
+      "path": "assets/scripts/project-library.js",
+      "sha256": "06cd3b9efb55e9d0ae767d304d77c3fca23231ac0a932cec6248317f7cc882a6",
+      "bytes": 8359
+    },
+    {
+      "source": "scripts/tailwind-config.js",
+      "role": "asset",
+      "path": "assets/scripts/tailwind-config.js",
+      "sha256": "b0ef3741e3d8c6b0a520aa8d65ffcbd79f2ce5f67e9f8cf42a5d456e539e2c1e",
+      "bytes": 133
+    },
+    {
+      "source": "scripts/theme.js",
+      "role": "asset",
+      "path": "assets/scripts/theme.js",
+      "sha256": "165fbd4c16f81cd863ad791ee1f538dd0bd15bfb8c883d6b1df44d070c86ffae",
+      "bytes": 174
+    },
+    {
+      "source": "site-info.html",
+      "role": "asset",
+      "path": "assets/site-info.html",
+      "sha256": "c1ab8d25afa855ab84388271551d7f9ab8d06709b8b31d9f81b5d058955a5576",
+      "bytes": 9172
+    },
+    {
+      "source": "sitemap.xml",
+      "role": "asset",
+      "path": "assets/sitemap.xml",
+      "sha256": "d6078b99f9ea1710de94f4fcb224f754ff358efec047d51bebabe28e4b2d8936",
+      "bytes": 481
+    },
+    {
+      "source": "styles/homepage.css",
+      "role": "asset",
+      "path": "assets/styles/homepage.css",
+      "sha256": "2eeee6d3122440354121c8ef89f52233b21c5e49d478677c11257f3f95bfd6bb",
+      "bytes": 24885
+    },
+    {
+      "source": "styles/living-artwork.css",
+      "role": "asset",
+      "path": "assets/styles/living-artwork.css",
+      "sha256": "ac59b9f204753cdb726ab1b80d8ef698bb504f2ad81073da42d602d5159c02a8",
+      "bytes": 1632
+    },
+    {
+      "source": "styles/main.css",
+      "role": "asset",
+      "path": "assets/styles/main.css",
+      "sha256": "ac90513d0ffda2a3b202785b18fbb4fb1615efc96e940dec89003ec83ae37ec3",
+      "bytes": 71785
+    },
+    {
+      "source": "styles/media-gallery.css",
+      "role": "asset",
+      "path": "assets/styles/media-gallery.css",
+      "sha256": "7bd194399691b0f7d1687bfa40ea67385b0ca6f4696e5f13827dfcaee38392ee",
+      "bytes": 4310
+    },
+    {
+      "source": "styles/project-components.css",
+      "role": "asset",
+      "path": "assets/styles/project-components.css",
+      "sha256": "01d1de7db3bfff2a07dd8436cdccf13724b08dffe87dc45c1bc498d6a987990c",
+      "bytes": 5580
+    },
+    {
+      "source": "styles/projects.css",
+      "role": "asset",
+      "path": "assets/styles/projects.css",
+      "sha256": "708ebd65365b57e0f984c2b855ddf65beeb0b51e82b110d2067740dcae8139c4",
+      "bytes": 19543
+    },
+    {
+      "source": "styles/site-shell.css",
+      "role": "asset",
+      "path": "assets/styles/site-shell.css",
+      "sha256": "3cec09aeecea39fbfeb5a636b3685bae602545ae2e20b887128506985375cb0e",
+      "bytes": 6419
+    },
+    {
+      "source": "styles/tokens.css",
+      "role": "asset",
+      "path": "assets/styles/tokens.css",
+      "sha256": "dba5c08ab9f05be9cd58d0a61fc59288c3b17b6f231dceb4da3721e77a859b92",
+      "bytes": 2679
+    },
+    {
+      "source": "terms.html",
+      "role": "asset",
+      "path": "assets/terms.html",
+      "sha256": "7cedef5587cc7a13be5254f352375675e550caab91d25af68e70a317bcee5343",
+      "bytes": 9139
+    },
+    {
+      "source": "functions/api/contact.js",
+      "role": "function",
+      "path": "functions/api/contact.js",
+      "sha256": "3c5e83953c8eaf71eb8ec22cc796b1a78ed63677218ef80ab5a0ad848492889b",
+      "bytes": 1711
+    },
+    {
+      "source": "functions/api/infinite-curios-latest.js",
+      "role": "function",
+      "path": "functions/api/infinite-curios-latest.js",
+      "sha256": "b81b833699e1d6be329fea9be50140f480d4529aabfe2afdee714c6817921d47",
+      "bytes": 1727
+    },
+    {
+      "source": "functions/api/views.js",
+      "role": "function",
+      "path": "functions/api/views.js",
+      "sha256": "4aed448e1f2fda770a658d2ad27471d961a397a0482a9f233ef2d0a19789298d",
+      "bytes": 2042
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # P07 — Final polish and qualification
 
-11 December 2026 · `redesign/project-library` · **Ready for owner acceptance before H01.**
+11 December 2026 · `redesign/project-library` · **OWNER ACCEPTED — H01 explicitly authorised, 11 December 2026.**
 
 P06 is explicitly accepted in the owner's P07 brief. That acceptance includes the latest transparent collection/search controls and a single floating Play/Pause control, starting on Play. The complete accepted working tree, including uncommitted P06 files, was archived before this stage in ignored `.local/project-library/p07/accepted-p06.zip`. No commit, push, merge or deployment was performed.
 
@@ -86,4 +86,4 @@ The shared tokens, capsule/detail styles, project metadata, gallery and `LivingA
 - [ ] Inspect the attached desktop/tablet/mobile and native zoom evidence on the owner's display; confirm optical balance, accent light, legibility and unchanged artwork at 200/400%.
 - [ ] Before any later production release, verify deployed cache/CSP/font behaviour, slow-network loading and live contact delivery with an explicitly authorised test message. No production release or message is authorised by P07.
 
-The [H01 homepage handover brief](../homepage/H01-brief.md) is preparation only. **Stop for owner acceptance of P07 before implementing H01.**
+The owner subsequently answered **“Yes — accept P07 and proceed with H01”** on 11 December 2026, explicitly retaining the documented screen-reader, physical-device and deployed-service checks as pending. This satisfies the H01 entry gate; it does not mark the unchecked manual items above as passed. [H01 prototypes and review](../homepage/H01-prototypes.md) now await visual acceptance before H02.

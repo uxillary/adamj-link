@@ -1064,7 +1064,15 @@
         "CCTV",
         "video review"
       ],
-      "discovery": []
+      "discovery": [],
+      "lifecycle": {
+        "phase": "alpha",
+        "release": {
+          "version": "0.1.0",
+          "publishedAt": "2026-09-13",
+          "url": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0"
+        }
+      }
     },
     {
       "id": "infinite-curios",
@@ -1418,7 +1426,10 @@
       "aliases": [],
       "discovery": [
         "creative"
-      ]
+      ],
+      "publication": {
+        "purchaseUrl": "https://www.amazon.co.uk/dp/B0F9B2MN62"
+      }
     },
     {
       "id": "virtual-stock-market",

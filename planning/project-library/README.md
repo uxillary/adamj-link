@@ -95,6 +95,12 @@ Owner refinements applied 11 December: the collection/search bar is aligned and 
 
 [P06 details, galleries and discovery](23-p06-details-galleries-discovery.md) records the refined inline/expanded details, shared gallery, selected public media, navigation and verification. Open http://127.0.0.1:43807/projects; compare the accepted P05.1 baseline at http://127.0.0.1:43809/projects and retained P05 motion environment at http://127.0.0.1:43808/. This acceptance gate was subsequently satisfied by the explicit P07 owner brief. No commit, push, merge or deployment is authorised.
 
-## Current milestone — P07 qualification and H01 handover
+## H02 — owner accepted
 
-The P07 owner brief explicitly accepts P06. [P07 qualification, visual evidence and manual checklist](24-p07-qualification.md) are ready for review. The preview remains http://127.0.0.1:43807/projects; the complete accepted P06 working-tree baseline is separately previewable at http://127.0.0.1:43810/projects. [H01 homepage brief](../homepage/H01-brief.md) is prepared without changing the homepage. **Stop for owner acceptance before H01.** No commits, pushes, merges or deployments.
+The owner accepted P07, then selected H01 B / Living Creative Hub and explicitly authorised H02 on 11 December. [The integrated homepage](http://127.0.0.1:43807/) now shares its accepted navigation/footer/utilities with [Projects](http://127.0.0.1:43807/projects) and secondary pages. The library composition/artwork and all seven non-home main HTML regions are preserved.
+
+[H02 integration, evidence, results and limitations](../homepage/H02-integration.md) are ready for review. [H01 A/B/baseline comparison](http://127.0.0.1:43812/) remains isolated and preserved. The [P07 manual checklist](24-p07-qualification.md) still carries genuine screen-reader, physical-device and deployed-service items. **Stop for owner review before any controlled release.** No commits, pushes, merges or deployments are authorised.
+
+## P08 — controlled release preparation
+
+The owner accepted H02 and selected the original H02 challenge for this release. [P08 candidate, commit scope and rollback gates](../release/P08-release-readiness.md) exclude the concurrent verification redesign without overwriting it. The reviewed release preview is http://127.0.0.1:43817/. No commit, push, merge or deployment has been performed.

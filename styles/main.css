@@ -198,14 +198,14 @@ html, body { overflow-x: hidden; }
   align-items:center;
   gap:.55rem;
   margin-bottom:2.25rem;
-  color:#71717a;
+  color:var(--text-soft);
   font-size:.78rem;
   font-weight:600;
   letter-spacing:.08em;
   text-transform:uppercase;
 }
 .secondary-orientation a{ color:inherit; transition:color .18s ease; }
-.secondary-orientation a:hover{ color:#55e6a5; }
+.secondary-orientation a:hover{ color:var(--brand-ink); }
 .secondary-orientation .separator{ color:#3f3f46; }
 .secondary-heading{
   padding-bottom:2rem;
@@ -257,7 +257,7 @@ html, body { overflow-x: hidden; }
 }
 .secondary-section a:hover,
 .secondary-meta-links a:hover{ color:#55e6a5; text-decoration-color:#55e6a5; }
-.secondary-note{ margin-top:1.25rem; color:#71717a!important; font-size:.78rem; }
+.secondary-note{ margin-top:1.25rem; color:var(--text-soft)!important; font-size:.78rem; }
 .secondary-continue{
   display:flex;
   align-items:center;
@@ -268,7 +268,7 @@ html, body { overflow-x: hidden; }
   border-block:1px solid rgba(63,63,70,.55);
 }
 .secondary-continue p{
-  color:#71717a;
+  color:var(--text-soft);
   font-size:.72rem;
   font-weight:700;
   letter-spacing:.12em;
@@ -280,7 +280,7 @@ html, body { overflow-x: hidden; }
   font-weight:600;
   transition:color .18s ease, transform .18s ease;
 }
-.secondary-continue a:hover{ color:#fff; transform:translateX(2px); }
+.secondary-continue a:hover{ color:var(--brand-ink); transform:translateX(2px); }
 .secondary-meta-links{ display:flex; flex-wrap:wrap; gap:.75rem 1.25rem; }
 .secondary-meta-links a{ font-size:.9rem; }
 .secondary-page .site-footer{ margin-top:4rem; }
@@ -299,6 +299,9 @@ html:not(.dark) .secondary-section li{ color:#52525b; }
 html:not(.dark) .secondary-section a,
 html:not(.dark) .secondary-meta-links a{ color:#27272a; }
 html:not(.dark) .secondary-continue a{ color:#087a50; }
+/* H02: retain secondary layouts while qualifying their small labels in both themes. */
+html:not(.dark) .secondary-shell .eyebrow{ color:var(--brand-ink); }
+.secondary-shell #contactForm label{ color:var(--text-soft); }
 
 @media (max-width:640px){
   .secondary-page > header > div:last-child{ width:min(100% - 2rem, 72rem); }
