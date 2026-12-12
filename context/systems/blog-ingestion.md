@@ -36,6 +36,11 @@ Each article includes:
 - publication date
 - destination URL
 
+The badge uses the first non-empty RSS `<category>` from the blog's post tags.
+Editorial tag order is controlled in the blog repo; the hosting comparison puts
+`Hosting` first. Older feeds retain recognised section labels such as `Guide` or
+`Tool`; category-independent URLs without tags use `Article`, never a post slug.
+
 ---
 
 ## Blog Counter

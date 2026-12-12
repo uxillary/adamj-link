@@ -34,8 +34,22 @@ export const onRequestGet = async ({ request }) => {
       url.hostname = CURRENT_HOST;
       url.protocol = "https:";
     }
-    const seg = url.pathname.split("/")[2] || "";
-    const category = decodeURIComponent(seg);
+    // RSS tag order belongs to the blog. Never turn a canonical post slug into a badge.
+    const decodeCategory = value => value
+      .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+      .replace(/&(amp|lt|gt|quot|apos|#x[0-9a-f]+|#[0-9]+);/gi, (match, entity) => {
+        const named = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" };
+        const key = entity.toLowerCase();
+        if (key in named) return named[key];
+        const code = key.startsWith('#x') ? parseInt(key.slice(2), 16) : Number(key.slice(1));
+        return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff)
+          ? String.fromCodePoint(code) : match;
+      }).trim();
+    const tags = [...b.matchAll(/<category(?:\s[^>]*)?>([\s\S]*?)<\/category>/gi)]
+      .map(match => decodeCategory(match[1])).filter(Boolean);
+    const parts = url.pathname.split('/').filter(Boolean);
+    const legacy = { guides: 'Guide', tutorials: 'Tutorial', tools: 'Tool', news: 'News', essays: 'Essay' };
+    const category = tags[0] || (parts[0] === 'blog' && parts.length >= 3 && legacy[parts[1].toLowerCase()]) || 'Article';
 
     items.push({ title, link: url.toString(), pubDate, summary: desc, category });
   }
