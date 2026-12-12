@@ -1700,9 +1700,644 @@
       }
     },
     {
+      "id": "blackvein",
+      "name": "Blackvein",
+      "tier": 2,
+      "category": "Games",
+      "status": "In development",
+      "line": "Extract. Bind. Ascend.",
+      "description": "An occult industrial creature RPG where your companions shape both your adventures and your settlement. Descend into procedural dungeons, build out your mining equipment and restore a pixel-art frontier through turn-based battles, crafting and idle production.",
+      "technologies": [
+        "TypeScript",
+        "Phaser",
+        "Vite"
+      ],
+      "links": [],
+      "accent": "#bd8867",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/blackvein/v1/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/blackvein/v1/300.webp",
+              "width": 300,
+              "height": 450,
+              "bytes": 55904,
+              "sha256": "f025f587029ce1f5a836879464682e5f47d31e383d232abec36fbf641dd40402"
+            },
+            {
+              "src": "/public/project-library/blackvein/v1/600.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 191270,
+              "sha256": "b98bc3137430862da74051f99440ffa50101f787da4d8e568a389bb150d6407a"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Blackvein — violet stone title above its foundry, hooded explorer and mineral turtle companion",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-approved",
+            "createdAt": "2026-12-11",
+            "sourceSha256": "b8a19212c382f3d370a40d35c95e7e9b2885ce6c964e3910b9231c7bc39e3227",
+            "reference": "current Blackvein brand kit",
+            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
+            "publicationApprovedAt": "2026-12-12"
+          }
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Procedural dungeons across three environments, with guarded caches and saved runs",
+          "Expanded mining routes, explorer and companion equipment, and fuelled furnace crafting",
+          "Companion memories, a keepsake room and railway expeditions with branching restoration"
+        ],
+        "note": "In development across shared web, Reddit and desktop previews. Recent work also adds Nate’s story, corruption choices and save import/recovery. Steam remains the long-term target; native packaging and Steamworks are not connected. Blackvein remains a working title."
+      },
+      "aliases": [
+        "Deepvein",
+        "crypto-game"
+      ],
+      "discovery": [
+        "workshop",
+        "creative"
+      ],
+      "latest": "New depths: procedural dungeons, expanded mining and companion stories."
+    },
+    {
+      "id": "btc-m8k",
+      "name": "M8K",
+      "tier": 2,
+      "category": "Games",
+      "status": "Local prototype",
+      "line": "Insert nothing. Play free.",
+      "description": "A retro Bitcoin arcade with quick-play games, pixel characters and a little collection to make your own. Catch coins, time your next block, explore a free hourly roll and reveal a daily scratch card — all in a charcoal-and-orange world built around small wins.",
+      "latest": "A Bitcoin arcade with quick-play games, pixel characters and daily challenges.",
+      "technologies": [
+        "JavaScript",
+        "Node.js",
+        "SQLite",
+        "HTML / CSS"
+      ],
+      "links": [],
+      "accent": "#ff9844",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/btc-m8k/v2/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/btc-m8k/v2/300.webp",
+              "width": 300,
+              "height": 450,
+              "bytes": 16554,
+              "sha256": "9081bafeadf46a7db1562f46de6196d14bbea998f709fb0a66e22b5bf5d369cd"
+            },
+            {
+              "src": "/public/project-library/btc-m8k/v2/600.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 40572,
+              "sha256": "e111adb99721f752c18cc94da76e8acd295f82dd6f3a02c3f2bc2e1649611121"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "M8K — clean charcoal pixel arcade cabinets, muted orange Bitcoin lettering and a small bit-bot",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-approved",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "0290bb9dcaeaa402e24c570f02d2cd69b9fba0a44f72ed1b4d75139cba07b1ff",
+            "reference": "M8K Retro Bitcoin arcade website: charcoal surfaces, restrained pixel graphics and orange accents",
+            "note": "Owner-selected second variation closer to the website’s visual style. Promotional artwork, not an application screenshot. Original variation preserved.",
+            "publicationApprovedAt": "2026-12-12"
+          }
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Coin Catcher and Stack Attack, with device bests and daily challenges",
+          "Pixel avatars, selectable backdrops, earned badges and cabinet colours",
+          "Server-backed demo rolls, daily scratch cards and persistent activity history"
+        ],
+        "note": "Local prototype with fictional demo sats; no real funds, deposits or payouts. Skill-game scores and cosmetic progress stay on the device. A public release is not yet available."
+      },
+      "aliases": [
+        "btc-m8k",
+        "Bitcoin arcade",
+        "Bitcoin faucet"
+      ],
+      "discovery": [
+        "creative",
+        "workshop"
+      ]
+    },
+    {
+      "id": "pure-scottish",
+      "name": "Pure Scottish",
+      "tier": 2,
+      "category": "Publishing",
+      "status": "Book in progress",
+      "line": "Scots words. Big personality.",
+      "description": "An illustrated, humorous collection of Scots vocabulary and Scottish slang, currently in development.",
+      "technologies": [
+        "Canva authoring",
+        "PNG/PDF exports",
+        "print/KDP planning"
+      ],
+      "links": [],
+      "accent": "#73c7ce",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/pure-scottish/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/pure-scottish/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/pure-scottish/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Pure Scottish project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Scots vocabulary",
+          "Illustrated humour"
+        ],
+        "note": ""
+      },
+      "aliases": [],
+      "discovery": [
+        "creative",
+        "workshop"
+      ]
+    },
+    {
+      "id": "get-optimized",
+      "name": "Get Optimized",
+      "tier": 2,
+      "category": "Publishing",
+      "status": "Book & website",
+      "line": "Make sense of search.",
+      "description": "A practical SEO book by A J Charles, paired with a learning website and a public experiment: can an SEO book use its own advice to rank?",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "Tailwind CSS",
+        "static content"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://get-optimized.pages.dev"
+        }
+      ],
+      "accent": "#79bfd6",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/get-optimized/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/get-optimized/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/get-optimized/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Get Optimized project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Published practical SEO book",
+          "Companion learning-resource website",
+          "A public experiment applying the book’s own SEO advice"
+        ],
+        "note": ""
+      },
+      "aliases": [],
+      "discovery": [
+        "creative"
+      ],
+      "publication": {
+        "purchaseUrl": "https://www.amazon.co.uk/dp/B0F9B2MN62"
+      }
+    },
+    {
+      "id": "font-size-tweak-free",
+      "name": "Font Size Tweak Free",
+      "tier": 2,
+      "category": "Tools",
+      "status": "Released · v1.1.0",
+      "line": "A clearer everyday Windows.",
+      "description": "A free portable utility for classic Windows font metrics, with a sample preview and restore controls.",
+      "technologies": [
+        "Python",
+        "Tkinter",
+        "Windows registry",
+        "PyInstaller"
+      ],
+      "links": [
+        {
+          "label": "View release",
+          "url": "https://github.com/uxillary/font-size-tweak/releases/latest"
+        },
+        {
+          "label": "Visit website",
+          "url": "https://uxillary.github.io/font-size-tweak/"
+        },
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/font-size-tweak"
+        }
+      ],
+      "accent": "#79bdb9",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/font-size-tweak-free/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/font-size-tweak-free/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/font-size-tweak-free/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Font Size Tweak Free project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Portable Windows utility",
+          "Classic font metrics",
+          "Sample preview and restore controls"
+        ],
+        "note": ""
+      },
+      "aliases": [
+        "FST Free",
+        "Windows fonts"
+      ],
+      "discovery": [
+        "released"
+      ]
+    },
+    {
+      "id": "hex-labs",
+      "name": "Hex Labs / HEX",
+      "tier": 2,
+      "category": "Web & design",
+      "status": "Website / pre-launch",
+      "line": "Build. Understand. Explore.",
+      "description": "Hex Labs brings practical browser tools and supporting guides together. The separate HEX project explores how hexadecimal colour works through 32 curated colour specimens.",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "static browser tools"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://hex-labs.pages.dev"
+        }
+      ],
+      "accent": "#9c9ee2",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/hex-labs/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/hex-labs/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/hex-labs/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Hex Labs / Hex2 project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Hex Labs: practical browser tools and guides",
+          "HEX: learn to read hexadecimal colour",
+          "HEX: 32 curated colour specimens"
+        ],
+        "note": "Two separate projects share this entry. Hex Labs has a public website; HEX is pre-launch and awaiting a domain."
+      },
+      "aliases": [
+        "Hex2",
+        "Hex Labs"
+      ],
+      "discovery": [
+        "web"
+      ]
+    },
+    {
+      "id": "gregg-ai",
+      "name": "Greg",
+      "tier": 2,
+      "category": "AI & audio",
+      "status": "Research / prototype",
+      "line": "A voice, finding its shape.",
+      "description": "A personal exploration of Scottish speech and local voice AI, aiming to carry a speaker’s accent, rhythm and character into generated speech. Includes a guided recording studio and local synthesis experiments.",
+      "technologies": [
+        "Python",
+        "Qwen3-TTS",
+        "PyTorch",
+        "local desktop studio"
+      ],
+      "links": [
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/greg-ai"
+        }
+      ],
+      "accent": "#9ab4af",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/gregg-ai/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/gregg-ai/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/gregg-ai/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Gregg AI project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Guided recording with calibration, listen-back and quality review",
+          "Local Qwen3-TTS voice synthesis experiments",
+          "Reference comparisons for accent and voice identity"
+        ],
+        "note": "Research prototype. Scottish accent, pronunciation and voice identity are still being evaluated; fine-tuning remains future work."
+      },
+      "aliases": [
+        "Gregg AI",
+        "Gregg"
+      ],
+      "discovery": [
+        "creative"
+      ]
+    },
+    {
+      "id": "virtual-stock-market",
+      "name": "Virtual Stock Market",
+      "tier": 2,
+      "category": "Games",
+      "status": "In development",
+      "line": "Trade. Collect. Explore.",
+      "description": "A fictional browser market game with local progress, a playful economy and recovered-software minigames.",
+      "technologies": [
+        "React",
+        "JavaScript",
+        "Vite",
+        "localStorage"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://404cache.pages.dev"
+        }
+      ],
+      "accent": "#7bbfc2",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
+              "width": 300,
+              "height": 450,
+              "bytes": 26348,
+              "sha256": "b461120cbfb525509f011abd6cece67faa205213bf656865e8700745be934959"
+            },
+            {
+              "src": "/public/project-library/virtual-stock-market/v2-404cache/600.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 72054,
+              "sha256": "e82d9de53e70f15fba9eecb8f9ddba364e00e910f763902dd0c5182f554591b9"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Virtual Stock Market — 404cache command-centre windows, network nodes and digital collectibles",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-approved",
+            "createdAt": "2026-12-11",
+            "sourceSha256": "2a0ac8571778dd2b71a5580742abdcd3b6b871ac54af1ed2c2d79b72a216cb8b",
+            "reference": "404cache Collector Command Centre V2",
+            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
+            "publicationApprovedAt": "2026-12-12"
+          }
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Fictional browser economy",
+          "Local progress",
+          "Recovered-software minigames"
+        ],
+        "note": "The 404cache browser-game project: a fictional market and digital-world prototype with local progress."
+      },
+      "aliases": [
+        "404cache",
+        "404cache stocks"
+      ],
+      "discovery": [
+        "web"
+      ]
+    },
+    {
+      "id": "automated",
+      "name": "Automated",
+      "tier": 3,
+      "category": "Web & design",
+      "status": "Public dashboard",
+      "line": "Useful signals, collected.",
+      "description": "GitHub-powered dashboards and automation for project metrics and website preview captures.",
+      "technologies": [
+        "Node.js",
+        "GitHub Actions",
+        "GitHub Pages",
+        "Playwright",
+        "Sharp",
+        "Python"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://uxillary.github.io/automated/"
+        },
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/automated"
+        }
+      ],
+      "accent": "#aaa2d3",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/automated/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/automated/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/automated/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Automated project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "GitHub-powered dashboards",
+          "Project metrics",
+          "Website preview automation"
+        ],
+        "note": ""
+      },
+      "aliases": [],
+      "discovery": [
+        "web",
+        "developer"
+      ]
+    },
+    {
+      "id": "synthtax",
+      "name": "Synthtax",
+      "tier": 3,
+      "category": "AI & audio",
+      "status": "Prototype",
+      "line": "Compose with code.",
+      "description": "A code-first music mix engine built around text commands, YAML and Python audio rendering.",
+      "technologies": [
+        "Python",
+        "pydub",
+        "FFmpeg",
+        "YAML"
+      ],
+      "links": [
+        {
+          "label": "View source",
+          "url": "https://github.com/uxillary/synthtax"
+        }
+      ],
+      "accent": "#b49bcc",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/synthtax/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/synthtax/300.webp",
+              "width": 300,
+              "height": 450
+            },
+            {
+              "src": "/public/project-library/synthtax/600.webp",
+              "width": 600,
+              "height": 900
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Synthtax project cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Text and YAML composition",
+          "Python audio rendering"
+        ],
+        "note": ""
+      },
+      "aliases": [],
+      "discovery": [
+        "developer",
+        "creative"
+      ]
+    },
+    {
       "id": "infinite-curios",
       "name": "404cache / Infinite Curios",
-      "tier": 2,
+      "tier": 3,
       "category": "Web & design",
       "status": "Website",
       "line": "A place for the curious.",
@@ -1804,499 +2439,6 @@
       ],
       "discovery": [
         "web"
-      ]
-    },
-    {
-      "id": "hex-labs",
-      "name": "Hex Labs / HEX",
-      "tier": 2,
-      "category": "Web & design",
-      "status": "Website / pre-launch",
-      "line": "Build. Understand. Explore.",
-      "description": "Hex Labs brings practical browser tools and supporting guides together. The separate HEX project explores how hexadecimal colour works through 32 curated colour specimens.",
-      "technologies": [
-        "Astro",
-        "TypeScript",
-        "static browser tools"
-      ],
-      "links": [
-        {
-          "label": "Visit website",
-          "url": "https://hex-labs.pages.dev"
-        }
-      ],
-      "accent": "#9c9ee2",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/hex-labs/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/hex-labs/300.webp",
-              "width": 300,
-              "height": 450
-            },
-            {
-              "src": "/public/project-library/hex-labs/600.webp",
-              "width": 600,
-              "height": 900
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Hex Labs / Hex2 project cover",
-          "fit": "contain"
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Hex Labs: practical browser tools and guides",
-          "HEX: learn to read hexadecimal colour",
-          "HEX: 32 curated colour specimens"
-        ],
-        "note": "Two separate projects share this entry. Hex Labs has a public website; HEX is pre-launch and awaiting a domain."
-      },
-      "aliases": [
-        "Hex2",
-        "Hex Labs"
-      ],
-      "discovery": [
-        "web"
-      ]
-    },
-    {
-      "id": "font-size-tweak-free",
-      "name": "Font Size Tweak Free",
-      "tier": 2,
-      "category": "Tools",
-      "status": "Released · v1.1.0",
-      "line": "A clearer everyday Windows.",
-      "description": "A free portable utility for classic Windows font metrics, with a sample preview and restore controls.",
-      "technologies": [
-        "Python",
-        "Tkinter",
-        "Windows registry",
-        "PyInstaller"
-      ],
-      "links": [
-        {
-          "label": "View release",
-          "url": "https://github.com/uxillary/font-size-tweak/releases/latest"
-        },
-        {
-          "label": "Visit website",
-          "url": "https://uxillary.github.io/font-size-tweak/"
-        },
-        {
-          "label": "View source",
-          "url": "https://github.com/uxillary/font-size-tweak"
-        }
-      ],
-      "accent": "#79bdb9",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/font-size-tweak-free/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/font-size-tweak-free/300.webp",
-              "width": 300,
-              "height": 450
-            },
-            {
-              "src": "/public/project-library/font-size-tweak-free/600.webp",
-              "width": 600,
-              "height": 900
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Font Size Tweak Free project cover",
-          "fit": "contain"
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Portable Windows utility",
-          "Classic font metrics",
-          "Sample preview and restore controls"
-        ],
-        "note": ""
-      },
-      "aliases": [
-        "FST Free",
-        "Windows fonts"
-      ],
-      "discovery": [
-        "released"
-      ]
-    },
-    {
-      "id": "automated",
-      "name": "Automated",
-      "tier": 2,
-      "category": "Web & design",
-      "status": "Public dashboard",
-      "line": "Useful signals, collected.",
-      "description": "GitHub-powered dashboards and automation for project metrics and website preview captures.",
-      "technologies": [
-        "Node.js",
-        "GitHub Actions",
-        "GitHub Pages",
-        "Playwright",
-        "Sharp",
-        "Python"
-      ],
-      "links": [
-        {
-          "label": "Visit website",
-          "url": "https://uxillary.github.io/automated/"
-        },
-        {
-          "label": "View source",
-          "url": "https://github.com/uxillary/automated"
-        }
-      ],
-      "accent": "#aaa2d3",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/automated/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/automated/300.webp",
-              "width": 300,
-              "height": 450
-            },
-            {
-              "src": "/public/project-library/automated/600.webp",
-              "width": 600,
-              "height": 900
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Automated project cover",
-          "fit": "contain"
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "GitHub-powered dashboards",
-          "Project metrics",
-          "Website preview automation"
-        ],
-        "note": ""
-      },
-      "aliases": [],
-      "discovery": [
-        "web",
-        "developer"
-      ]
-    },
-    {
-      "id": "get-optimized",
-      "name": "Get Optimized",
-      "tier": 2,
-      "category": "Publishing",
-      "status": "Book & website",
-      "line": "Make sense of search.",
-      "description": "A practical SEO book by A J Charles, paired with a learning website and a public experiment: can an SEO book use its own advice to rank?",
-      "technologies": [
-        "Astro",
-        "TypeScript",
-        "Tailwind CSS",
-        "static content"
-      ],
-      "links": [
-        {
-          "label": "Visit website",
-          "url": "https://get-optimized.pages.dev"
-        }
-      ],
-      "accent": "#79bfd6",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/get-optimized/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/get-optimized/300.webp",
-              "width": 300,
-              "height": 450
-            },
-            {
-              "src": "/public/project-library/get-optimized/600.webp",
-              "width": 600,
-              "height": 900
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Get Optimized project cover",
-          "fit": "contain"
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Published practical SEO book",
-          "Companion learning-resource website",
-          "A public experiment applying the book’s own SEO advice"
-        ],
-        "note": ""
-      },
-      "aliases": [],
-      "discovery": [
-        "creative"
-      ],
-      "publication": {
-        "purchaseUrl": "https://www.amazon.co.uk/dp/B0F9B2MN62"
-      }
-    },
-    {
-      "id": "virtual-stock-market",
-      "name": "Virtual Stock Market",
-      "tier": 2,
-      "category": "Games",
-      "status": "In development",
-      "line": "Trade. Collect. Explore.",
-      "description": "A fictional browser market game with local progress, a playful economy and recovered-software minigames.",
-      "technologies": [
-        "React",
-        "JavaScript",
-        "Vite",
-        "localStorage"
-      ],
-      "links": [
-        {
-          "label": "Visit website",
-          "url": "https://404cache.pages.dev"
-        }
-      ],
-      "accent": "#7bbfc2",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
-              "width": 300,
-              "height": 450,
-              "bytes": 26348,
-              "sha256": "b461120cbfb525509f011abd6cece67faa205213bf656865e8700745be934959"
-            },
-            {
-              "src": "/public/project-library/virtual-stock-market/v2-404cache/600.webp",
-              "width": 600,
-              "height": 900,
-              "bytes": 72054,
-              "sha256": "e82d9de53e70f15fba9eecb8f9ddba364e00e910f763902dd0c5182f554591b9"
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Virtual Stock Market — 404cache command-centre windows, network nodes and digital collectibles",
-          "fit": "contain",
-          "provenance": {
-            "kind": "generated-promotional-artwork",
-            "tool": "built-in-imagegen",
-            "publication": "owner-approved",
-            "createdAt": "2026-12-11",
-            "sourceSha256": "2a0ac8571778dd2b71a5580742abdcd3b6b871ac54af1ed2c2d79b72a216cb8b",
-            "reference": "404cache Collector Command Centre V2",
-            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
-            "publicationApprovedAt": "2026-12-12"
-          }
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Fictional browser economy",
-          "Local progress",
-          "Recovered-software minigames"
-        ],
-        "note": "The 404cache browser-game project: a fictional market and digital-world prototype with local progress."
-      },
-      "aliases": [
-        "404cache",
-        "404cache stocks"
-      ],
-      "discovery": [
-        "web"
-      ]
-    },
-    {
-      "id": "synthtax",
-      "name": "Synthtax",
-      "tier": 2,
-      "category": "AI & audio",
-      "status": "Prototype",
-      "line": "Compose with code.",
-      "description": "A code-first music mix engine built around text commands, YAML and Python audio rendering.",
-      "technologies": [
-        "Python",
-        "pydub",
-        "FFmpeg",
-        "YAML"
-      ],
-      "links": [
-        {
-          "label": "View source",
-          "url": "https://github.com/uxillary/synthtax"
-        }
-      ],
-      "accent": "#b49bcc",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/synthtax/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/synthtax/300.webp",
-              "width": 300,
-              "height": 450
-            },
-            {
-              "src": "/public/project-library/synthtax/600.webp",
-              "width": 600,
-              "height": 900
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Synthtax project cover",
-          "fit": "contain"
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Text and YAML composition",
-          "Python audio rendering"
-        ],
-        "note": ""
-      },
-      "aliases": [],
-      "discovery": [
-        "developer",
-        "creative"
-      ]
-    },
-    {
-      "id": "gregg-ai",
-      "name": "Greg",
-      "tier": 2,
-      "category": "AI & audio",
-      "status": "Research / prototype",
-      "line": "A voice, finding its shape.",
-      "description": "A personal exploration of Scottish speech and local voice AI, aiming to carry a speaker’s accent, rhythm and character into generated speech. Includes a guided recording studio and local synthesis experiments.",
-      "technologies": [
-        "Python",
-        "Qwen3-TTS",
-        "PyTorch",
-        "local desktop studio"
-      ],
-      "links": [
-        {
-          "label": "View source",
-          "url": "https://github.com/uxillary/greg-ai"
-        }
-      ],
-      "accent": "#9ab4af",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/gregg-ai/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/gregg-ai/300.webp",
-              "width": 300,
-              "height": 450
-            },
-            {
-              "src": "/public/project-library/gregg-ai/600.webp",
-              "width": 600,
-              "height": 900
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Gregg AI project cover",
-          "fit": "contain"
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Guided recording with calibration, listen-back and quality review",
-          "Local Qwen3-TTS voice synthesis experiments",
-          "Reference comparisons for accent and voice identity"
-        ],
-        "note": "Research prototype. Scottish accent, pronunciation and voice identity are still being evaluated; fine-tuning remains future work."
-      },
-      "aliases": [
-        "Gregg AI",
-        "Gregg"
-      ],
-      "discovery": [
-        "creative"
-      ]
-    },
-    {
-      "id": "pure-scottish",
-      "name": "Pure Scottish",
-      "tier": 3,
-      "category": "Publishing",
-      "status": "Book in progress",
-      "line": "Scots words. Big personality.",
-      "description": "An illustrated, humorous collection of Scots vocabulary and Scottish slang, currently in development.",
-      "technologies": [
-        "Canva authoring",
-        "PNG/PDF exports",
-        "print/KDP planning"
-      ],
-      "links": [],
-      "accent": "#73c7ce",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/pure-scottish/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/pure-scottish/300.webp",
-              "width": 300,
-              "height": 450
-            },
-            {
-              "src": "/public/project-library/pure-scottish/600.webp",
-              "width": 600,
-              "height": 900
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Pure Scottish project cover",
-          "fit": "contain"
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Scots vocabulary",
-          "Illustrated humour"
-        ],
-        "note": ""
-      },
-      "aliases": [],
-      "discovery": [
-        "creative",
-        "workshop"
       ]
     },
     {
@@ -2548,148 +2690,6 @@
         "EP_01",
         "EP_02",
         "EP_03"
-      ],
-      "discovery": [
-        "creative",
-        "workshop"
-      ]
-    },
-    {
-      "id": "blackvein",
-      "name": "Blackvein",
-      "tier": 3,
-      "category": "Games",
-      "status": "In development",
-      "line": "Extract. Bind. Ascend.",
-      "description": "An occult industrial creature RPG where your companions shape both your adventures and your settlement. Descend into procedural dungeons, build out your mining equipment and restore a pixel-art frontier through turn-based battles, crafting and idle production.",
-      "technologies": [
-        "TypeScript",
-        "Phaser",
-        "Vite"
-      ],
-      "links": [],
-      "accent": "#bd8867",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/blackvein/v1/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/blackvein/v1/300.webp",
-              "width": 300,
-              "height": 450,
-              "bytes": 55904,
-              "sha256": "f025f587029ce1f5a836879464682e5f47d31e383d232abec36fbf641dd40402"
-            },
-            {
-              "src": "/public/project-library/blackvein/v1/600.webp",
-              "width": 600,
-              "height": 900,
-              "bytes": 191270,
-              "sha256": "b98bc3137430862da74051f99440ffa50101f787da4d8e568a389bb150d6407a"
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "Blackvein — violet stone title above its foundry, hooded explorer and mineral turtle companion",
-          "fit": "contain",
-          "provenance": {
-            "kind": "generated-promotional-artwork",
-            "tool": "built-in-imagegen",
-            "publication": "owner-approved",
-            "createdAt": "2026-12-11",
-            "sourceSha256": "b8a19212c382f3d370a40d35c95e7e9b2885ce6c964e3910b9231c7bc39e3227",
-            "reference": "current Blackvein brand kit",
-            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
-            "publicationApprovedAt": "2026-12-12"
-          }
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Procedural dungeons across three environments, with guarded caches and saved runs",
-          "Expanded mining routes, explorer and companion equipment, and fuelled furnace crafting",
-          "Companion memories, a keepsake room and railway expeditions with branching restoration"
-        ],
-        "note": "In development across shared web, Reddit and desktop previews. Recent work also adds Nate’s story, corruption choices and save import/recovery. Steam remains the long-term target; native packaging and Steamworks are not connected. Blackvein remains a working title."
-      },
-      "aliases": [
-        "Deepvein",
-        "crypto-game"
-      ],
-      "discovery": [
-        "workshop",
-        "creative"
-      ],
-      "latest": "New depths: procedural dungeons, expanded mining and companion stories."
-    },
-    {
-      "id": "btc-m8k",
-      "name": "M8K",
-      "tier": 3,
-      "category": "Games",
-      "status": "Local prototype",
-      "line": "Insert nothing. Play free.",
-      "description": "A retro Bitcoin arcade with quick-play games, pixel characters and a little collection to make your own. Catch coins, time your next block, explore a free hourly roll and reveal a daily scratch card — all in a charcoal-and-orange world built around small wins.",
-      "latest": "A Bitcoin arcade with quick-play games, pixel characters and daily challenges.",
-      "technologies": [
-        "JavaScript",
-        "Node.js",
-        "SQLite",
-        "HTML / CSS"
-      ],
-      "links": [],
-      "accent": "#ff9844",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/btc-m8k/v2/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/btc-m8k/v2/300.webp",
-              "width": 300,
-              "height": 450,
-              "bytes": 16554,
-              "sha256": "9081bafeadf46a7db1562f46de6196d14bbea998f709fb0a66e22b5bf5d369cd"
-            },
-            {
-              "src": "/public/project-library/btc-m8k/v2/600.webp",
-              "width": 600,
-              "height": 900,
-              "bytes": 40572,
-              "sha256": "e111adb99721f752c18cc94da76e8acd295f82dd6f3a02c3f2bc2e1649611121"
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "M8K — clean charcoal pixel arcade cabinets, muted orange Bitcoin lettering and a small bit-bot",
-          "fit": "contain",
-          "provenance": {
-            "kind": "generated-promotional-artwork",
-            "tool": "built-in-imagegen",
-            "publication": "owner-approved",
-            "createdAt": "2026-12-12",
-            "sourceSha256": "0290bb9dcaeaa402e24c570f02d2cd69b9fba0a44f72ed1b4d75139cba07b1ff",
-            "reference": "M8K Retro Bitcoin arcade website: charcoal surfaces, restrained pixel graphics and orange accents",
-            "note": "Owner-selected second variation closer to the website’s visual style. Promotional artwork, not an application screenshot. Original variation preserved.",
-            "publicationApprovedAt": "2026-12-12"
-          }
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Coin Catcher and Stack Attack, with device bests and daily challenges",
-          "Pixel avatars, selectable backdrops, earned badges and cabinet colours",
-          "Server-backed demo rolls, daily scratch cards and persistent activity history"
-        ],
-        "note": "Local prototype with fictional demo sats; no real funds, deposits or payouts. Skill-game scores and cosmetic progress stay on the device. A public release is not yet available."
-      },
-      "aliases": [
-        "btc-m8k",
-        "Bitcoin arcade",
-        "Bitcoin faucet"
       ],
       "discovery": [
         "creative",
