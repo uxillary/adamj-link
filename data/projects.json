@@ -1983,23 +1983,36 @@
       "accent": "#79bdb9",
       "media": {
         "cover": {
-          "src": "/public/project-library/font-size-tweak-free/300.webp",
+          "src": "/public/project-library/font-size-tweak-free/v2/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/font-size-tweak-free/300.webp",
+              "src": "/public/project-library/font-size-tweak-free/v2/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 15140,
+              "sha256": "c851fc474d95b944e74437b5216cf12033bb8b525bb3ac57d165b55b1a3c4367"
             },
             {
-              "src": "/public/project-library/font-size-tweak-free/600.webp",
+              "src": "/public/project-library/font-size-tweak-free/v2/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 35310,
+              "sha256": "3b8f5b1eac11cebf699f1f6c89d9eb522656e0abd4e430dde79c1bf92adbc731"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Font Size Tweak Free project cover",
-          "fit": "contain"
+          "alt": "Font Size Tweak Free — precise Aa type specimens and teal adjustment guides on a clean ivory cover",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-requested",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "530dcc8b063589d9383d491bc1b09b4625693f2e3461c2a7a65432de1e5820ee",
+            "reference": "Current genuine Font Size Tweak Free icon and cover; current Free README confirms portable open-source utility for classic Windows text metrics",
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+          }
         },
         "motion": null,
         "gallery": []
