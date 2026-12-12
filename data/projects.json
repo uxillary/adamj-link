@@ -2042,23 +2042,36 @@
       "accent": "#9c9ee2",
       "media": {
         "cover": {
-          "src": "/public/project-library/hex-labs/300.webp",
+          "src": "/public/project-library/hex-labs/v2/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/hex-labs/300.webp",
+              "src": "/public/project-library/hex-labs/v2/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 12442,
+              "sha256": "ba437aade4bd26f69e39a18c3a6025b79b5d9792b60820d68091e4fccf82c930"
             },
             {
-              "src": "/public/project-library/hex-labs/600.webp",
+              "src": "/public/project-library/hex-labs/v2/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 30906,
+              "sha256": "c2f4617e46091035f8bd9879727406ed0f6de7adb9d9ce6e1110d001aa4bd485"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Hex Labs / Hex2 project cover",
-          "fit": "contain"
+          "alt": "Hex Labs — violet and blue geometric hexagon with byte, frequency and colour specimens",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-requested",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "2476add6f20bf3587841bd1816afd0f9554d6963280a23900e7b5021fcff6281",
+            "reference": "Current Hex Labs website: violet, blue and teal with tools, guides and learning",
+            "note": "Owner-requested cover refinement. Promotional illustration, not a product screenshot. Original cover preserved."
+          }
         },
         "motion": null,
         "gallery": []
@@ -2140,74 +2153,107 @@
       ]
     },
     {
-      "id": "virtual-stock-market",
-      "name": "Virtual Stock Market",
+      "id": "infinite-curios",
+      "name": "404cache / Infinite Curios",
       "tier": 2,
-      "category": "Games",
-      "status": "In development",
-      "line": "Trade. Collect. Explore.",
-      "description": "A fictional browser market game with local progress, a playful economy and recovered-software minigames.",
+      "category": "Web & design",
+      "status": "Website",
+      "line": "A place for the curious.",
+      "description": "A digital workshop for useful browser tools, project notes and unexpected discoveries.",
       "technologies": [
+        "Next.js",
         "React",
-        "JavaScript",
-        "Vite",
-        "localStorage"
+        "TypeScript",
+        "MDX",
+        "Contentlayer"
       ],
       "links": [
         {
           "label": "Visit website",
-          "url": "https://404cache.pages.dev"
+          "url": "https://infinite-curios.pages.dev"
         }
       ],
-      "accent": "#7bbfc2",
+      "accent": "#82afd5",
       "media": {
         "cover": {
-          "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
+          "src": "/public/project-library/infinite-curios/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
+              "src": "/public/project-library/infinite-curios/300.webp",
               "width": 300,
-              "height": 450,
-              "bytes": 26348,
-              "sha256": "b461120cbfb525509f011abd6cece67faa205213bf656865e8700745be934959"
+              "height": 450
             },
             {
-              "src": "/public/project-library/virtual-stock-market/v2-404cache/600.webp",
+              "src": "/public/project-library/infinite-curios/600.webp",
               "width": 600,
-              "height": 900,
-              "bytes": 72054,
-              "sha256": "e82d9de53e70f15fba9eecb8f9ddba364e00e910f763902dd0c5182f554591b9"
+              "height": 900
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Virtual Stock Market — 404cache command-centre windows, network nodes and digital collectibles",
-          "fit": "contain",
-          "provenance": {
-            "kind": "generated-promotional-artwork",
-            "tool": "built-in-imagegen",
-            "publication": "owner-approved",
-            "createdAt": "2026-12-11",
-            "sourceSha256": "2a0ac8571778dd2b71a5580742abdcd3b6b871ac54af1ed2c2d79b72a216cb8b",
-            "reference": "404cache Collector Command Centre V2",
-            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
-            "publicationApprovedAt": "2026-12-12"
-          }
+          "alt": "404cache / Infinite Curios project cover",
+          "fit": "contain"
         },
         "motion": null,
-        "gallery": []
+        "gallery": [
+          {
+            "id": "website",
+            "type": "image",
+            "title": "404cache website",
+            "alt": "404cache website — 404cache / Infinite Curios",
+            "caption": "The public 404cache homepage, captured on 10 December 2026.",
+            "src": "/public/project-library/infinite-curios/gallery/website-900.webp",
+            "width": 1440,
+            "height": 1060,
+            "srcset": [
+              {
+                "src": "/public/project-library/infinite-curios/gallery/website-480.webp",
+                "width": 480,
+                "height": 353,
+                "bytes": 11514,
+                "sha256": "f1f960c03a9c10895682323da186a6322361d2d16cb15411c4c265aeca5656da"
+              },
+              {
+                "src": "/public/project-library/infinite-curios/gallery/website-900.webp",
+                "width": 900,
+                "height": 663,
+                "bytes": 27340,
+                "sha256": "e901f09d0376c11eefd64b3337adbbe33ae9b8c73092e4f08db743b7cfcaf0cb"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/infinite-curios/gallery/website-thumb.webp",
+              "width": 180,
+              "height": 133,
+              "bytes": 2992,
+              "sha256": "855e86c469526da6d3bf49bb85a0032dbd12107a428680dae40b15c5d7753a77"
+            },
+            "full": {
+              "src": "/public/project-library/infinite-curios/gallery/website-full.webp",
+              "width": 1440,
+              "height": 1060,
+              "bytes": 27870,
+              "sha256": "845a4a8ac374cc29f4bd0b8686670e7dd1516fac2f941d1a671d964841d060c2"
+            },
+            "provenance": {
+              "sourceUrl": "https://infinite-curios.pages.dev/",
+              "clearance": "public-site-capture",
+              "reviewedAt": "2026-12-10"
+            }
+          }
+        ]
       },
       "details": {
         "capabilities": [
-          "Fictional browser economy",
-          "Local progress",
-          "Recovered-software minigames"
+          "Browser-based tools",
+          "Practical project notes",
+          "Guides from building on the web"
         ],
-        "note": "The 404cache browser-game project: a fictional market and digital-world prototype with local progress."
+        "note": ""
       },
       "aliases": [
-        "404cache",
-        "404cache stocks"
+        "Infinite Curios",
+        "404cache"
       ],
       "discovery": [
         "web"
@@ -2335,107 +2381,74 @@
       ]
     },
     {
-      "id": "infinite-curios",
-      "name": "404cache / Infinite Curios",
+      "id": "virtual-stock-market",
+      "name": "Virtual Stock Market",
       "tier": 3,
-      "category": "Web & design",
-      "status": "Website",
-      "line": "A place for the curious.",
-      "description": "A digital workshop for useful browser tools, project notes and unexpected discoveries.",
+      "category": "Games",
+      "status": "In development",
+      "line": "Trade. Collect. Explore.",
+      "description": "A fictional browser market game with local progress, a playful economy and recovered-software minigames.",
       "technologies": [
-        "Next.js",
         "React",
-        "TypeScript",
-        "MDX",
-        "Contentlayer"
+        "JavaScript",
+        "Vite",
+        "localStorage"
       ],
       "links": [
         {
           "label": "Visit website",
-          "url": "https://infinite-curios.pages.dev"
+          "url": "https://404cache.pages.dev"
         }
       ],
-      "accent": "#82afd5",
+      "accent": "#7bbfc2",
       "media": {
         "cover": {
-          "src": "/public/project-library/infinite-curios/300.webp",
+          "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/infinite-curios/300.webp",
+              "src": "/public/project-library/virtual-stock-market/v2-404cache/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 26348,
+              "sha256": "b461120cbfb525509f011abd6cece67faa205213bf656865e8700745be934959"
             },
             {
-              "src": "/public/project-library/infinite-curios/600.webp",
+              "src": "/public/project-library/virtual-stock-market/v2-404cache/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 72054,
+              "sha256": "e82d9de53e70f15fba9eecb8f9ddba364e00e910f763902dd0c5182f554591b9"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "404cache / Infinite Curios project cover",
-          "fit": "contain"
+          "alt": "Virtual Stock Market — 404cache command-centre windows, network nodes and digital collectibles",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-approved",
+            "createdAt": "2026-12-11",
+            "sourceSha256": "2a0ac8571778dd2b71a5580742abdcd3b6b871ac54af1ed2c2d79b72a216cb8b",
+            "reference": "404cache Collector Command Centre V2",
+            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
+            "publicationApprovedAt": "2026-12-12"
+          }
         },
         "motion": null,
-        "gallery": [
-          {
-            "id": "website",
-            "type": "image",
-            "title": "404cache website",
-            "alt": "404cache website — 404cache / Infinite Curios",
-            "caption": "The public 404cache homepage, captured on 10 December 2026.",
-            "src": "/public/project-library/infinite-curios/gallery/website-900.webp",
-            "width": 1440,
-            "height": 1060,
-            "srcset": [
-              {
-                "src": "/public/project-library/infinite-curios/gallery/website-480.webp",
-                "width": 480,
-                "height": 353,
-                "bytes": 11514,
-                "sha256": "f1f960c03a9c10895682323da186a6322361d2d16cb15411c4c265aeca5656da"
-              },
-              {
-                "src": "/public/project-library/infinite-curios/gallery/website-900.webp",
-                "width": 900,
-                "height": 663,
-                "bytes": 27340,
-                "sha256": "e901f09d0376c11eefd64b3337adbbe33ae9b8c73092e4f08db743b7cfcaf0cb"
-              }
-            ],
-            "thumbnail": {
-              "src": "/public/project-library/infinite-curios/gallery/website-thumb.webp",
-              "width": 180,
-              "height": 133,
-              "bytes": 2992,
-              "sha256": "855e86c469526da6d3bf49bb85a0032dbd12107a428680dae40b15c5d7753a77"
-            },
-            "full": {
-              "src": "/public/project-library/infinite-curios/gallery/website-full.webp",
-              "width": 1440,
-              "height": 1060,
-              "bytes": 27870,
-              "sha256": "845a4a8ac374cc29f4bd0b8686670e7dd1516fac2f941d1a671d964841d060c2"
-            },
-            "provenance": {
-              "sourceUrl": "https://infinite-curios.pages.dev/",
-              "clearance": "public-site-capture",
-              "reviewedAt": "2026-12-10"
-            }
-          }
-        ]
+        "gallery": []
       },
       "details": {
         "capabilities": [
-          "Browser-based tools",
-          "Practical project notes",
-          "Guides from building on the web"
+          "Fictional browser economy",
+          "Local progress",
+          "Recovered-software minigames"
         ],
-        "note": ""
+        "note": "The 404cache browser-game project: a fictional market and digital-world prototype with local progress."
       },
       "aliases": [
-        "Infinite Curios",
-        "404cache"
+        "404cache",
+        "404cache stocks"
       ],
       "discovery": [
         "web"
