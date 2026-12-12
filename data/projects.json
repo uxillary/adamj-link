@@ -2007,11 +2007,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "owner-requested",
+            "publication": "owner-approved",
             "createdAt": "2026-12-12",
             "sourceSha256": "530dcc8b063589d9383d491bc1b09b4625693f2e3461c2a7a65432de1e5820ee",
             "reference": "Current genuine Font Size Tweak Free icon and cover; current Free README confirms portable open-source utility for classic Windows text metrics",
-            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,
@@ -2079,11 +2080,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "owner-requested",
+            "publication": "owner-approved",
             "createdAt": "2026-12-12",
             "sourceSha256": "2476add6f20bf3587841bd1816afd0f9554d6963280a23900e7b5021fcff6281",
             "reference": "Current Hex Labs website: violet, blue and teal with tools, guides and learning",
-            "note": "Owner-requested cover refinement. Promotional illustration, not a product screenshot. Original cover preserved."
+            "note": "Owner-requested cover refinement. Promotional illustration, not a product screenshot. Original cover preserved.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,
@@ -2325,11 +2327,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "owner-requested",
+            "publication": "owner-approved",
             "createdAt": "2026-12-12",
             "sourceSha256": "85022d7568ea983e3f1b7770ba855a2a547dbc4a8f76473d281868451a628b06",
             "reference": "Current https://uxillary.github.io/automated/ dashboard and genuine Signal A candidate C brand icon",
-            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,
@@ -2396,11 +2399,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "owner-requested",
+            "publication": "owner-approved",
             "createdAt": "2026-12-12",
             "sourceSha256": "e144119151694120db53974833d2b9f197574ea67e2b77fda1c1c08d07316df2",
             "reference": "Current Synthtax README: text/YAML mix commands and Python audio rendering; previous cover supplied for identity",
-            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,
@@ -2535,11 +2539,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "owner-requested",
+            "publication": "owner-approved",
             "createdAt": "2026-12-12",
             "sourceSha256": "bf2622df55f5be332d0374b048d57518f97013a36482200a5261d0c4c834ba93",
             "reference": "Existing Utility Platform working-title identity and verified catalogue purpose: tools, fixes, diagnostics and generators",
-            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,
@@ -2601,11 +2606,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "owner-requested",
+            "publication": "owner-approved",
             "createdAt": "2026-12-12",
             "sourceSha256": "ebefa07850abb49c524a62e3d64980df072014cb1c09bd7e72140caa56826f80",
             "reference": "Existing USB-and-books concept and verified portable Windows MVP with a graphite/copper shell.",
-            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,
@@ -2666,11 +2672,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "owner-requested",
+            "publication": "owner-approved",
             "createdAt": "2026-12-12",
             "sourceSha256": "621ec134e1ee5fd092222f4c95c90e87f7efe63f0f74bcbe63eb404183871ad2",
             "reference": "Original lowercase tease typography and creator-workspace identity; owner direction: sensual and mysterious, replacing the cartoon lips",
-            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,

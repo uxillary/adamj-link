@@ -2,7 +2,10 @@ export const onRequestGet = async ({ request }) => {
   const FEED_URL = "https://infinite-curios.pages.dev/feed.xml";
   const CURRENT_HOST = "infinite-curios.pages.dev";
   const cache = caches.default;
-  const cacheKey = new Request(new URL(request.url).toString(), request);
+  // Keep cached pre-fix slug badges out of the corrected feed response.
+  const cacheUrl = new URL(request.url);
+  cacheUrl.searchParams.set('feed-format', 'post-tags-v1');
+  const cacheKey = new Request(cacheUrl.toString(), request);
   const cached = await cache.match(cacheKey);
   if (cached) return cached;
 
