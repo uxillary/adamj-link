@@ -24,14 +24,17 @@
 }
 .project-capsule .cover::after{content:"";position:absolute;inset:0;border:1px solid var(--edge-highlight);box-shadow:inset 0 1px #ffffff12;pointer-events:none}
 .project-capsule .selection-mark{
-  position:absolute;z-index:3;right:7px;bottom:7px;display:grid;place-items:center;width:24px;height:24px;
-  border-radius:var(--radius-control);border:1px solid var(--border);background:color-mix(in srgb,var(--surface) 94%,transparent);color:var(--brand-ink);font-size:15px;
+  position:absolute;z-index:3;right:7px;bottom:7px;display:grid;place-items:center;width:26px;height:26px;
+  border:0;border-radius:0;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px);background:color-mix(in srgb,var(--brand-ink) 16%,var(--surface));color:var(--brand-ink);pointer-events:none;
   opacity:0;transform:translateY(4px);transition:opacity var(--motion-surface),transform var(--motion-surface);
 }
+.project-capsule .selection-mark svg{display:block;width:16px;height:16px;stroke-width:1.8}
+.project-capsule .selection-mark .selection-check{display:none}
 .project-capsule[aria-expanded="true"] .cover{box-shadow:0 0 0 1px color-mix(in srgb,var(--project-accent) 60%,transparent),0 12px 28px #0004}
 .project-capsule[aria-expanded="true"] .cover::before{opacity:var(--ambient-active)}
-.project-capsule[aria-expanded="true"] .selection-mark{opacity:1;transform:none;border-color:var(--brand-ink);background:color-mix(in srgb,var(--brand-ink) 8%,var(--surface));color:var(--brand-ink);font-size:0}
-.project-capsule[aria-expanded="true"] .selection-mark::after{content:"";width:10px;height:6px;border-left:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-1px) rotate(-45deg)}
+.project-capsule[aria-expanded="true"] .selection-mark{opacity:1;transform:none;background:color-mix(in srgb,var(--brand-ink) 82%,var(--surface));color:var(--surface);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--brand-ink) 60%,var(--surface))}
+.project-capsule[aria-expanded="true"] .selection-mark .selection-arrow{display:none}
+.project-capsule[aria-expanded="true"] .selection-mark .selection-check{display:block;stroke-width:2.1}
 .project-capsule .card-label{display:block;margin-top:var(--space-3);min-height:43px}
 .project-capsule .card-label strong{display:block;font-size:.75rem;font-weight:550;letter-spacing:-.015em;line-height:1.45;color:var(--text)}
 .project-capsule .card-label>span{display:block;color:var(--text-soft);font-size:.625rem;margin-top:4px;line-height:1.5}

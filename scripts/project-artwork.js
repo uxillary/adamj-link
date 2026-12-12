@@ -12,11 +12,11 @@ export function createProjectArtwork({projects, cards, view, feature}) {
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch {}
   const settings = {
-    mode: modes.includes(saved.mode) ? saved.mode : projects.find(available)?.media.motion.defaultTreatment || 'living',
+    mode: modes.includes(saved.mode) && saved.mode !== 'off' ? saved.mode : projects.find(available)?.media.motion.defaultTreatment || 'living',
     clip: ['idle', 'working', 'random'].includes(saved.clip) ? saved.clip : 'idle',
-    // Owner refinement: every page visit starts static, with an explicit Play.
-    // Keep the approved treatment/clip preferences without exposing the lab UI.
-    paused: true,
+    // Start enabled on each visit, keeping the chosen treatment and clip.
+    // The shared controller still respects reduced-motion and visibility.
+    paused: false,
   };
   let selectedId = null, detailHandle = null, featureHandle = null, showingView = false;
   const floatingToggle = document.createElement('button');

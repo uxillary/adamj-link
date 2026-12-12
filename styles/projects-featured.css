@@ -69,23 +69,27 @@
  .project-library-d .feature-context .tech-list{max-width:none}
 }
 @media(max-width:600px){
- .project-library-d .feature-frame{grid-template-columns:minmax(0,1fr) 105px;padding:20px 18px;gap:20px 15px}
- .project-library-d .feature-copy h3{font-size:26px}.project-library-d .feature-line{font-size:12px}
- .project-library-d .feature-copy .description{font-size:11px;line-height:1.8}.project-library-d .feature-platform{font-size:8px}
- .project-library-d .feature-status{font-size:9px;margin-top:10px}.project-library-d .feature-facts{margin:13px 0 15px;font-size:10px}
- .project-library-d .feature-facts li{padding-left:10px}.project-library-d .feature-context>p{font-size:9px}
- .project-library-d .feature-context{padding-top:12px}.project-library-d .feature-context .tech-list span{font-size:8px}
- .project-library-d .feature-copy .detail-actions{font-size:10px;gap:4px 12px}
+ .project-library-d .feature-frame{position:relative;grid-template-columns:minmax(0,1fr);padding:16px;gap:14px}
+ .project-library-d .feature-heading{min-height:96px;padding-right:78px}
+ .project-library-d .feature-poster{position:absolute;top:16px;right:16px;width:64px;grid-column:auto;grid-row:auto}
+ .project-library-d .feature-copy h3{font-size:24px;margin:8px 0 6px}.project-library-d .feature-line{font-size:12px;line-height:1.5}
+ .project-library-d .feature-copy .description{font-size:12px;line-height:1.65;margin:10px 0}.project-library-d .feature-platform{font-size:10px;margin-top:4px}
+ .project-library-d .feature-status{font-size:10px;margin-top:7px}.project-library-d .feature-facts{margin:8px 0 10px;font-size:11px}
+ .project-library-d .feature-facts li{padding-left:10px;margin:3px 0}.project-library-d .feature-context>p{font-size:10px;line-height:1.6}
+ .project-library-d .feature-context{padding-top:10px;gap:7px}.project-library-d .feature-context .tech-list span{font-size:9px}
+ .project-library-d .feature-copy .detail-actions{font-size:11px;gap:4px 12px;margin:12px 0 2px}
  .project-library-d .grid-1{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
  .project-library-d .grid-1 .project-capsule{display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;align-items:center}
- .project-library-d .grid-1 .card-label{margin:0;min-height:0}.project-library-d .grid-1 .card-label strong{font-size:10px}
- .project-library-d .grid-1 .card-label>span:not(.card-category):not(.card-note):not(.card-open){font-size:8px}
+ .project-library-d .grid-1 .card-label{margin:0;min-height:0}.project-library-d .grid-1 .card-label strong{font-size:11px}
+ .project-library-d .grid-1 .card-label>span:not(.card-category):not(.card-note):not(.card-open){font-size:9px}
  .project-library-d .grid-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}
  .project-library-d .grid-3 :is(.cover,.card-label){max-width:82px}.project-library-d .grid-3 .card-label{margin-top:9px;min-height:51px}
- .project-library-d .grid-3 .card-label strong{font-size:10px}.project-library-d .grid-3 .card-label>span{font-size:8px}
- .project-library-d .is-feature .gallery-stage{height:240px;max-height:240px}
+ .project-library-d .grid-3 .card-label strong{font-size:11px}.project-library-d .grid-3 .card-label>span{font-size:9px}
+ .project-library-d .is-feature .gallery-stage{height:180px;max-height:180px}
  .project-library-d .is-feature .gallery-tools{gap:0}.project-library-d .is-feature .gallery-enlarge{width:44px;padding:0;font-size:15px}
- .project-library-d .is-feature .gallery-enlarge span{display:none}.project-library-d .is-feature .gallery-title{font-size:9px}
+ .project-library-d .is-feature .gallery-enlarge span{display:none}.project-library-d .is-feature .gallery-title{font-size:10px}
  .project-library-d .is-feature .gallery-count{font-size:8px;min-width:25px}.project-library-d .is-feature .gallery-thumbs{gap:6px}
- .project-library-d .is-feature .gallery-thumbs button{padding:6px 4px;min-height:72px;font-size:8px}
+ .project-library-d .is-feature figcaption{line-height:1.55;padding:7px 0 8px}
+ .project-library-d .is-feature :is(.gallery-thumbs button,.static-thumb){grid-template-rows:28px auto;gap:4px;padding:4px;min-height:58px;font-size:9px}
+ .project-library-d .is-feature .gallery-thumbs img{height:28px}
 }

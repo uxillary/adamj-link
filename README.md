@@ -146,9 +146,20 @@ Cloudflare Pages settings:
 
 ```text
 Framework preset: None
-Build command: empty
-Build output directory: /
+Build command: node scripts/build-release.mjs --out dist
+Build output directory: dist/assets
 ```
+
+Deploy the allowlisted package, keeping the existing root `functions/` for the Pages Functions build. Planning files, prototypes, templates and local review material must stay outside the uploaded static directory. The release builder blocks media marked `publication: hold`, including archive artwork; public-use clearance must be reviewed before those holds are changed.
+
+The current local preview is newer than the historical P08 release candidates. See [current merge preparation and owner clearance](planning/release/MERGE-PREPARATION-2026-12-12.md) for the reviewed source, newer activity feed and fresh local package. Build and validate the final candidate after any further source or main changes:
+
+```powershell
+node scripts/build-release.mjs --out dist
+node scripts/check-release.mjs dist
+```
+
+Confirm the actual Cloudflare production/preview branch settings and record the current production deployment for rollback before an authorised push. A branch push can trigger a deployment. Real contact delivery, provider bindings and live counters still need verification in a provider preview; the local review server disables email delivery.
 
 Required production bindings and environment variables:
 

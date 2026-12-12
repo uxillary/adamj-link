@@ -1,54 +1,34 @@
 {
-  "generatedAt": "2026-12-10T02:23:14.065Z",
+  "generatedAt": "2026-12-11T05:16:37.590Z",
   "items": [
     {
-      "id": "29634731557",
+      "id": "29775237549",
       "repo": "greg-ai",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/greg-ai/commit/90634610cc7d6e6004b4c6f8136f346b50eae6b2",
-      "shortRef": "9063461",
-      "timeAgo": "20 hours ago",
+      "url": "https://github.com/uxillary/greg-ai/commit/4e8bc0b92005c55756bdaf929a559daddeebde23",
+      "shortRef": "4e8bc0b",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
-        "description": "Ai voice model training for \"Greg\" Scottish AI",
+        "description": "A Scottish voice, kept human. Local recording, a private voice library and experiments with Qwen3-TTS.",
         "language": "Python",
         "stars": 2
       },
       "commitMeta": {
-        "additions": 1675,
-        "deletions": 202,
-        "filesChanged": 39
+        "additions": 411,
+        "deletions": 185,
+        "filesChanged": 15
       }
     },
     {
-      "id": "29632708486",
-      "repo": "tray-xmr",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/b18efa8cf8e3d6985ef11468b760e738181f478f",
-      "shortRef": "b18efa8",
-      "timeAgo": "a day ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 138,
-        "deletions": 41,
-        "filesChanged": 26
-      }
-    },
-    {
-      "id": "29588758299",
+      "id": "29757146648",
       "repo": "zenplay",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/223ed529ef59fca3e34fa39d3c0100860cf4e015",
-      "shortRef": "223ed52",
-      "timeAgo": "20 hours ago",
+      "url": "https://github.com/uxillary/zenplay/commit/c2848ecc6f7f0f7ce9242df85fa7786220236740",
+      "shortRef": "c2848ec",
+      "timeAgo": "7 hours ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -56,129 +36,144 @@
         "stars": 0
       },
       "commitMeta": {
-        "additions": 23716,
-        "deletions": 337,
-        "filesChanged": 273
+        "additions": 1675,
+        "deletions": 70,
+        "filesChanged": 79
       }
     },
     {
-      "id": "29563226856",
+      "id": "29749193925",
+      "repo": "zenplay",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/zenplay/commit/388ea9a8f02966cafeda612d8392fedb510f3acb",
+      "shortRef": "388ea9a",
+      "timeAgo": "9 hours ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
+        "language": "TypeScript",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 1698,
+        "deletions": 53,
+        "filesChanged": 57
+      }
+    },
+    {
+      "id": "29742340468",
+      "repo": "zenplay",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/zenplay/commit/8cf086225194b51c8ccb5dcd0351c594c0a26de5",
+      "shortRef": "8cf0862",
+      "timeAgo": "10 hours ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
+        "language": "TypeScript",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 1926,
+        "deletions": 157,
+        "filesChanged": 50
+      }
+    },
+    {
+      "id": "29726415324",
+      "repo": "zenplay",
+      "title": "codex/m20b1-seo-vertical-slice",
+      "type": "Delete",
+      "url": "https://github.com/uxillary/zenplay",
+      "shortRef": "",
+      "timeAgo": "2 days ago",
+      "summary": "Deleted branch",
+      "repoMeta": {
+        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
+        "language": "TypeScript",
+        "stars": 0
+      }
+    },
+    {
+      "id": "29720149152",
+      "repo": "zenplay",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/zenplay/commit/5ae05207022a75843348be629b0bcd23b3da7a44",
+      "shortRef": "5ae0520",
+      "timeAgo": "2 days ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
+        "language": "TypeScript",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 468,
+        "deletions": 36,
+        "filesChanged": 22
+      }
+    },
+    {
+      "id": "29693103158",
       "repo": "tray-xmr",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/7572bac9f053d98537b4c4b70ea8b1e9770fae1a",
-      "shortRef": "7572bac",
+      "url": "https://github.com/uxillary/tray-xmr/commit/7003fa78fb80f62b5e2dee3d8e25bb4d413fbb69",
+      "shortRef": "7003fa7",
       "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
+        "language": "Astro",
         "stars": 0
       },
       "commitMeta": {
-        "additions": 228,
-        "deletions": 131,
-        "filesChanged": 13
+        "additions": 2429,
+        "deletions": 126,
+        "filesChanged": 62
       }
     },
     {
-      "id": "29562430951",
+      "id": "29678589556",
       "repo": "greg-ai",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/greg-ai/commit/acf43b7a7df7a48dfa32fdef45aa9988c81aa2e1",
-      "shortRef": "acf43b7",
+      "url": "https://github.com/uxillary/greg-ai/commit/81c0f90e09d65ec79f72ec9130e6fa5446deac6a",
+      "shortRef": "81c0f90",
       "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
-        "description": "Ai voice model training for \"Greg\" Scottish AI",
+        "description": "A Scottish voice, kept human. Local recording, a private voice library and experiments with Qwen3-TTS.",
         "language": "Python",
         "stars": 2
       },
       "commitMeta": {
-        "additions": 394,
-        "deletions": 73,
-        "filesChanged": 19
+        "additions": 3622,
+        "deletions": 3,
+        "filesChanged": 28
       }
     },
     {
-      "id": "29532767624",
-      "repo": "tray-xmr",
+      "id": "29677799153",
+      "repo": "zenplay",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/06e8c54a604d9c9942974e4977481da690983749",
-      "shortRef": "06e8c54",
+      "url": "https://github.com/uxillary/zenplay/commit/f96f9e9bcc71f327656176b0436b88656228974b",
+      "shortRef": "f96f9e9",
       "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
+        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
+        "language": "TypeScript",
         "stars": 0
       },
       "commitMeta": {
-        "additions": 510,
-        "deletions": 51,
-        "filesChanged": 10
-      }
-    },
-    {
-      "id": "29529984865",
-      "repo": "tray-xmr",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/a60259cafaa7161f25d1068865e0903586076f9e",
-      "shortRef": "a60259c",
-      "timeAgo": "2 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 625,
-        "deletions": 152,
-        "filesChanged": 19
-      }
-    },
-    {
-      "id": "29521288462",
-      "repo": "tray-xmr",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/b2f80257e0a65aafe56b579973e243fc9dd538fc",
-      "shortRef": "b2f8025",
-      "timeAgo": "2 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Rust",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 1,
+        "additions": 31987,
         "deletions": 0,
-        "filesChanged": 1
-      }
-    },
-    {
-      "id": "29374910832",
-      "repo": "font-size-tweak",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/font-size-tweak/commit/8efcc8174f739ec623f6c88510f6a4b376cc6e29",
-      "shortRef": "8efcc81",
-      "timeAgo": "3 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
-        "language": "HTML",
-        "stars": 11
-      },
-      "commitMeta": {
-        "additions": 1414,
-        "deletions": 121,
-        "filesChanged": 36
+        "filesChanged": 198
       }
     }
   ]

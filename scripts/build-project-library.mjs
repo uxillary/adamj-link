@@ -36,7 +36,9 @@ for (const p of projects) {
   if (!Array.isArray(p.details?.capabilities) || p.details.capabilities.length > 3 || !Array.isArray(p.aliases) || !Array.isArray(p.discovery) || p.discovery.some(value=>!['released','web','developer','creative','workshop'].includes(value))) throw Error(`Invalid details/discovery: ${p.id}`);
   if (new Set(gallery.map(m=>m.id)).size !== gallery.length) throw Error(`Duplicate gallery media: ${p.id}`);
   for (const media of gallery) {
-    const local = media.provenance?.clearance === 'owner-accepted-local-integration' && media.provenance.publication === 'hold' && media.provenance.captureDate && media.provenance.captureMode;
+    const provenance = media.provenance;
+    const publicationReviewed = provenance?.publication === 'hold' || (provenance?.publication === 'owner-approved' && /^\d{4}-\d{2}-\d{2}$/.test(provenance.publicationApprovedAt || ''));
+    const local = provenance?.clearance === 'owner-accepted-local-integration' && publicationReviewed && provenance.captureDate && provenance.captureMode;
     if (media.type !== 'image' || !media.alt || !media.caption || !media.title || media.width < 1 || media.height < 1 || !media.srcset?.some(asset=>asset.src===media.src) || !(local || ['published-first-party','public-site-capture'].includes(media.provenance?.clearance)) || new URL(media.provenance.sourceUrl).protocol !== 'https:') throw Error(`Unreviewed gallery media: ${p.id}`);
   }
   const galleryAssets = gallery.flatMap(media=>[...media.srcset, media.thumbnail, media.full]);
@@ -56,7 +58,7 @@ const image = (p, first) => {
   return `<img src="${esc(c.src)}" srcset="${esc(c.srcset.map(v => `${v.src} ${v.width}w`).join(', '))}" sizes="${sizes}" width="${c.width}" height="${c.height}" alt="${esc(c.alt)}" ${first ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 };
 const capsule = p => `<a class="project-capsule" href="#project/${p.id}" data-project="${p.id}" style="--project-accent:${p.accent}" data-motion="${p.media.motion && p.media.motion.enabled !== false ? 'available' : 'static'}"${p.media.character ? ` data-character="${p.media.character.id}"` : ''} aria-label="Explore ${esc(p.name)}">
-  <span class="cover">${image(p, p === projects[0])}<span class="cover-fallback" hidden>${esc(p.name)}</span><span class="selection-mark" aria-hidden="true">↗</span></span>
+  <span class="cover">${image(p, p === projects[0])}<span class="cover-fallback" hidden>${esc(p.name)}</span><span class="selection-mark" aria-hidden="true"><svg class="selection-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg><svg class="selection-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></svg></span></span>
   <span class="card-label">${p.tier === 1 ? `<span class="card-category">${esc(p.category)}</span>` : ''}<strong>${esc(p.name)}</strong>${p.tier === 1 ? `<span class="card-note">${esc(p.line)}</span>` : ''}<span>${esc(p.status)}</span>${p.tier === 1 ? '<span class="card-open" aria-hidden="true">Explore project <b>↗</b></span>' : ''}</span>
 </a>`;
 const first=projects[0],firstMedia=first.media.gallery[0];

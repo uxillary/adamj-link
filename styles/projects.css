@@ -102,8 +102,16 @@ html.project-library-js{scroll-padding-top:88px}
 .project-library summary .mono{font-size:10px;color:var(--text-soft)}
 .project-library summary b{font-size:17px;font-weight:400;margin-left:25px}
 .project-library .archive p{font-size:12px}
-.project-library .archive-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:22px 0}
+.project-library .archive-links{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px 40px;margin:22px 0;align-items:center}
 .project-library .archive-links a{font-size:12px;display:flex;align-items:center;justify-content:space-between;min-height:var(--target-min);padding:10px 0}
+.project-library .archive-links .archive-project{display:grid;grid-template-columns:82px minmax(0,1fr);grid-column:1;grid-row:1/span 3;align-items:start;gap:18px;padding:6px 0}
+.project-library .archive-project>img{display:block;width:82px;height:123px;aspect-ratio:2/3;object-fit:contain;box-shadow:var(--shadow-card)}
+.project-library .archive-project-copy{display:grid;gap:8px;min-width:0}
+.project-library .archive-project-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.project-library .archive-project-heading strong{font-size:14px;font-weight:550;line-height:1.4;color:var(--text)}
+.project-library .archive-project-heading>span{color:var(--brand-ink)}
+.project-library .archive-project-status{justify-self:start;font:9px/1.5 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--text-soft);border:1px solid var(--border);border-radius:var(--radius-control);padding:2px 6px}
+.project-library .archive-project-description{font-size:12px;line-height:1.7;color:var(--text-soft);text-wrap:pretty}
 .project-library .archive-more{display:inline-block;font-size:11px;color:var(--text-soft);margin-bottom:25px;min-height:var(--target-min)}
 .project-library .closing{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:43px}
 .project-library .closing h2{font-size:28px;line-height:1.35}
@@ -212,6 +220,7 @@ html.project-library-js{scroll-padding-top:88px}
   .project-library summary .mono{font-size:9px}
   .project-library summary b{margin-left:9px}
   .project-library .archive-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+  .project-library .archive-links .archive-project{grid-column:1/-1;grid-row:auto;margin-bottom:8px;gap:16px}
   .project-library .archive-links a{font-size:11px}
   .project-library .closing{display:block;margin-bottom:32px}
   .project-library .closing h2{font-size:24px}

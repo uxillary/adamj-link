@@ -1,0 +1,39 @@
+{
+  "project": "Astro Genesis",
+  "status": "Shelved",
+  "kind": "generated-promotional-artwork",
+  "tool": "built-in-imagegen",
+  "ownerAcceptedAt": "2026-12-12",
+  "clearance": "owner-accepted-local-integration",
+  "publication": "owner-approved",
+  "sourceSha256": "6cceb4fbb50cc234f138e32d68bda4900d2cd3335bb7d3ba9df36426be9f6d82",
+  "sourceDimensions": [
+    1024,
+    1536
+  ],
+  "note": "Approved conceptual capsule artwork, not an application screenshot. NASA Space Biology describes the research material explored by this independent prototype.",
+  "assets": [
+    {
+      "src": "/public/project-library/astro-genesis/v1/150.webp",
+      "width": 150,
+      "height": 225,
+      "bytes": 11576,
+      "sha256": "819d00a5bb31eb70e2f2223c7cd7650e455aa4ec546eea15218f503cc7d262a3"
+    },
+    {
+      "src": "/public/project-library/astro-genesis/v1/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 35310,
+      "sha256": "87fdaf5e483d66283755c78a19ee39dc620a06e31b893e327f17c2960626a69b"
+    },
+    {
+      "src": "/public/project-library/astro-genesis/v1/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 108256,
+      "sha256": "a79fb8ef3ebeb3cc65443e993a3d2fe4c09693cdf1f1c2e5bd2fc82c55b0f2a9"
+    }
+  ],
+  "publicationApprovedAt": "2026-12-12"
+}

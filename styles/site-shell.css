@@ -45,5 +45,9 @@ body.site-shell>.site-footer{position:relative;width:min(var(--content-wide),cal
 @media(max-width:900px){body.site-shell .site-header nav{gap:18px}.site-shell .site-header .wordmark small{display:none}.site-shell .site-footer .footer-bottom{display:block}.site-shell .site-footer .footer-legal{margin-top:12px}}
 @media(max-width:600px){body.site-shell>.site-header{padding-block:10px;gap:16px}body.site-shell .site-header .wordmark{font-size:18px;gap:8px}.site-shell .site-header .wordmark img{width:25px;height:25px}body.site-shell .site-header nav{gap:15px;font-size:10px}body.site-shell .site-header nav .portfolio-nav{display:none}.site-shell .site-footer .footer-top{display:block}.site-shell .site-footer .footer-social{margin-top:26px}.site-shell .site-footer .footer-icon-row{gap:8px}.site-shell .site-footer .footer-icon-link{width:32px}.site-shell .site-footer .footer-legal{gap:16px;font-size:9px}.site-shell .site-footer .footer-bottom{font-size:9px}.site-shell .site-utilities{right:10px;bottom:10px}}
 @media(prefers-reduced-motion:reduce){.site-shell .site-header *,.site-shell .site-footer *,.site-shell .site-utilities *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){
+ body:is(.homepage-page,.project-library-page){padding-bottom:72px}
+ body:is(.homepage-page,.project-library-page) .site-utilities{flex-direction:row;gap:0;padding:2px;right:max(10px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom))}
+}
 /* High zoom / landscape: leave enough room for focused controls and the 44px utilities. */
 @media(max-height:400px){body.site-shell>.site-header{position:relative}.site-shell>.site-footer{padding-bottom:170px}}

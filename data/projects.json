@@ -237,7 +237,7 @@
       "category": "Games",
       "status": "Playable PWA",
       "line": "A little play. A calmer pace.",
-      "description": "Eight familiar games in a calm, installable collection, with offline play and optional accounts.",
+      "description": "Eight familiar games in a calm, ad-free collection, with offline play, optional accounts and accessibility settings for a more comfortable pace.",
       "technologies": [
         "React",
         "TypeScript",
@@ -410,9 +410,9 @@
       },
       "details": {
         "capabilities": [
-          "Eight familiar games",
-          "Installable with offline play",
-          "Optional accounts and display preferences"
+          "Eight familiar games, without adverts or tracking",
+          "Installable with offline play once its offline copy is ready",
+          "Simple Mode, larger text and game pieces, and high contrast"
         ],
         "note": ""
       },
@@ -422,14 +422,14 @@
       ],
       "featured": {
         "platform": "Browser · installable PWA",
-        "description": "Eight familiar games in a calm, ad-free collection. Play in your browser, install the app and return offline once its offline copy is ready.",
+        "description": "Eight familiar games in a calm, ad-free collection. Make play more comfortable with Simple Mode, larger text and game pieces, or high contrast. Install the app and return offline once its offline copy is ready.",
         "facts": [
-          "Eight familiar games",
-          "Installable with offline play",
-          "Optional accounts and display preferences"
+          "Eight familiar games, ad-free",
+          "Offline play after the app is cached",
+          "Simple Mode, larger pieces and high contrast"
         ],
         "note": "Optional account features require a connection; local play stays on your device.",
-        "summary": "Eight familiar games in a calm, ad-free collection. Play in your browser, install the app and return offline once its offline copy is ready.",
+        "summary": "Eight familiar games in a calm, ad-free collection. Make play more comfortable with Simple Mode, larger text and game pieces, or high contrast. Install the app and return offline once its offline copy is ready.",
         "links": [
           {
             "label": "Play ZenPlay",
@@ -681,11 +681,12 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-frontend-isolated-telemetry-fixtures",
               "sourceUrl": "https://github.com/uxillary/tray-xmr",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           },
           {
@@ -730,11 +731,12 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-frontend-isolated-telemetry-fixtures",
               "sourceUrl": "https://github.com/uxillary/tray-xmr",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           },
           {
@@ -779,11 +781,12 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-frontend-isolated-telemetry-fixtures",
               "sourceUrl": "https://github.com/uxillary/tray-xmr",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           }
         ]
@@ -842,7 +845,7 @@
       "category": "AI & audio",
       "status": "Developer preview",
       "line": "Think. Build. Explore.",
-      "description": "A local AI development companion with repository-aware chat and code changes you can review.",
+      "description": "A local AI development companion for repository-aware chat, reviewed code edits and local Git workflows with Elma.",
       "technologies": [
         "Tauri 2",
         "Rust",
@@ -1078,11 +1081,12 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-frontend-isolated-repository-fixtures",
               "sourceUrl": "https://github.com/uxillary/AIIDE",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           },
           {
@@ -1127,11 +1131,12 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-frontend-isolated-repository-fixtures",
               "sourceUrl": "https://github.com/uxillary/AIIDE",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           },
           {
@@ -1176,20 +1181,21 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-frontend-isolated-repository-fixtures",
               "sourceUrl": "https://github.com/uxillary/AIIDE",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           }
         ]
       },
       "details": {
         "capabilities": [
-          "Repository-aware AI chat",
-          "Local AI development workflow",
-          "Review proposed code changes"
+          "Repository-aware chat with a local Ollama model",
+          "Review one-file code changes before applying",
+          "Local Git diffs, staging and reviewed commits"
         ],
         "note": "Developer preview. Consult the source documentation for the current development setup and local model requirements."
       },
@@ -1203,13 +1209,13 @@
       ],
       "featured": {
         "platform": "Windows · developer preview",
-        "description": "Explore a repository, ask a local AI model for help and review proposed code changes with Elma. An early development companion, with a deliberately controlled editing workflow.",
+        "description": "Explore a repository with Elma, ask a local Ollama model for help and review a proposed one-file edit. Inspect Git diffs, stage changes and review the staged snapshot before choosing to make a local commit.",
         "facts": [
-          "Project tree and read-only file inspection.",
-          "Local Ollama chat with bounded repository context.",
-          "Review proposed file changes before applying."
+          "Repository-aware chat with local Ollama",
+          "Review a one-file edit before applying",
+          "Git diffs, staging and reviewed local commits"
         ],
-        "note": "Developer setup requires Git, Ollama, a local model and the development toolchain. This is not a standalone end-user install.",
+        "note": "Developer preview requiring Git, Ollama, a local model and the development toolchain. Image generation remains separate experimental branch work.",
         "steps": [
           [
             "Open a repository",
@@ -1224,7 +1230,7 @@
             "Inspect a one-file change before choosing Apply or Reject."
           ]
         ],
-        "summary": "Explore a repository, ask a local AI model for help and review proposed code changes with Elma. An early development companion, with a deliberately controlled editing workflow.",
+        "summary": "Explore a repository with Elma, ask a local Ollama model for help and review a proposed one-file edit. Inspect Git diffs, stage changes and review the staged snapshot before choosing to make a local commit.",
         "links": [
           {
             "label": "View source",
@@ -1240,7 +1246,7 @@
       "category": "Tools",
       "status": "Released · v0.2.0",
       "line": "A useful little troublemaker.",
-      "description": "A Windows helper for built-in maintenance tools, with explained actions and conservative defaults.",
+      "description": "Choose a Windows maintenance plan, watch live CPU, memory and storage readings, and follow each built-in task through clear progress and exportable logs.",
       "technologies": [
         "Python",
         "Windows native tools",
@@ -1378,9 +1384,9 @@
       },
       "details": {
         "capabilities": [
-          "Explained built-in Windows tools",
-          "Conservative maintenance defaults",
-          "Readable maintenance logs"
+          "Live CPU, memory and storage readings",
+          "Selectable tasks with individual progress and outcomes",
+          "Explained Windows tools and exportable reports"
         ],
         "note": "The public release is v0.2.0. Source development may contain newer work."
       },
@@ -1390,14 +1396,14 @@
       ],
       "featured": {
         "platform": "Windows desktop",
-        "description": "Familiar Windows maintenance tools in one clear interface. Read what each action does, choose what to run and review the log afterwards.",
+        "description": "Familiar Windows maintenance tools in one clear dashboard. Choose your tasks, watch live CPU, memory and storage readings, and follow progress through to an exportable report.",
         "facts": [
-          "Explained built-in Windows tools",
-          "Choose the maintenance actions you need",
-          "Review progress and maintenance logs"
+          "Live CPU, memory and storage readings",
+          "Select tasks and follow their progress",
+          "Export clear maintenance reports"
         ],
         "note": "Screenshots show the published v0.2.0 interface. Source development may contain newer work.",
-        "summary": "Familiar Windows maintenance tools in one clear interface. Read what each action does, choose what to run and review the log afterwards.",
+        "summary": "Familiar Windows maintenance tools in one clear dashboard. Choose your tasks, watch live CPU, memory and storage readings, and follow progress through to an exportable report.",
         "links": [
           {
             "label": "View release",
@@ -1421,7 +1427,7 @@
       "category": "AI & audio",
       "status": "Alpha · v0.1.0",
       "line": "Find the moments that matter.",
-      "description": "A local CCTV review aid that samples frames and uses AI to organise clips for human review.",
+      "description": "Review CCTV clips locally with AI-assisted sorting into Person Detected, Needs Review and No Person Detected. Inspect sampled evidence frames while the original footage stays untouched.",
       "technologies": [
         "Python",
         "PyTorch",
@@ -1518,11 +1524,12 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-native-gui-idle-and-labelled-detail-crops",
               "sourceUrl": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           },
           {
@@ -1567,11 +1574,12 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-native-gui-idle-and-labelled-detail-crops",
               "sourceUrl": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           },
           {
@@ -1616,20 +1624,21 @@
             "fit": "contain",
             "provenance": {
               "clearance": "owner-accepted-local-integration",
-              "publication": "hold",
+              "publication": "owner-approved",
               "captureDate": "2026-12-11",
               "captureMode": "current-native-gui-idle-and-labelled-detail-crops",
               "sourceUrl": "https://github.com/uxillary/clipsift/releases/tag/v0.1.0",
-              "note": "Owner accepted D and authorised local page integration. Publication remains separate. See planning/project-library/26-d-website-integration.md."
+              "note": "Owner accepted D and authorised local page integration. Publication approved by the owner on 12 December 2026. See planning/project-library/26-d-website-integration.md.",
+              "publicationApprovedAt": "2026-12-12"
             }
           }
         ]
       },
       "details": {
         "capabilities": [
-          "Sample video frames locally",
-          "Organise clips with AI assistance",
-          "Review the results yourself"
+          "Three result groups for a focused review queue",
+          "Sampled evidence frames and result filters",
+          "Local processing without modifying original footage"
         ],
         "note": "Alpha software. AI classifications need human review; the release and model setup are substantial downloads."
       },
@@ -1648,11 +1657,11 @@
       },
       "featured": {
         "platform": "Windows · alpha",
-        "description": "Review a folder of CCTV clips locally. Sample frames, organise clips into a review queue and inspect the evidence yourself.",
+        "description": "Turn a folder of CCTV clips into a local review queue: Person Detected, Needs Review or No Person Detected. Filter the results and inspect sampled evidence frames alongside each clip, without modifying the originals.",
         "facts": [
-          "Folder-based scanning with sampling controls.",
-          "Filter results into a review queue.",
-          "Inspect evidence alongside each result."
+          "Three result groups for review",
+          "Inspect sampled evidence frames",
+          "Local processing; untouched originals"
         ],
         "note": "Alpha software. Follow the documented Windows and model setup. AI classifications are review aids and need human review.",
         "steps": [
@@ -1669,7 +1678,7 @@
             "Inspect the results yourself; automated labels are not proof."
           ]
         ],
-        "summary": "Review a folder of CCTV clips locally. Sample frames, organise clips into a review queue and inspect the evidence yourself.",
+        "summary": "Turn a folder of CCTV clips into a local review queue: Person Detected, Needs Review or No Person Detected. Filter the results and inspect sampled evidence frames alongside each clip, without modifying the originals.",
         "links": [
           {
             "label": "Alpha release",
@@ -1799,12 +1808,12 @@
     },
     {
       "id": "hex-labs",
-      "name": "Hex Labs / Hex2",
+      "name": "Hex Labs / HEX",
       "tier": 2,
       "category": "Web & design",
       "status": "Website / pre-launch",
       "line": "Build. Understand. Explore.",
-      "description": "Practical browser tools and learning at Hex Labs, alongside the separate HEX colour-reference project.",
+      "description": "Hex Labs brings practical browser tools and supporting guides together. The separate HEX project explores how hexadecimal colour works through 32 curated colour specimens.",
       "technologies": [
         "Astro",
         "TypeScript",
@@ -1842,11 +1851,11 @@
       },
       "details": {
         "capabilities": [
-          "Practical browser tools",
-          "Learning resources",
-          "A separate HEX colour reference"
+          "Hex Labs: practical browser tools and guides",
+          "HEX: learn to read hexadecimal colour",
+          "HEX: 32 curated colour specimens"
         ],
-        "note": "Hex Labs and the separate HEX colour-reference project are grouped here; the latter is pre-launch."
+        "note": "Two separate projects share this entry. Hex Labs has a public website; HEX is pre-launch and awaiting a domain."
       },
       "aliases": [
         "Hex2",
@@ -1995,7 +2004,7 @@
       "category": "Publishing",
       "status": "Book & website",
       "line": "Make sense of search.",
-      "description": "A practical SEO book by A J Charles, with a companion learning-resource website.",
+      "description": "A practical SEO book by A J Charles, paired with a learning website and a public experiment: can an SEO book use its own advice to rank?",
       "technologies": [
         "Astro",
         "TypeScript",
@@ -2034,8 +2043,9 @@
       },
       "details": {
         "capabilities": [
-          "Practical SEO book",
-          "Companion learning resources"
+          "Published practical SEO book",
+          "Companion learning-resource website",
+          "A public experiment applying the book’s own SEO advice"
         ],
         "note": ""
       },
@@ -2094,11 +2104,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "hold",
+            "publication": "owner-approved",
             "createdAt": "2026-12-11",
             "sourceSha256": "2a0ac8571778dd2b71a5580742abdcd3b6b871ac54af1ed2c2d79b72a216cb8b",
             "reference": "404cache Collector Command Centre V2",
-            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained."
+            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,
@@ -2179,12 +2190,12 @@
     },
     {
       "id": "gregg-ai",
-      "name": "Gregg AI",
+      "name": "Greg",
       "tier": 2,
       "category": "AI & audio",
       "status": "Research / prototype",
       "line": "A voice, finding its shape.",
-      "description": "Local voice experiments and a desktop recording studio for calibration, review and non-destructive trimming.",
+      "description": "A personal exploration of Scottish speech and local voice AI, aiming to carry a speaker’s accent, rhythm and character into generated speech. Includes a guided recording studio and local synthesis experiments.",
       "technologies": [
         "Python",
         "Qwen3-TTS",
@@ -2223,13 +2234,16 @@
       },
       "details": {
         "capabilities": [
-          "Local voice experiments",
-          "Recording review",
-          "Non-destructive trimming"
+          "Guided recording with calibration, listen-back and quality review",
+          "Local Qwen3-TTS voice synthesis experiments",
+          "Reference comparisons for accent and voice identity"
         ],
-        "note": ""
+        "note": "Research prototype. Scottish accent, pronunciation and voice identity are still being evaluated; fine-tuning remains future work."
       },
-      "aliases": [],
+      "aliases": [
+        "Gregg AI",
+        "Gregg"
+      ],
       "discovery": [
         "creative"
       ]
@@ -2547,7 +2561,7 @@
       "category": "Games",
       "status": "In development",
       "line": "Extract. Bind. Ascend.",
-      "description": "An occult industrial creature RPG. Explore a pixel-art frontier, reclaim lost creatures and put an abandoned settlement back to work.",
+      "description": "An occult industrial creature RPG where your companions shape both your adventures and your settlement. Explore a pixel-art frontier, reclaim lost creatures and restore the foundry and railway through turn-based battles, crafting and idle production.",
       "technologies": [
         "TypeScript",
         "Phaser",
@@ -2581,11 +2595,12 @@
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
-            "publication": "hold",
+            "publication": "owner-approved",
             "createdAt": "2026-12-11",
             "sourceSha256": "b8a19212c382f3d370a40d35c95e7e9b2885ce6c964e3910b9231c7bc39e3227",
             "reference": "current Blackvein brand kit",
-            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained."
+            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
+            "publicationApprovedAt": "2026-12-12"
           }
         },
         "motion": null,
@@ -2593,11 +2608,11 @@
       },
       "details": {
         "capabilities": [
-          "Creature exploration and turn-based encounters",
-          "Idle production and settlement restoration",
-          "A shared fictional game economy"
+          "Recruitable and evolving creatures with turn-based crew combat",
+          "Idle production, foundry crafting and settlement restoration",
+          "Railway expeditions, companion stories and a fictional stock market"
         ],
-        "note": "A local development prototype. Blackvein is a working title; platform releases are still in development."
+        "note": "Reddit edition in testing; a Steam release is the long-term target. Blackvein remains a working title."
       },
       "aliases": [
         "Deepvein",

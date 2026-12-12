@@ -10,6 +10,15 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 // Local-review captures and new artwork retain explicit publication holds.
 // A release must deliberately review their publication clearance first.
 const held=JSON.parse(fs.readFileSync(path.join(root,'data/projects.json'),'utf8')).projects.flatMap(p=>[...(p.media.cover?.provenance?.publication==='hold'?[`${p.id}/cover`]:[]),...(p.media.gallery||[]).filter(m=>m.provenance?.publication==='hold').map(m=>`${p.id}/${m.id}`)]);
+// Archive artwork lives outside the active catalogue but is still public output.
+function inspectMediaClearance(directory){
+  for(const entry of fs.readdirSync(directory,{withFileTypes:true})){
+    const file=path.join(directory,entry.name);
+    if(entry.isDirectory())inspectMediaClearance(file);
+    else if(entry.isFile()&&entry.name==='provenance.json'&&JSON.parse(fs.readFileSync(file,'utf8')).publication==='hold')held.push(path.relative(path.join(root,'public/project-library'),file).replaceAll('\\','/'));
+  }
+}
+inspectMediaClearance(path.join(root,'public/project-library'));
 if(held.length)throw Error(`Project media remain on publication hold: ${held.join(', ')}. Local preview/build-project-library remains available.`);
 const args=process.argv.slice(2),check=args.includes('--check'),outIndex=args.indexOf('--out');
 if(args.some((arg,i)=>!['--check','--out'].includes(arg)&&!(outIndex>=0&&i===outIndex+1)))throw Error('Use --check and/or --out <directory>');
