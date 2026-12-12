@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-10",
+  "reviewedAt": "2026-12-12",
   "projects": [
     {
       "id": "font-size-tweak-pro",
@@ -2561,7 +2561,7 @@
       "category": "Games",
       "status": "In development",
       "line": "Extract. Bind. Ascend.",
-      "description": "An occult industrial creature RPG where your companions shape both your adventures and your settlement. Explore a pixel-art frontier, reclaim lost creatures and restore the foundry and railway through turn-based battles, crafting and idle production.",
+      "description": "An occult industrial creature RPG where your companions shape both your adventures and your settlement. Descend into procedural dungeons, build out your mining equipment and restore a pixel-art frontier through turn-based battles, crafting and idle production.",
       "technologies": [
         "TypeScript",
         "Phaser",
@@ -2608,11 +2608,11 @@
       },
       "details": {
         "capabilities": [
-          "Recruitable and evolving creatures with turn-based crew combat",
-          "Idle production, foundry crafting and settlement restoration",
-          "Railway expeditions, companion stories and a fictional stock market"
+          "Procedural dungeons across three environments, with guarded caches and saved runs",
+          "Expanded mining routes, explorer and companion equipment, and fuelled furnace crafting",
+          "Companion memories, a keepsake room and railway expeditions with branching restoration"
         ],
-        "note": "Reddit edition in testing; a Steam release is the long-term target. Blackvein remains a working title."
+        "note": "In development across shared web, Reddit and desktop previews. Recent work also adds Nate’s story, corruption choices and save import/recovery. Steam remains the long-term target; native packaging and Steamworks are not connected. Blackvein remains a working title."
       },
       "aliases": [
         "Deepvein",
@@ -2621,6 +2621,79 @@
       "discovery": [
         "workshop",
         "creative"
+      ],
+      "latest": "New depths: procedural dungeons, expanded mining and companion stories."
+    },
+    {
+      "id": "btc-m8k",
+      "name": "M8K",
+      "tier": 3,
+      "category": "Games",
+      "status": "Local prototype",
+      "line": "Insert nothing. Play free.",
+      "description": "A retro Bitcoin arcade with quick-play games, pixel characters and a little collection to make your own. Catch coins, time your next block, explore a free hourly roll and reveal a daily scratch card — all in a charcoal-and-orange world built around small wins.",
+      "latest": "A Bitcoin arcade with quick-play games, pixel characters and daily challenges.",
+      "technologies": [
+        "JavaScript",
+        "Node.js",
+        "SQLite",
+        "HTML / CSS"
+      ],
+      "links": [],
+      "accent": "#ff9844",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/btc-m8k/v2/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/btc-m8k/v2/300.webp",
+              "width": 300,
+              "height": 450,
+              "bytes": 16554,
+              "sha256": "9081bafeadf46a7db1562f46de6196d14bbea998f709fb0a66e22b5bf5d369cd"
+            },
+            {
+              "src": "/public/project-library/btc-m8k/v2/600.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 40572,
+              "sha256": "e111adb99721f752c18cc94da76e8acd295f82dd6f3a02c3f2bc2e1649611121"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "M8K — clean charcoal pixel arcade cabinets, muted orange Bitcoin lettering and a small bit-bot",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-approved",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "0290bb9dcaeaa402e24c570f02d2cd69b9fba0a44f72ed1b4d75139cba07b1ff",
+            "reference": "M8K Retro Bitcoin arcade website: charcoal surfaces, restrained pixel graphics and orange accents",
+            "note": "Owner-selected second variation closer to the website’s visual style. Promotional artwork, not an application screenshot. Original variation preserved.",
+            "publicationApprovedAt": "2026-12-12"
+          }
+        },
+        "motion": null,
+        "gallery": []
+      },
+      "details": {
+        "capabilities": [
+          "Coin Catcher and Stack Attack, with device bests and daily challenges",
+          "Pixel avatars, selectable backdrops, earned badges and cabinet colours",
+          "Server-backed demo rolls, daily scratch cards and persistent activity history"
+        ],
+        "note": "Local prototype with fictional demo sats; no real funds, deposits or payouts. Skill-game scores and cosmetic progress stay on the device. A public release is not yet available."
+      },
+      "aliases": [
+        "btc-m8k",
+        "Bitcoin arcade",
+        "Bitcoin faucet"
+      ],
+      "discovery": [
+        "creative",
+        "workshop"
       ]
     }
   ]
