@@ -2265,7 +2265,7 @@
       "tier": 3,
       "category": "Web & design",
       "status": "Public dashboard",
-      "line": "Useful signals, collected.",
+      "line": "Your work. In motion.",
       "description": "GitHub-powered dashboards and automation for project metrics and website preview captures.",
       "technologies": [
         "Node.js",
@@ -2288,23 +2288,36 @@
       "accent": "#aaa2d3",
       "media": {
         "cover": {
-          "src": "/public/project-library/automated/300.webp",
+          "src": "/public/project-library/automated/v2/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/automated/300.webp",
+              "src": "/public/project-library/automated/v2/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 16242,
+              "sha256": "4dd4be582fbe4648db8c9aa65fb6bb59f159176a9c13884a3f1349e85567ead8"
             },
             {
-              "src": "/public/project-library/automated/600.webp",
+              "src": "/public/project-library/automated/v2/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 39976,
+              "sha256": "6aa357c5ff2090635c3185922cf75151443d1101ce4b3a9277152e1b0f765a18"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Automated project cover",
-          "fit": "contain"
+          "alt": "Automated — Signal A activity mark over a dark navy field of charts and collected signals",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-requested",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "85022d7568ea983e3f1b7770ba855a2a547dbc4a8f76473d281868451a628b06",
+            "reference": "Current https://uxillary.github.io/automated/ dashboard and genuine Signal A candidate C brand icon",
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+          }
         },
         "motion": null,
         "gallery": []
@@ -2343,26 +2356,39 @@
           "url": "https://github.com/uxillary/synthtax"
         }
       ],
-      "accent": "#b49bcc",
+      "accent": "#e9a18b",
       "media": {
         "cover": {
-          "src": "/public/project-library/synthtax/300.webp",
+          "src": "/public/project-library/synthtax/v2/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/synthtax/300.webp",
+              "src": "/public/project-library/synthtax/v2/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 21396,
+              "sha256": "8610e84cc931736113ccb2c395c9aba4034e8e0e95e8d34f3c29d1ad09c4d625"
             },
             {
-              "src": "/public/project-library/synthtax/600.webp",
+              "src": "/public/project-library/synthtax/v2/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 66574,
+              "sha256": "3190e71524d9b2834a73030c056d345a103665b8ab78c26fe725cb637a307801"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Synthtax project cover",
-          "fit": "contain"
+          "alt": "Synthtax — vermilion and copper sound sculpture flowing through code braces on warm black",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-requested",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "e144119151694120db53974833d2b9f197574ea67e2b77fda1c1c08d07316df2",
+            "reference": "Current Synthtax README: text/YAML mix commands and Python audio rendering; previous cover supplied for identity",
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+          }
         },
         "motion": null,
         "gallery": []
@@ -2469,26 +2495,39 @@
         "static browser utilities"
       ],
       "links": [],
-      "accent": "#d9a17f",
+      "accent": "#d9b56f",
       "media": {
         "cover": {
-          "src": "/public/project-library/utility-platform/300.webp",
+          "src": "/public/project-library/utility-platform/v2/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/utility-platform/300.webp",
+              "src": "/public/project-library/utility-platform/v2/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 16408,
+              "sha256": "be69d7e5424effb33d6705394b5d4e62ca63cb1a46465e6cfd62536e16c50c43"
             },
             {
-              "src": "/public/project-library/utility-platform/600.webp",
+              "src": "/public/project-library/utility-platform/v2/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 52494,
+              "sha256": "dc0ce6c08dd85304bc1802e884f13c7f0706c8486f43297e5585e19567cdd181"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Utility Platform project cover",
-          "fit": "contain"
+          "alt": "Utility Platform — graphite, porcelain and ochre toolkit modules on a warm ivory work surface",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-requested",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "bf2622df55f5be332d0374b048d57518f97013a36482200a5261d0c4c834ba93",
+            "reference": "Existing Utility Platform working-title identity and verified catalogue purpose: tools, fixes, diagnostics and generators",
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+          }
         },
         "motion": null,
         "gallery": []
@@ -2522,26 +2561,39 @@
         "Debian Live research"
       ],
       "links": [],
-      "accent": "#b7b197",
+      "accent": "#c9ad83",
       "media": {
         "cover": {
-          "src": "/public/project-library/offline-knowledge-usb/300.webp",
+          "src": "/public/project-library/offline-knowledge-usb/v2/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/offline-knowledge-usb/300.webp",
+              "src": "/public/project-library/offline-knowledge-usb/v2/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 25540,
+              "sha256": "6e8f80a7f780087544951a0e358a6902c54a02a0dff5255ac3a07296b966a77e"
             },
             {
-              "src": "/public/project-library/offline-knowledge-usb/600.webp",
+              "src": "/public/project-library/offline-knowledge-usb/v2/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 88442,
+              "sha256": "e8175d7398a491850b00ef202b2a2e3bc4720459fd5cb1819691f9da4c3ae99d"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Offline Knowledge USB project cover",
-          "fit": "contain"
+          "alt": "Offline Knowledge — a brass and graphite USB-shaped archive holding warmly lit books and reference sheets",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-requested",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "ebefa07850abb49c524a62e3d64980df072014cb1c09bd7e72140caa56826f80",
+            "reference": "Existing USB-and-books concept and verified portable Windows MVP with a graphite/copper shell.",
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+          }
         },
         "motion": null,
         "gallery": []
@@ -2574,26 +2626,39 @@
         "IndexedDB"
       ],
       "links": [],
-      "accent": "#db9cba",
+      "accent": "#e0a5ad",
       "media": {
         "cover": {
-          "src": "/public/project-library/tease/300.webp",
+          "src": "/public/project-library/tease/v2/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/tease/300.webp",
+              "src": "/public/project-library/tease/v2/300.webp",
               "width": 300,
-              "height": 450
+              "height": 450,
+              "bytes": 9416,
+              "sha256": "43767e34f92ca84d0055ccbd23eeddbb3943692c0dbe45d8cbaa6465c23c06f3"
             },
             {
-              "src": "/public/project-library/tease/600.webp",
+              "src": "/public/project-library/tease/v2/600.webp",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 30594,
+              "sha256": "2dc269ca72153c4de23f48263199a5afadded3563bc978189f3406c111b0a208"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "tease project cover",
-          "fit": "contain"
+          "alt": "tease — wine-red silk folds and a narrow rose-gold reveal against black cherry shadow",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-requested",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "621ec134e1ee5fd092222f4c95c90e87f7efe63f0f74bcbe63eb404183871ad2",
+            "reference": "Original lowercase tease typography and creator-workspace identity; owner direction: sensual and mysterious, replacing the cartoon lips",
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved."
+          }
         },
         "motion": null,
         "gallery": []
