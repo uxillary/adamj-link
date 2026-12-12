@@ -1,0 +1,40 @@
+{
+  "gallery": {
+    "passed": 170,
+    "total": 170
+  },
+  "controls": {
+    "passed": 107,
+    "total": 107
+  },
+  "additional": {
+    "passed": 15,
+    "total": 15
+  },
+  "regression": {
+    "passed": 28,
+    "total": 28
+  },
+  "functional": {
+    "passed": 15,
+    "total": 15
+  },
+  "lifecycle": {
+    "passed": 7,
+    "total": 7
+  },
+  "axe": {
+    "views": 8,
+    "violations": 0
+  },
+  "zoomCases": 16,
+  "destinations": 24,
+  "preservation": {
+    "mediaCount": 95,
+    "allMediaUnchanged": true,
+    "preservedGlobalAndBackendFiles": true,
+    "mediaWithExifOrXmp": [],
+    "head": "d514a6ebc15dc7e139035e187e18c14e8abce2ed",
+    "branch": "redesign/project-library"
+  }
+}

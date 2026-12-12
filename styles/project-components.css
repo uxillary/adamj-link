@@ -1,0 +1,69 @@
+/* Reusable, opt-in project surfaces. Layout belongs to the consuming page. */
+.project-capsule,.project-detail{
+  --project-accent:var(--brand);
+  --project-ink:color-mix(in srgb,var(--project-accent),black 47%);
+  font-family:var(--font-sans);
+  color:var(--text);
+}
+.dark :is(.project-capsule,.project-detail){--project-ink:var(--project-accent)}
+.project-capsule{
+  display:block;position:relative;min-width:0;padding:0;text-align:left;
+  color:var(--text);text-decoration:none;background:none;border:0;isolation:isolate;
+  cursor:pointer;font:inherit;
+}
+.project-capsule .cover{
+  display:block;position:relative;aspect-ratio:2/3;background:var(--surface-raised);
+  box-shadow:var(--shadow-card);isolation:isolate;
+  transition:transform var(--motion-surface) var(--ease-surface),box-shadow var(--motion-surface) ease;
+}
+.project-capsule .cover img{display:block;width:100%;height:100%;object-fit:contain}
+.project-capsule .cover::before{
+  content:"";position:absolute;z-index:-1;inset:22% -10% -5%;pointer-events:none;
+  background:radial-gradient(ellipse at 50% 70%,color-mix(in srgb,var(--project-accent) 26%,transparent),transparent 69%);
+  filter:blur(var(--ambient-blur));opacity:var(--ambient-rest);transition:opacity var(--motion-surface) ease;
+}
+.project-capsule .cover::after{content:"";position:absolute;inset:0;border:1px solid var(--edge-highlight);box-shadow:inset 0 1px #ffffff12;pointer-events:none}
+.project-capsule .selection-mark{
+  position:absolute;z-index:3;right:7px;bottom:7px;display:grid;place-items:center;width:26px;height:26px;
+  border:0;border-radius:0;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px);background:color-mix(in srgb,var(--brand-ink) 16%,var(--surface));color:var(--brand-ink);pointer-events:none;
+  opacity:0;transform:translateY(4px);transition:opacity var(--motion-surface),transform var(--motion-surface);
+}
+.project-capsule .selection-mark svg{display:block;width:16px;height:16px;stroke-width:1.8}
+.project-capsule .selection-mark .selection-check{display:none}
+.project-capsule[aria-expanded="true"] .cover{box-shadow:0 0 0 1px color-mix(in srgb,var(--project-accent) 60%,transparent),0 12px 28px #0004}
+.project-capsule[aria-expanded="true"] .cover::before{opacity:var(--ambient-active)}
+.project-capsule[aria-expanded="true"] .selection-mark{opacity:1;transform:none;background:color-mix(in srgb,var(--brand-ink) 82%,var(--surface));color:var(--surface);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--brand-ink) 60%,var(--surface))}
+.project-capsule[aria-expanded="true"] .selection-mark .selection-arrow{display:none}
+.project-capsule[aria-expanded="true"] .selection-mark .selection-check{display:block;stroke-width:2.1}
+.project-capsule .card-label{display:block;margin-top:var(--space-3);min-height:43px}
+.project-capsule .card-label strong{display:block;font-size:.75rem;font-weight:550;letter-spacing:-.015em;line-height:1.45;color:var(--text)}
+.project-capsule .card-label>span{display:block;color:var(--text-soft);font-size:.625rem;margin-top:4px;line-height:1.5}
+.project-capsule .card-category{font:9px/1.6 var(--font-mono);letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px}
+.project-capsule .card-open b{font-weight:400;margin-left:12px}
+.project-capsule[aria-expanded="true"] .card-open{color:var(--project-ink)}
+.project-capsule[aria-expanded="true"] .card-open::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;margin-right:6px}
+.project-capsule .cover-fallback{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:20px;color:var(--text);font-size:1.25rem}
+.project-detail{
+  position:relative;background:linear-gradient(110deg,color-mix(in srgb,var(--project-accent) 6%,var(--surface-raised)),var(--surface-raised) 65%);
+  border-radius:var(--radius-surface);box-shadow:inset 0 1px color-mix(in srgb,var(--project-accent) 26%,var(--border)),0 8px 20px #00000009;
+}
+.project-detail .panel-identity{display:flex;align-items:center;justify-content:center;width:78px;min-height:80px}
+.project-detail .panel-identity img{display:block;width:78px;height:78px;object-fit:contain}
+.project-detail .tech-list{display:flex;flex-wrap:wrap;gap:5px}
+.project-detail .tech-list span{font-size:9px;line-height:1.5;color:var(--text-soft);background:color-mix(in srgb,var(--text) 4%,transparent);padding:4px 7px;border-radius:var(--radius-control)}
+.project-detail .detail-actions{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center;font-size:11px}
+.project-detail .detail-actions a{display:inline-flex;align-items:center;min-height:var(--target-min);text-decoration:none}
+.project-detail .primary-link{background:var(--project-accent);color:#15151b;font-weight:600;padding:10px 14px;border-radius:var(--radius-control)}
+.project-detail :is(.text-link,.detail-more){color:var(--text-soft)}
+.project-detail .detail-more{color:var(--project-ink)}
+.project-detail .close-detail{position:absolute;top:8px;right:7px;width:var(--target-min);height:var(--target-min);border:0;border-radius:50%;background:none;color:var(--text-soft);font-size:20px;cursor:pointer;transition:background var(--motion-fast),color var(--motion-fast)}
+.project-detail .close-detail:hover{color:var(--text);background:color-mix(in srgb,var(--text) 5%,transparent)}
+:is(.project-capsule,.project-detail):focus-visible,.project-detail :is(a,button):focus-visible{outline:var(--focus-width) solid var(--brand-ink);outline-offset:5px}
+@media(hover:hover){
+  .project-capsule:hover .cover{transform:translateY(var(--hover-lift));box-shadow:var(--shadow-raised)}
+  .project-capsule:hover .cover::before{opacity:var(--ambient-active)}
+  .project-capsule:hover .selection-mark{opacity:1;transform:none}
+  .project-capsule:hover .card-open{color:var(--project-ink)}
+  .project-capsule[aria-expanded="true"]:hover .cover{box-shadow:0 0 0 1px color-mix(in srgb,var(--project-accent) 70%,transparent),var(--shadow-raised)}
+}
+@media(prefers-reduced-motion:reduce){.project-capsule .selection-mark{transform:none}}

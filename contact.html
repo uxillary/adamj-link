@@ -33,23 +33,12 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="/scripts/tailwind-config.js"></script>
   <link rel="stylesheet" href="/styles/main.css?v=secondary-shell" />
+<link rel="stylesheet" href="/styles/site-shell.css">
+<link rel="stylesheet" href="/styles/human-challenge.css">
 </head>
-<body class="secondary-page selection:bg-brand/30 selection:text-white">
+<body class="site-shell secondary-page selection:bg-brand/30 selection:text-white">
   <a href="#main" class="skip">Skip to content</a>
-  <header class="relative sticky top-0 z-30 backdrop-blur-md bg-black/40 dark:bg-black/40 border-b border-zinc-800/60">
-    <div class="grid-bg absolute inset-0 pointer-events-none" id="bgGrid"></div>
-    <div class="max-w-6xl mx-auto px-7 py-4 sm:py-5 flex items-center justify-between">
-      <a href="/" class="flex items-center gap-3 font-semibold tracking-[-0.01em] text-lg focus-ring" aria-label="adamj.link home">
-        <img src="/public/AJ-inverted.png" alt="" class="h-8 w-8" />
-        <span class="hidden sm:inline"><span class="text-zinc-500">//</span> <span class="text-zinc-200">Adam</span><span class="text-brand">J</span></span>
-      </a>
-      <nav class="flex items-center gap-6" aria-label="Primary">
-        <a href="/" class="group relative text-sm uppercase tracking-wide text-zinc-200 hover:text-white transition-colors duration-200 focus-ring">adamj.link<span class="absolute left-0 -bottom-1 h-px w-full bg-brand"></span></a>
-        <a href="/projects" class="hidden sm:inline group relative text-sm uppercase tracking-wide text-zinc-400 hover:text-white transition-colors duration-200 focus-ring">Projects<span class="absolute left-0 -bottom-1 h-px w-0 bg-brand transition-[width] duration-200 group-hover:w-full"></span></a>
-        <a href="/#writing" class="hidden sm:inline group relative text-sm uppercase tracking-wide text-zinc-400 hover:text-white transition-colors duration-200 focus-ring">Writing<span class="absolute left-0 -bottom-1 h-px w-0 bg-brand transition-[width] duration-200 group-hover:w-full"></span></a>
-      </nav>
-    </div>
-  </header>
+  <header class="site-header"><a class="wordmark" href="/" aria-label="Adam J home"><img src="/public/brand/adamj-mark-64.webp" srcset="/public/brand/adamj-mark-128.webp 2x" width="32" height="32" alt=""><span>Adam<span class="mint">J</span><small>Independent digital work</small></span></a><nav aria-label="Primary"><a href="/projects">Projects</a><a href="https://ajstudios.online" class="portfolio-nav" target="_blank" rel="noopener">Portfolio ↗</a><a href="/#contact">Say hello <span aria-hidden="true">↗</span></a></nav></header>
   <main id="main" class="secondary-shell">
     <div class="secondary-content">
       <nav class="secondary-orientation" aria-label="Breadcrumb"><a href="/">← adamj.link</a><span class="separator" aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
@@ -58,49 +47,53 @@
         <section class="secondary-section"><h2>Start a conversation</h2><p>For project, collaboration or general enquiries, email <a href="mailto:mail@adamj.link">mail@adamj.link</a> or use the form. You can also find the full contact experience on the <a href="/#contact">adamj.link homepage</a>.</p></section>
         <section class="secondary-section contact-panel" aria-labelledby="message-title"><h2 id="message-title">Send a message</h2>
           <form id="contactForm" class="flex flex-col space-y-3">
-            <div><label for="cf-name" class="block text-xs text-zinc-500 mb-1">Name</label><input id="cf-name" name="name" type="text" autocomplete="name" required placeholder="Name" aria-invalid="false" class="w-full p-3 border border-zinc-800/60 bg-black/20 focus:ring-0 focus:border-brand/70" /></div>
-            <div><label for="cf-email" class="block text-xs text-zinc-500 mb-1">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" required placeholder="Email" aria-invalid="false" class="w-full p-3 border border-zinc-800/60 bg-black/20 focus:ring-0 focus:border-brand/70" /></div>
-            <div><label for="cf-message" class="block text-xs text-zinc-500 mb-1">Message</label><textarea id="cf-message" name="message" rows="5" required placeholder="Message" aria-invalid="false" class="w-full p-3 border border-zinc-800/60 bg-black/20 focus:ring-0 focus:border-brand/70"></textarea></div>
-            <button type="button" id="humanToggle" class="self-start text-sm text-brand focus-ring" aria-controls="humanChallenge" aria-expanded="false">Verify you’re human</button>
-            <div id="humanChallenge" class="t-card p-3 border border-zinc-800/40 bg-zinc-900/20"><div class="flex items-center justify-between gap-2"><div><div class="eyebrow">Human check</div><p id="hcStatus" class="text-sm text-zinc-400">Complete the challenge to enable Send.</p></div><button id="hcRefresh" type="button" class="text-zinc-400 hover:text-brand focus-ring" aria-label="New challenge"><svg width="16" height="16" class="icon-line"><use href="/public/icons.svg#refresh"></use></svg></button></div><div id="hcMount" class="mt-2"></div></div>
-            <button type="submit" class="contact-submit focus-ring self-start">Send</button><p id="cf-status" class="text-sm" aria-live="polite"></p>
+            <div><label for="cf-name" class="block text-xs text-zinc-500 mb-1">Name</label><input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Name" aria-invalid="false" class="w-full p-3 border border-zinc-800/60 bg-black/20 focus:ring-0 focus:border-brand/70" /></div>
+            <div><label for="cf-email" class="block text-xs text-zinc-500 mb-1">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="Email" aria-invalid="false" class="w-full p-3 border border-zinc-800/60 bg-black/20 focus:ring-0 focus:border-brand/70" /></div>
+            <div><label for="cf-message" class="block text-xs text-zinc-500 mb-1">Message</label><textarea id="cf-message" name="message" rows="5" required maxlength="5000" placeholder="Message" aria-invalid="false" class="w-full p-3 border border-zinc-800/60 bg-black/20 focus:ring-0 focus:border-brand/70"></textarea></div>
+            <div class="contact-honey" aria-hidden="true"><label for="cf-website">Leave this field empty</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off" maxlength="200"></div>
+            <button type="button" id="humanToggle" class="human-toggle self-start text-sm text-brand focus-ring" aria-controls="humanChallenge" aria-expanded="false">Make contact ↗</button>
+            <div id="humanChallenge" class="human-challenge"><div id="hcMount" class="human-mount"></div></div>
+            <button type="submit" disabled class="contact-submit focus-ring self-start">Send</button><p id="cf-status" class="text-sm" aria-live="polite"></p>
           </form>
+          <noscript><p>Please <a href="mailto:mail@adamj.link">email Adam</a> to get in touch; the form requires JavaScript.</p></noscript>
         </section>
         <aside class="secondary-continue" aria-label="Continue exploring"><p>Primary destination</p><a href="/">Back to adamj.link →</a></aside></article>
     </div>
   </main>
-  <footer class="site-footer">
-    <div class="footer-shell">
-      <div class="footer-primary">
-        <div>
-          <p class="footer-kicker">Direct contact</p>
-          <a href="mailto:mail@adamj.link" class="footer-email focus-ring group">
-            <svg class="icon-line transition-transform group-hover:scale-110" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><span>mail@adamj.link</span>
-          </a>
-        </div>
-        <nav class="footer-social" aria-label="Social links">
+  <footer class="site-footer"><div class="footer-top"><a class="footer-signature" href="mailto:mail@adamj.link">Independent by design.<br>Curious by nature.</a><nav class="footer-social" aria-label="Social links">
           <span class="footer-kicker">Social</span>
           <div class="footer-icon-row">
-            <a aria-label="X (Twitter)" href="https://x.com/admjski" class="footer-icon-link focus-ring"><svg width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#x"></use></svg></a>
-            <a aria-label="GitHub" href="https://github.com/uxillary" class="footer-icon-link focus-ring"><svg width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#github"></use></svg></a>
-            <a aria-label="Devpost" href="https://devpost.com/uxillary" class="footer-icon-link focus-ring"><svg width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#devpost"></use></svg></a>
-            <a aria-label="YouTube" href="https://www.youtube.com/@admjski" class="footer-icon-link focus-ring"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.8 8s-.2-1.5-.8-2.2c-.8-.9-1.7-.9-2.1-1-2.9-.2-7.1-.2-7.1-.2h-.1s-4.2 0-7.1.2c-.4 0-1.3 0-2.1 1C2.4 6.5 2.2 8 2.2 8S2 9.6 2 11.1v1.7c0 1.5.2 3.1.2 3.1s.2 1.5.8 2.2c.8.9 1.8.9 2.2 1 1.6.1 6.9.2 6.9.2s4.2 0 7.1-.2c.4 0 1.3 0 2.1-1 .6-.7.8-2.2.8-2.2s.2-1.5.2-3.1v-1.7c0-1.5-.2-3.1-.2-3.1zM9.9 14.7V9.3l5.7 2.7-5.7 2.7z"/></svg></a>
-            <a aria-label="Instagram" href="https://instagram.com/admjski" class="footer-icon-link focus-ring"><svg width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#instagram"></use></svg></a>
-            <a aria-label="Facebook" href="https://facebook.com/admjski" class="footer-icon-link focus-ring"><svg width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#facebook"></use></svg></a>
-            <a aria-label="Buy Me A Coffee" href="https://buymeacoffee.com/admjski" class="footer-icon-link focus-ring"><svg width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#buymeacoffee"></use></svg></a>
+            <a aria-label="X (Twitter)" href="https://x.com/admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#x"></use></svg>
+            </a>
+            <a aria-label="GitHub" href="https://github.com/uxillary" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#github"></use></svg>
+            </a>
+            <a aria-label="Devpost" href="https://devpost.com/uxillary" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#devpost"></use></svg>
+            </a>
+            <a aria-label="YouTube" href="https://www.youtube.com/@admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.8 8s-.2-1.5-.8-2.2c-.8-.9-1.7-.9-2.1-1-2.9-.2-7.1-.2-7.1-.2h-.1s-4.2 0-7.1.2c-.4 0-1.3 0-2.1 1C2.4 6.5 2.2 8 2.2 8S2 9.6 2 11.1v1.7c0 1.5.2 3.1.2 3.1s.2 1.5.8 2.2c.8.9 1.8.9 2.2 1 1.6.1 6.9.2 6.9.2s4.2 0 7.1-.2c.4 0 1.3 0 2.1-1 .6-.7.8-2.2.8-2.2s.2-1.5.2-3.1v-1.7c0-1.5-.2-3.1-.2-3.1zM9.9 14.7V9.3l5.7 2.7-5.7 2.7z"/></svg>
+            </a>
+            <a aria-label="Instagram" href="https://instagram.com/admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#instagram"></use></svg>
+            </a>
+            <a aria-label="Facebook" href="https://facebook.com/admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#facebook"></use></svg>
+            </a>
+            <a aria-label="Buy Me A Coffee" href="https://buymeacoffee.com/admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#buymeacoffee"></use></svg>
+            </a>
           </div>
-        </nav>
-      </div>
-      <div class="footer-secondary">
-        <a href="/" class="focus-ring">© <span id="y"></span> Adam C Johnston — Fife, Scotland, UK</a>
-        <nav class="footer-legal" aria-label="Footer links"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/site-info.html">Site Info</a></nav>
-      </div>
-    </div>
-  </footer>
-  <div class="utility-controls fixed bottom-4 right-4 z-40" role="group" aria-label="Page utilities">
-    <button id="scrollTop" type="button" class="utility-control r focus-ring" aria-label="Scroll to top" title="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
-    <button id="themeToggle" type="button" class="utility-control r focus-ring" aria-label="Switch to light theme" title="Switch to light theme"><i id="themeIcon" class="fa-solid fa-moon spin" aria-hidden="true"></i></button>
-  </div>
+        </nav></div><div class="footer-bottom"><span>© <span id="y"></span> Adam C Johnston <span aria-hidden="true">·</span> Fife, Scotland</span><nav class="footer-legal" aria-label="Footer links">
+          <a href="/about.html">About</a>
+          <a href="/contact.html" aria-current="page">Contact</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/terms.html">Terms</a>
+          <a href="/site-info.html">Site Info</a>
+        </nav></div></footer>
+  <div class="utility-controls site-utilities" role="region" aria-label="Page utilities"><button id="scrollTop" type="button" class="utility-control" aria-label="Scroll to top" title="Back to top"><svg  width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor"><path d="m4 8 4-4 4 4M8 4v9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button id="themeToggle" type="button" class="utility-control" aria-label="Switch to light theme" title="Switch to light theme"><svg id="themeIcon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor"><g class="sun"><circle cx="8" cy="8" r="3"/><path d="M8 0v2m0 12v2M0 8h2m12 0h2M2.4 2.4l1.4 1.4m8.4 8.4 1.4 1.4m0-11.2-1.4 1.4m-8.4 8.4-1.4 1.4"/></g><path class="moon" d="M13 10.2A6 6 0 0 1 5.8 3a6 6 0 1 0 7.2 7.2Z" fill="currentColor" stroke="none"/></svg></button></div>
+  <script src="/scripts/contact-protection.js"></script>
   <script src="/scripts/main.js"></script>
   <script src="/scripts/human-challenge.js"></script>
 </body>

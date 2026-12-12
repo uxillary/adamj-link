@@ -1,0 +1,542 @@
+{
+  "schema_version": 1,
+  "milestone": "P02",
+  "as_of": "2026-12-10",
+  "format": {
+    "width": 600,
+    "height": 900,
+    "aspect_ratio": "2:3"
+  },
+  "scope": "Six art concepts using selected authentic artwork; all binaries and private source evidence are ignored locally",
+  "approval_state": "owner-direction-accepted",
+  "publication_authorised": false,
+  "no_new_ai_artwork": true,
+  "compositions": [
+    {
+      "project_id": "font-size-tweak-pro",
+      "display_name": "Font Size Tweak Pro",
+      "concept": "Orbital precision \u2014 luminous approved identity and flowing ribbon depth",
+      "source_refs": [
+        "font-size-tweak-pro-16",
+        "font-size-tweak-pro-12",
+        "font-size-tweak-pro-14"
+      ],
+      "variants": [
+        {
+          "file": "font-size-tweak-pro/capsule.png",
+          "bytes": 482466,
+          "sha256": "1132abe130cb6586f09030c920fdf0193d2ed40ec99154829f4637691472b2d9",
+          "role": "master"
+        },
+        {
+          "file": "font-size-tweak-pro/capsule.webp",
+          "bytes": 56998,
+          "sha256": "62327b5175abc3e216e7fd623e9ea17610948c9edf8ec3e15bc83407bf50e1a6",
+          "role": "master"
+        },
+        {
+          "file": "font-size-tweak-pro/180.webp",
+          "bytes": 9690,
+          "sha256": "97ca652a2c7530d9ad2f902eb7eef069f47ac543bad8d4b3bf9138f2fe5e5c1d",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "font-size-tweak-pro/240.webp",
+          "bytes": 14054,
+          "sha256": "92e73b7d9121c410a17b84ad804df11a36e9d45675fc05f6a2f5c2038beab66f",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "font-size-tweak-pro/300.webp",
+          "bytes": 19348,
+          "sha256": "fecc3d5f2096fd7f9c5dff837f83de4f7820a4ff421ff6fa587c212e22f3f2a2",
+          "role": "library-thumbnail"
+        }
+      ],
+      "layers": [
+        {
+          "id": "01-background",
+          "role": "Approved waves, portrait art crop; logo untouched",
+          "possible_animation": "very small background parallax",
+          "sha256": "8d359bc6b0fb1cf648d334b9685a4ce64c36038ab2752d925e5077657a2ec5eb"
+        },
+        {
+          "id": "02-orbital-light",
+          "role": "Separate blue/violet atmosphere",
+          "possible_animation": "restrained hover lighting",
+          "sha256": "7286577cac639382e506d30e1adabee6e5354abb80487f1387b2effca9e1e4ca"
+        },
+        {
+          "id": "03-depth-arcs",
+          "role": "Fine orbital geometry",
+          "possible_animation": null,
+          "sha256": "08583746e87dab060bfa805725c2293fe30c5940ceacc448ae99b2726311c49f"
+        },
+        {
+          "id": "04-aa-orbit",
+          "role": "Unaltered approved orbital symbol",
+          "possible_animation": "small whole-layer lift; never distort the logo",
+          "sha256": "2f2caae48337f59a5cd11c0471524bd0f4c8b2ca9b7a669137ef4f47a00cf793"
+        },
+        {
+          "id": "05-branding",
+          "role": "Approved wordmark and existing product line",
+          "possible_animation": null,
+          "sha256": "b0a14968e69e16ab37f6451117b7bfc3f546e71096580cbde6bca029a8dc82a3"
+        },
+        {
+          "id": "06-finish",
+          "role": "Quiet texture and lower rule",
+          "possible_animation": null,
+          "sha256": "70ceb09be2e7b7ffbe5c9d419b5c976baec7de0f5df5917251e25531dda9b38b"
+        }
+      ],
+      "private_source_record": "owner-only P02 source provenance",
+      "approval_state": "owner-direction-accepted",
+      "publication_authorised": false,
+      "screenshots_used": false
+    },
+    {
+      "project_id": "zenplay",
+      "display_name": "ZenPlay",
+      "concept": "The calm games table \u2014 a loose, tactile arrangement of cards, tiles and puzzle notation",
+      "source_refs": [
+        "p02-classic-queen-cc0",
+        "zenplay-02",
+        "p02-decorative-card-and-puzzle-shapes"
+      ],
+      "variants": [
+        {
+          "file": "zenplay/capsule.png",
+          "bytes": 389213,
+          "sha256": "f626ff4139832dc795f749eaad85333bf6937fd5b0f1bd051ef368170394202f",
+          "role": "master"
+        },
+        {
+          "file": "zenplay/capsule.webp",
+          "bytes": 76090,
+          "sha256": "2408884ed102ad830bab189744051ff6c7e9def3719b298476e41440012f3061",
+          "role": "master"
+        },
+        {
+          "file": "zenplay/180.webp",
+          "bytes": 11526,
+          "sha256": "b62826b09f6d072cd1449fbe515f022152fc74f2e4ef7cdc1668b8846c4dd0b5",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "zenplay/240.webp",
+          "bytes": 17730,
+          "sha256": "81d53c1f38e7ce7e7d8147d73627d700db44a7ace6a24f5a0c5fd8747431baa3",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "zenplay/300.webp",
+          "bytes": 24922,
+          "sha256": "8fdb693b8d4040152dc098ac877084774e586748673dfda6c515eb6eab880809",
+          "role": "library-thumbnail"
+        }
+      ],
+      "layers": [
+        {
+          "id": "01-background",
+          "role": "Warm paper palette from existing brand",
+          "possible_animation": null,
+          "sha256": "8a7070290c69ed95ec89b1fb87cc0afafc800181bd2a0bcee121e73ad0b0d96f"
+        },
+        {
+          "id": "02-games-table",
+          "role": "An abstract felt arc, not a screenshot",
+          "possible_animation": "tiny scene parallax",
+          "sha256": "209f848d9809c7d3a10a3c818e8898b2bbda050e340a300c74ecb16caf6f7c10"
+        },
+        {
+          "id": "03-ace",
+          "role": "Decorative ace-card shape; no fabricated UI",
+          "possible_animation": null,
+          "sha256": "fa52994354f7d69897c831a42730edf468d528bf12110543b338fd914784ace7"
+        },
+        {
+          "id": "04-classic-queen",
+          "role": "Authentic CC0 English-pattern Queen artwork; proportional resize and rotation",
+          "possible_animation": "very small whole-card hover lift",
+          "sha256": "df4486e43afccef35c5d4055893aa731b1c3602d3df1e3fed95c18fb7727258a"
+        },
+        {
+          "id": "05-mahjong-art",
+          "role": "Existing game-icon tile cluster isolated with an explicit silhouette mask",
+          "possible_animation": "small whole-cluster parallax",
+          "sha256": "3361ab9b87822cffc0ab8e9a4d01a92e832989ce7489ee298b0a247f59b2303a"
+        },
+        {
+          "id": "06-puzzle-note",
+          "role": "Abstract puzzle notation, not a game screenshot",
+          "possible_animation": null,
+          "sha256": "8bb4484267a45cdb8b9f0cb19a7f2c6dcd3a25942a9cd6b801c6660be811dfb1"
+        },
+        {
+          "id": "07-branding",
+          "role": "Existing project name; provisional creative line",
+          "possible_animation": null,
+          "sha256": "88258c08e5446e2cff5d2c75b721100ff63cb9d28e8c0d39f4f8b63f040c11dc"
+        },
+        {
+          "id": "08-paper-grain",
+          "role": "Subtle paper surface",
+          "possible_animation": null,
+          "sha256": "8bf2c0e82ce5200ef367c1ee567610e290c54ae77d8e040207be586251d58e97"
+        }
+      ],
+      "private_source_record": "owner-only P02 source provenance",
+      "approval_state": "owner-direction-accepted",
+      "publication_authorised": false,
+      "screenshots_used": false
+    },
+    {
+      "project_id": "ember",
+      "display_name": "Ember",
+      "concept": "A little living fire \u2014 a cosy Foundry stage with Squish as the focal point",
+      "source_refs": [
+        "ember-01",
+        "ember-02",
+        "ember-03",
+        "ember-05",
+        "p02-ember-crystal-lit"
+      ],
+      "variants": [
+        {
+          "file": "ember/capsule.png",
+          "bytes": 143216,
+          "sha256": "240a28e5b5c68eb9668a9210262a0c519ac341be22d13f1a6c10f205ebb306a1",
+          "role": "master"
+        },
+        {
+          "file": "ember/capsule.webp",
+          "bytes": 85386,
+          "sha256": "6fa6e57da43cfb7bfe60783a15abbe32ab4d3deb504ba29b114926120df87e6f",
+          "role": "master"
+        },
+        {
+          "file": "ember/180.webp",
+          "bytes": 13386,
+          "sha256": "5f45a8beff47fbf1a49ea456eb63e148ea0e9a6e8e987c556e15ad35bf0143c0",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "ember/240.webp",
+          "bytes": 20548,
+          "sha256": "00c780affbc105dad324ed84e2e15885537b13d7176d4c52dab4bc81287ee2ae",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "ember/300.webp",
+          "bytes": 28696,
+          "sha256": "bcb83ccfba0013d13a1e0ae38da893d1048327f6798903a8e3b4d6107e86510b",
+          "role": "library-thumbnail"
+        }
+      ],
+      "layers": [
+        {
+          "id": "01-background",
+          "role": "Warm shadow field",
+          "possible_animation": null,
+          "sha256": "a86f2b2651e0948e12dedd01754b2beee9dd3ff89356377b49c56b588ab900dd"
+        },
+        {
+          "id": "02-foundry",
+          "role": "Authentic accepted Foundry architecture; pixel scaling and portrait crop",
+          "possible_animation": "subtle bounded background parallax",
+          "sha256": "3164d6f2caa80d819c29bb49cc09535e38b966b860697bbd6f895006b1e45843"
+        },
+        {
+          "id": "03-warmth",
+          "role": "Separate amber atmosphere",
+          "possible_animation": "slow subtle crystal glow",
+          "sha256": "b63ec4ac1ceaa78ff05098e97b137014c30309d78237dcefec3a4469d35b4695"
+        },
+        {
+          "id": "04-crystal",
+          "role": "Accepted crystal layer; unchanged pixels",
+          "possible_animation": "gentle opacity envelope",
+          "sha256": "7a5efb2e8db49a0ba95c0a7d0d47fff1a683ee854980334ca2acac8a0de36a0b"
+        },
+        {
+          "id": "05-squish",
+          "role": "Authentic first idle cell, integer 9\u00d7 nearest-neighbour",
+          "possible_animation": "swap for original idle/tending strip in P05; same pivot",
+          "sha256": "ae89f62541247d04734747018675d052fd480b292718b8b0f1f37b0d2d36baa6"
+        },
+        {
+          "id": "06-branding",
+          "role": "Provisional cover typography; exact title, no product-performance claim",
+          "possible_animation": null,
+          "sha256": "1188a2103f3ec192954571415b4e8c658a63699c25a485c124906d53a9150f57"
+        },
+        {
+          "id": "07-embers",
+          "role": "Sparse decorative pixel particles",
+          "possible_animation": "optional very slow particles; reduced-motion still",
+          "sha256": "aec32f87b98a480ba8d4cbdc00b5896fd54ee3cc259c8d1f88be47121a2484fc"
+        }
+      ],
+      "private_source_record": "owner-only P02 source provenance",
+      "approval_state": "owner-direction-accepted",
+      "publication_authorised": false,
+      "screenshots_used": false
+    },
+    {
+      "project_id": "aiide-elma",
+      "display_name": "AIIDE / Elma",
+      "concept": "Quiet intelligence \u2014 a friendly authentic character in a green digital aperture",
+      "source_refs": [
+        "aiide-elma-03",
+        "aiide-elma-04"
+      ],
+      "variants": [
+        {
+          "file": "aiide-elma/capsule.png",
+          "bytes": 51801,
+          "sha256": "4dfb3d8a5604204dbe461fc2fc2949e7fde40f32c19a282197a51d7d997a4b9f",
+          "role": "master"
+        },
+        {
+          "file": "aiide-elma/capsule.webp",
+          "bytes": 37018,
+          "sha256": "7390a040082afc97c2b4125aa57ecf65f42920d2f1cd498cc7e1a3e6aadfede6",
+          "role": "master"
+        },
+        {
+          "file": "aiide-elma/180.webp",
+          "bytes": 5234,
+          "sha256": "80972ce6ebf22fed84803cb9bd4a1a704d2e09cdf363a370301e471a430905e1",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "aiide-elma/240.webp",
+          "bytes": 8140,
+          "sha256": "6611bf1b38c394878fc4d0f1fa59a73c95b9ce86198c78236ba209f138844cb2",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "aiide-elma/300.webp",
+          "bytes": 11402,
+          "sha256": "fc7b16ba84e9f28853b470212f53ba7b2f9d264c92073ae81f3e15062df38eaa",
+          "role": "library-thumbnail"
+        }
+      ],
+      "layers": [
+        {
+          "id": "01-background",
+          "role": "Deep green field",
+          "possible_animation": null,
+          "sha256": "96138799a699345c95b09ac9588191d999430caa774068a63f7f25ebe80ac089"
+        },
+        {
+          "id": "02-digital-aperture",
+          "role": "Abstract spatial guides, not an application interface",
+          "possible_animation": "very restrained parallax",
+          "sha256": "be37cde159f4966ffc85dcf2570cb6e8f21db57a383ec3eb0c434995cd7057ae"
+        },
+        {
+          "id": "03-green-light",
+          "role": "Separate soft green halo",
+          "possible_animation": "slow hover illumination",
+          "sha256": "6b953dba101a0c7a5828de2fc0f7a0031cddd234039839e9e3e898e7458451a7"
+        },
+        {
+          "id": "04-elma",
+          "role": "Original green runtime idle pose at integer scale",
+          "possible_animation": "replace with exact idle/working runtime cells; no morphing",
+          "sha256": "5d1054851504b56675a5cec396097a939aa4aa3f8e442b25d679c6a6dda4ebf5"
+        },
+        {
+          "id": "05-focus-details",
+          "role": "Restrained decorative focus marks",
+          "possible_animation": null,
+          "sha256": "07e29d34e6117623aba9730e2054a45a9cb3549e02d2282ccd12f048e9a58611"
+        },
+        {
+          "id": "06-branding",
+          "role": "Character name and source identity phrase",
+          "possible_animation": null,
+          "sha256": "99e253bc0aac3e09382c7c556b8f2fd960c267f16e4a495fed9114958d6847d4"
+        }
+      ],
+      "private_source_record": "owner-only P02 source provenance",
+      "approval_state": "owner-direction-accepted",
+      "publication_authorised": false,
+      "screenshots_used": false
+    },
+    {
+      "project_id": "maintenance-goblin",
+      "display_name": "Maintenance Goblin",
+      "concept": "The useful little troublemaker \u2014 original Goblin icon in a quiet mechanical frame",
+      "source_refs": [
+        "maintenance-goblin-01"
+      ],
+      "variants": [
+        {
+          "file": "maintenance-goblin/capsule.png",
+          "bytes": 95921,
+          "sha256": "d48f8e9abb9ec349e72792543daaa39b7f954ae86e3e4a730ca10e875932201f",
+          "role": "master"
+        },
+        {
+          "file": "maintenance-goblin/capsule.webp",
+          "bytes": 38426,
+          "sha256": "e8e4d0125bd94811d37d9295d596691f9f2c2a80fd0d05e73b794c79273a0172",
+          "role": "master"
+        },
+        {
+          "file": "maintenance-goblin/180.webp",
+          "bytes": 6048,
+          "sha256": "35b59a4c6638e33c79e9cc43d4bfeef0f48e3341da8e6b22fda2a26d36f239b6",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "maintenance-goblin/240.webp",
+          "bytes": 9020,
+          "sha256": "f794a3e920ddf4b05059a8cc37093d3abc50e00ff70cc484bb06c29bfb0c629e",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "maintenance-goblin/300.webp",
+          "bytes": 12234,
+          "sha256": "280a76fb8c6009f1cd49622470266ab0dc655dfe9eaa4719d149884ae1463478",
+          "role": "library-thumbnail"
+        }
+      ],
+      "layers": [
+        {
+          "id": "01-background",
+          "role": "Muted olive/charcoal field",
+          "possible_animation": null,
+          "sha256": "f1676c6d611a7d84542fe78adf6b6a8c70112c72f9943a090ab8727e7725424c"
+        },
+        {
+          "id": "02-workbench",
+          "role": "Quiet maintenance geometry",
+          "possible_animation": null,
+          "sha256": "b9ad8523dc49ab9ef4e500c5ff2a3d74a799760587270227d5db1049b6c23fb2"
+        },
+        {
+          "id": "03-service-ring",
+          "role": "Abstract mechanical ticks, not diagnostic readings",
+          "possible_animation": "restrained hover rotation only if approved",
+          "sha256": "0ec1e57bd714378be51d2b4507803791cfe6fccfea2719d2e852af45aa200b5a"
+        },
+        {
+          "id": "04-soft-light",
+          "role": "Separate olive lighting",
+          "possible_animation": null,
+          "sha256": "7dac58b39229c37c55872ba8243809271e4dd71855a177f988c25f924bf2a3ef"
+        },
+        {
+          "id": "05-original-goblin",
+          "role": "Original head extracted with crop [10,39,246,220], native resolution; existing identity preserved, no replacement or upscaling",
+          "possible_animation": null,
+          "sha256": "e879773920fde1ffa55de900f15de069204b74c1276157eb5044ba6896548b88"
+        },
+        {
+          "id": "06-utility-detail",
+          "role": "Small decorative maintenance/check motif",
+          "possible_animation": null,
+          "sha256": "b25d4d43960cf7b92124a191c7dd1440fec7584e7cdc15dc0467b8bba5f30df3"
+        },
+        {
+          "id": "07-branding",
+          "role": "Exact project name; plain-language purpose",
+          "possible_animation": null,
+          "sha256": "2e5445d407290317859e66a04a0c0a726d05e9d34feb00e5e26f0cc64003dcca"
+        }
+      ],
+      "private_source_record": "owner-only P02 source provenance",
+      "approval_state": "owner-direction-accepted",
+      "publication_authorised": false,
+      "screenshots_used": false
+    },
+    {
+      "project_id": "clipsift",
+      "display_name": "ClipSift",
+      "concept": "Frame by frame \u2014 cinematic teal scanning planes without footage or identifiable subjects",
+      "source_refs": [
+        "clipsift-01"
+      ],
+      "variants": [
+        {
+          "file": "clipsift/capsule.png",
+          "bytes": 79663,
+          "sha256": "a33d3b396422ac89ef64ee34e00f03ec36a05fd783d2c2a854b3c8040a89c59b",
+          "role": "master"
+        },
+        {
+          "file": "clipsift/capsule.webp",
+          "bytes": 25532,
+          "sha256": "bc7aa34d478bf5e513f6777ca921cb445c441682a6c1c8d04f8f7d593ab4b749",
+          "role": "master"
+        },
+        {
+          "file": "clipsift/180.webp",
+          "bytes": 4824,
+          "sha256": "346a8aec149becea5cde8b92c7d9cfe1f7da22fbaaac89f03338c74bbdce277e",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "clipsift/240.webp",
+          "bytes": 6706,
+          "sha256": "b458b8af0f1752303882453b846be0eef1f98807ca69311def9155d66cdb160f",
+          "role": "library-thumbnail"
+        },
+        {
+          "file": "clipsift/300.webp",
+          "bytes": 9190,
+          "sha256": "ae03baf8362e31ef0643d732c3cfcc972bfd39031372939061ac5dfa89c083dd",
+          "role": "library-thumbnail"
+        }
+      ],
+      "layers": [
+        {
+          "id": "01-background",
+          "role": "Cinematic blue-black field",
+          "possible_animation": null,
+          "sha256": "a12d2e61dd3fe01a4e4184a97b05926a14befc5dac9d6ba224b89e523a4fe320"
+        },
+        {
+          "id": "02-empty-frame-planes",
+          "role": "Abstract footage-free frame geometry",
+          "possible_animation": "small bounded plane parallax",
+          "sha256": "1319f0806f8d34705355ad7b482aaaef6e1b3493b8c98d4d1c3d318caeba6df4"
+        },
+        {
+          "id": "03-teal-light",
+          "role": "Separate restrained teal atmosphere",
+          "possible_animation": "soft hover light",
+          "sha256": "7ee832e46bf715c29457ba7c152b4a9fda94545393f51797d0a257adbf3f450a"
+        },
+        {
+          "id": "04-scan-details",
+          "role": "Abstract scanning details; no CCTV subject",
+          "possible_animation": "optional single hover sweep, static by default",
+          "sha256": "3678d90d7595e226a32c47f433a396b1ae8756226f9170eb19b6f0a4d4e4d76d"
+        },
+        {
+          "id": "05-teal-symbol",
+          "role": "Authentic app symbol; no recolouring",
+          "possible_animation": null,
+          "sha256": "d9c6b9d4288f4b8ce49b6ff78bd82f4722a5e57ecd235666f95ac846ba534371"
+        },
+        {
+          "id": "06-branding",
+          "role": "Exact project name and qualified review-aid purpose",
+          "possible_animation": null,
+          "sha256": "7339508c360271d6c799cb0cc6f9ca1698c367380ecf9d0b54823bb3dbc4fa92"
+        }
+      ],
+      "private_source_record": "owner-only P02 source provenance",
+      "approval_state": "owner-direction-accepted",
+      "publication_authorised": false,
+      "screenshots_used": false
+    }
+  ],
+  "visual_acceptance_record": "Owner accepted six flagship directions and requested extension on 10 December 2026; publication remains unauthorised"
+}

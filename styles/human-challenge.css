@@ -1,0 +1,64 @@
+/* Make contact: shared by the homepage and standalone contact form. */
+.contact-honey{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.contact-security{max-width:420px}
+.contact-security.is-interactive{margin-block:12px}
+#humanChallenge.is-collapsed{display:none}
+:where(.homepage-page) .contact-verification-head:has(.human-toggle[hidden]){display:none}
+:where(.homepage-page) .contact-verification:has(.human-toggle[hidden]) :is(.human-challenge,.human-mount){margin-top:0}
+.make-contact{--mc-ink:var(--brand-ink);position:relative;width:100%;max-width:420px;color:var(--text);border:1px solid color-mix(in srgb,var(--mc-ink) 23%,var(--border));border-radius:2px;background:var(--surface-raised);overflow:hidden;font-family:var(--font-sans)}
+.make-contact::before,.make-contact::after{content:"";position:absolute;z-index:2;width:18px;height:7px;pointer-events:none}
+.make-contact::before{top:0;left:0;border-top:2px solid var(--mc-ink);border-left:2px solid var(--mc-ink)}
+.make-contact::after{bottom:0;right:0;border-bottom:2px solid var(--accent);border-right:2px solid var(--accent)}
+.make-contact *{box-sizing:border-box}
+.make-contact .mc-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 10px 0 14px}
+.make-contact .mc-kicker{margin:0 0 3px;color:var(--text-soft);font:8px/1.4 var(--font-mono);letter-spacing:.15em;text-transform:uppercase}
+.make-contact .mc-kicker::before{content:"// ";color:var(--mc-ink)}
+.make-contact h3{margin:0;color:var(--text);font:550 16px/1.2 var(--font-sans);letter-spacing:-.035em}
+.make-contact h3>span{color:var(--mc-ink)}
+.make-contact .mc-reset{display:grid;place-items:center;flex:none;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;border:0!important;border-radius:var(--radius-control);background:none;color:var(--text-soft);cursor:pointer;transition:color var(--motion-fast),background var(--motion-fast)}
+.make-contact .mc-reset:hover{color:var(--mc-ink);background:var(--surface-tint)}
+.make-contact :is(.mc-reset,.mc-point):focus-visible{outline:2px solid var(--mc-ink);outline-offset:3px}
+.make-contact .mc-point:focus-visible{outline:none}
+.make-contact .mc-point:focus-visible .mc-point-ring{border-width:2px;background:var(--surface-tint)}
+.make-contact .mc-point:focus-visible .mc-point-label{color:var(--mc-ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:2px}
+.make-contact .mc-board{position:relative;height:84px;margin:0;background-image:radial-gradient(ellipse at 16% 48%,color-mix(in srgb,var(--mc-ink) 10%,transparent),transparent 46%),radial-gradient(ellipse at 84% 48%,color-mix(in srgb,var(--accent) 7%,transparent),transparent 42%),linear-gradient(color-mix(in srgb,var(--mc-ink) 4%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--mc-ink) 4%,transparent) 1px,transparent 1px);background-size:auto,auto,12px 12px,12px 12px}
+.make-contact .mc-circuit{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.make-contact .mc-circuit path{vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.make-contact .mc-spur{stroke:var(--border);stroke-width:1;opacity:.55}
+.make-contact .mc-track{stroke:var(--mc-ink);stroke-width:1;stroke-dasharray:43 14 43;opacity:.4}
+.make-contact .mc-gap{stroke:var(--accent);stroke-width:1;opacity:.7}
+.make-contact .mc-wire{stroke:var(--mc-ink);stroke-width:1.5;opacity:0;filter:drop-shadow(0 0 3px color-mix(in srgb,var(--mc-ink) 45%,transparent))}
+.make-contact .mc-connected-line{stroke:var(--mc-ink);stroke-width:1.5;opacity:0;filter:drop-shadow(0 0 3px color-mix(in srgb,var(--mc-ink) 45%,transparent))}
+.make-contact .mc-pulse{stroke:var(--mc-ink);stroke-width:4;stroke-dasharray:.09 .91;stroke-dashoffset:1;opacity:0}
+.make-contact .mc-point{position:absolute;left:var(--point-x);top:var(--point-y);transform:translate(-50%,-50%);display:grid;place-items:center;width:48px;height:48px;min-width:48px;min-height:48px;padding:0;border:0!important;border-radius:50%;background:none;color:var(--text-soft);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.make-contact .mc-you{touch-action:none}
+.make-contact .mc-point-ring{position:relative;display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--mc-ink);border-radius:3px;background:var(--surface);box-shadow:0 0 0 4px var(--surface-raised);transform:rotate(45deg);transition:border-color var(--motion-fast),box-shadow var(--motion-surface),background var(--motion-fast)}
+.make-contact .mc-point-ring>svg{transform:rotate(-45deg)}
+.make-contact .mc-adam{color:color-mix(in srgb,var(--accent) 70%,var(--text))}
+.make-contact .mc-adam .mc-point-ring{border-color:currentColor}
+.make-contact .mc-point-ring>span{width:6px;height:6px;border:1px solid currentColor;border-radius:1px;transition:background var(--motion-fast)}
+.make-contact .mc-you .mc-point-ring>span{background:var(--mc-ink);border-color:var(--mc-ink)}
+.make-contact .mc-point-ring>svg{display:none}
+.make-contact .mc-point-label{position:absolute;top:44px;left:50%;transform:translateX(-50%);font:8px/1.5 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--text-soft)}
+.make-contact .mc-point:hover .mc-point-ring{border-color:var(--mc-ink)}
+.make-contact .mc-foot{display:flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-top:1px solid var(--border);background:var(--surface)}
+.make-contact .mc-foot p{flex:1;margin:0;color:var(--text-soft);font:10px/1.5 var(--font-sans)}
+.make-contact .mc-indicator{width:5px;height:5px;flex:none;border-radius:50%;background:var(--text-soft)}
+.make-contact .mc-state{flex:none;color:var(--text-soft);font:8px/1.5 var(--font-mono);letter-spacing:.06em;text-transform:uppercase}
+.make-contact:is([data-state=armed],[data-state=dragging]) .mc-wire{opacity:1}
+.make-contact:is([data-state=armed],[data-state=dragging]) .mc-you .mc-point-ring{border-color:var(--mc-ink);box-shadow:0 0 0 5px var(--surface-raised),0 0 0 6px color-mix(in srgb,var(--mc-ink) 30%,transparent)}
+.make-contact:is([data-state=armed],[data-state=dragging]) .mc-adam .mc-point-ring{border-color:var(--mc-ink);border-style:dashed}
+.make-contact.mc-in-range .mc-adam .mc-point-ring{border-style:solid;background:var(--surface-tint);box-shadow:0 0 0 5px var(--surface-raised),0 0 0 7px color-mix(in srgb,var(--mc-ink) 35%,transparent)}
+.make-contact[data-state=solved] .mc-connected-line{opacity:1}
+.make-contact[data-state=solved] .mc-gap{opacity:0}
+.make-contact[data-state=solved] .mc-pulse{animation:mc-transmit 850ms var(--ease-surface) both}
+.make-contact[data-state=solved] .mc-point-ring{border-color:var(--mc-ink);color:var(--mc-ink);background:var(--surface-tint)}
+.make-contact[data-state=solved] .mc-adam .mc-point-ring>span{display:none}
+.make-contact[data-state=solved] .mc-adam .mc-point-ring>svg{display:block}
+.make-contact[data-state=solved] :is(.mc-state,.mc-point-label){color:var(--mc-ink)}
+.make-contact[data-state=solved] .mc-indicator{background:var(--mc-ink)}
+.make-contact[data-state=solved] .mc-adam .mc-point-ring{animation:mc-arrive 700ms 300ms ease-out both}
+@keyframes mc-transmit{0%{stroke-dashoffset:1;opacity:0}15%{opacity:1}85%{opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes mc-arrive{0%,100%{box-shadow:0 0 0 5px var(--surface-raised)}45%{box-shadow:0 0 0 5px var(--surface-raised),0 0 0 12px color-mix(in srgb,var(--mc-ink) 15%,transparent)}}
+@media(max-width:600px){.make-contact .mc-state{display:none}}
+@media(prefers-reduced-motion:reduce){.make-contact *{animation:none!important;transition:none!important}}

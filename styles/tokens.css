@@ -1,0 +1,88 @@
+/* Shared theme authority. Existing values are preserved for all pages. */
+:root{
+  --surface:#ffffff;
+  --text:#0a0a0a;
+  --border:rgba(0,0,0,.24);
+  --ring:rgba(85,230,165,.35);
+  --muted:#3f3f46;
+  --muted-strong:#27272a;
+  --text-strong:#0f0f0f;
+  --text-soft:#52525b;
+  --glow-brand:rgba(85,230,165,.08);
+  --glow-accent:rgba(255,99,71,.12);
+  --card-grad:linear-gradient(135deg, rgba(85,230,165,.04), rgba(255,255,255,0) 60%);
+  --card-edge:rgba(255,255,255,.03);
+}
+.dark:root{
+  --surface:#0a0a0a;
+  --text:#fafafa;
+  --border:rgba(255,255,255,.14);
+  --muted:#d4d4d8;
+  --muted-strong:#f4f4f5;
+  --text-strong:#ffffff;
+  --text-soft:#a1a1aa;
+  --glow-brand:rgba(85,230,165,.06);
+  --glow-accent:rgba(255,99,71,.10);
+  --card-grad:linear-gradient(135deg, rgba(85,230,165,.05), rgba(0,0,0,0) 60%);
+  --card-edge:rgba(255,255,255,.02);
+}
+
+/* Opt-in foundations; existing pages keep their current typography and layout. */
+:root{
+  --brand:#55e6a5;
+  --accent:#ff6347;
+  --brand-ink:#047857;
+  --surface-raised:#f0f0ed;
+  --surface-tint:#e4f3eb;
+  --font-sans:'Inter',system-ui,-apple-system,sans-serif;
+  --font-mono:ui-monospace,Consolas,monospace;
+  --type-display:clamp(1.875rem,3.4vw,2.6875rem);
+  --type-heading:clamp(1.5rem,2.4vw,1.8125rem);
+  --type-title:1.5625rem;
+  --type-body:.875rem;
+  --type-small:.75rem;
+  --type-label:.625rem;
+  --leading-body:1.6;
+  --leading-heading:1.15;
+  --tracking-heading:-.045em;
+  --space-1:.25rem;
+  --space-2:.5rem;
+  --space-3:.75rem;
+  --space-4:1rem;
+  --space-5:1.5rem;
+  --space-6:2rem;
+  --space-7:2.75rem;
+  --space-8:3.5rem;
+  --content-wide:80rem;
+  --content-standard:72rem;
+  --content-reading:44rem;
+  --gutter:3.5rem;
+  --section-rhythm:var(--space-7);
+  --radius-surface:5px;
+  --radius-control:3px;
+  --shadow-card:0 8px 16px #0002,0 1px 2px #0003;
+  --shadow-raised:0 16px 25px #0005;
+  --edge-highlight:#ffffff0c;
+  --motion-fast:150ms;
+  --motion-surface:240ms;
+  --ease-surface:cubic-bezier(.2,.7,.2,1);
+  --hover-lift:-3px;
+  --ambient-blur:16px;
+  --ambient-rest:.12;
+  --ambient-active:.44;
+  --focus-width:2px;
+  --target-min:44px;
+}
+.dark:root{
+  --brand-ink:var(--brand);
+  --surface-raised:#151516;
+  --surface-tint:#55e6a510;
+  --shadow-card:0 12px 20px #0006,0 1px 1px #ffffff0a;
+}
+/* CSS variables cannot be used in media queries: keep these values in sync
+   with docs/design-system.md. These affect only opt-in components. */
+@media(max-width:1100px){:root{--gutter:2.25rem}}
+@media(max-width:600px){:root{--gutter:1.125rem;--section-rhythm:2.125rem}}
+@media(prefers-reduced-motion:reduce){
+  :root{--motion-fast:0ms;--motion-surface:0ms;--hover-lift:0px;--ambient-blur:0px;--ambient-active:.12}
+}

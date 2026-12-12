@@ -25,9 +25,18 @@
     return 'fa-code-branch';
   };
 
-  const iconMarkup = (icon, className = '') => icon
-    ? `<i class="fa-solid fa-fw ${icon} ${className}" aria-hidden="true"></i>`
-    : '';
+  // Inline outline icons work without an external icon font.
+  const paths = {
+    'fa-code-commit':'<circle cx="12" cy="12" r="4"/><path d="M2 12h6m8 0h6"/>',
+    'fa-code-branch':'<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 7v10m12-10c0 6-12 3-12 10"/>',
+    'fa-code-pull-request':'<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M6 7v10m12 0V8a3 3 0 0 0-3-3h-3m3-3-3 3 3 3"/>',
+    'fa-code-merge':'<circle cx="6" cy="5" r="2"/><circle cx="18" cy="5" r="2"/><circle cx="12" cy="19" r="2"/><path d="M6 7c0 6 6 4 6 10m6-10c0 6-6 4-6 10"/>',
+    'fa-circle-exclamation':'<circle cx="12" cy="12" r="9"/><path d="M12 7v6m0 4h.01"/>',
+    'fa-trash-can':'<path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/>',
+    plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',
+    file:'<path d="M5 3h9l5 5v13H5Zm9 0v5h5M8 13h8m-8 4h6"/>'
+  };
+  const iconMarkup = (icon, className = '') => icon ? `<svg class="oss-icon ${className}" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[icon] || paths['fa-code-branch']}</svg>` : '';
 
   const escapeHtml = (value) => String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -86,6 +95,7 @@
   };
 
   let baseGeneratedAt = Date.now();
+  let snapshotDate = null;
   let ticker = null;
 
   const resolveTimestamp = (item) => {
@@ -158,9 +168,9 @@
     const commitMeta = it.commitMeta && typeof it.commitMeta === 'object' ? it.commitMeta : null;
     const stats = [];
     if(commitMeta){
-      if(Number.isFinite(commitMeta.additions)) stats.push(`<span class="oss-add">+${commitMeta.additions}</span>`);
-      if(Number.isFinite(commitMeta.deletions)) stats.push(`<span class="oss-delete">−${commitMeta.deletions}</span>`);
-      if(Number.isFinite(commitMeta.filesChanged)) stats.push(`<span>${commitMeta.filesChanged} file${commitMeta.filesChanged === 1 ? '' : 's'}</span>`);
+      if(Number.isFinite(commitMeta.additions)) stats.push(`<span class="oss-add" title="Lines added" aria-label="${commitMeta.additions} lines added">${iconMarkup('plus')} ${commitMeta.additions}</span>`);
+      if(Number.isFinite(commitMeta.deletions)) stats.push(`<span class="oss-delete" title="Lines removed" aria-label="${commitMeta.deletions} lines removed">${iconMarkup('minus')} ${commitMeta.deletions}</span>`);
+      if(Number.isFinite(commitMeta.filesChanged)) stats.push(`<span class="oss-files">${iconMarkup('file')} ${commitMeta.filesChanged} file${commitMeta.filesChanged === 1 ? '' : 's'}</span>`);
     }
     const ts = resolveTimestamp(it);
     return {
@@ -197,22 +207,21 @@
     const events = items.map(eventData);
     const latest = events[0];
     const recent = events.slice(1, 9);
-    const dayAgo = Date.now() - (24 * 60 * 60 * 1000);
     const counts = new Map();
     events.forEach((event) => {
-      if(!Number.isFinite(event.ts) || event.ts >= dayAgo) counts.set(event.repo, (counts.get(event.repo) || 0) + 1);
+      counts.set(event.repo, (counts.get(event.repo) || 0) + 1);
     });
     const repositories = [...counts.entries()].sort((a, b) => b[1] - a[1]);
     const maxCount = Math.max(...repositories.map(([, count]) => count), 1);
 
     mount.innerHTML = `
       <div class="oss-signal" aria-labelledby="oss-signal-title">
-        <div class="oss-board-label" id="oss-signal-title">24H Activity Signal</div>
+        <div class="oss-signal-heading"><div class="oss-board-label" id="oss-signal-title">${iconMarkup('fa-code-branch')} Activity snapshot</div><p>${events.length} update${events.length===1?'':'s'} across ${counts.size} project${counts.size===1?'':'s'}${snapshotDate?` · Snapshot ${new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(snapshotDate)}`:''}</p></div>
         <div class="oss-signal-list">
           ${repositories.map(([repo, count]) => {
             const level = Math.max(1, Math.ceil((count / maxCount) * 5));
-            return `<div class="oss-signal-row"><span class="clamp-1">${escapeHtml(repo)}</span><span class="oss-signal-count">${count} event${count === 1 ? '' : 's'}</span><span class="oss-bars" aria-label="Relative activity: ${level} of 5">${Array.from({length: 5}, (_, index) => `<i${index < level ? ' class="is-active"' : ''}></i>`).join('')}</span></div>`;
-          }).join('') || '<div class="oss-signal-empty">No events in the last 24 hours</div>'}
+            return `<div class="oss-signal-row">${iconMarkup('fa-code-branch')}<span class="clamp-1" title="${escapeHtml(repo)}">${escapeHtml(repo)}</span><span class="oss-signal-count">${count} update${count === 1 ? '' : 's'}</span><span class="oss-bars" role="img" aria-label="Relative activity in this snapshot: ${level} of 5">${Array.from({length: 5}, (_, index) => `<i${index < level ? ' class="is-active"' : ''}></i>`).join('')}</span></div>`;
+          }).join('')}
         </div>
       </div>
       <div class="oss-latest">
@@ -245,9 +254,11 @@
     loader();
     try{
       const res = await fetch(SOURCE, { cache: 'reload' });
+      if(!res.ok) throw Error('Public activity unavailable');
       const data = await res.json();
       const generatedAt = data && data.generatedAt ? new Date(data.generatedAt).getTime() : Date.now();
       baseGeneratedAt = Number.isNaN(generatedAt) ? Date.now() : generatedAt;
+      snapshotDate = data?.generatedAt && Number.isFinite(generatedAt) ? generatedAt : null;
       const raw = Array.isArray(data) ? data : (data && data.items) || [];
       const items = uniqueItems(raw);
       render(items);

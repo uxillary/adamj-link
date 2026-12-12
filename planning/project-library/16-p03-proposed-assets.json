@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-10",
+  "state": "Recommendation only; no public files created",
+  "publication_authorised": false,
+  "cover_count": 20,
+  "variant_count": 40,
+  "total_cover_bytes": 1093630,
+  "format": "WebP",
+  "fallback": "Static accepted artwork at both widths; named text fallback on image failure",
+  "fonts": "One locally hosted Inter variable Latin WOFF2, 48368 bytes, with accompanying OFL",
+  "variants": [
+    {
+      "project_id": "font-size-tweak-pro",
+      "proposed_path": "public/project-library/font-size-tweak-pro/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 19348,
+      "sha256": "fecc3d5f2096fd7f9c5dff837f83de4f7820a4ff421ff6fa587c212e22f3f2a2",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "font-size-tweak-pro",
+      "proposed_path": "public/project-library/font-size-tweak-pro/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 56998,
+      "sha256": "62327b5175abc3e216e7fd623e9ea17610948c9edf8ec3e15bc83407bf50e1a6",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "zenplay",
+      "proposed_path": "public/project-library/zenplay/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 24922,
+      "sha256": "8fdb693b8d4040152dc098ac877084774e586748673dfda6c515eb6eab880809",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "zenplay",
+      "proposed_path": "public/project-library/zenplay/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 76090,
+      "sha256": "2408884ed102ad830bab189744051ff6c7e9def3719b298476e41440012f3061",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "ember",
+      "proposed_path": "public/project-library/ember/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 28310,
+      "sha256": "6bc84c3ca2d2913ba3638d235bcf777d6f474813be96e5eb0064754917467f7f",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "ember",
+      "proposed_path": "public/project-library/ember/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 82802,
+      "sha256": "c66ad07d3403afd61ceaa82e7c0b73c99d2284f412ebbdcd5036d7a6b89265cf",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "aiide-elma",
+      "proposed_path": "public/project-library/aiide-elma/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 11402,
+      "sha256": "fc7b16ba84e9f28853b470212f53ba7b2f9d264c92073ae81f3e15062df38eaa",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "aiide-elma",
+      "proposed_path": "public/project-library/aiide-elma/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 37018,
+      "sha256": "7390a040082afc97c2b4125aa57ecf65f42920d2f1cd498cc7e1a3e6aadfede6",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "maintenance-goblin",
+      "proposed_path": "public/project-library/maintenance-goblin/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 12234,
+      "sha256": "280a76fb8c6009f1cd49622470266ab0dc655dfe9eaa4719d149884ae1463478",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "maintenance-goblin",
+      "proposed_path": "public/project-library/maintenance-goblin/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 38426,
+      "sha256": "e8e4d0125bd94811d37d9295d596691f9f2c2a80fd0d05e73b794c79273a0172",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "clipsift",
+      "proposed_path": "public/project-library/clipsift/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 9190,
+      "sha256": "ae03baf8362e31ef0643d732c3cfcc972bfd39031372939061ac5dfa89c083dd",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "clipsift",
+      "proposed_path": "public/project-library/clipsift/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 25532,
+      "sha256": "bc7aa34d478bf5e513f6777ca921cb445c441682a6c1c8d04f8f7d593ab4b749",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "infinite-curios",
+      "proposed_path": "public/project-library/infinite-curios/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 9604,
+      "sha256": "ccd5ff854c5437ad19d6a537d2663b44f7190b0a36ecf3c2f1d3265307911478",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "infinite-curios",
+      "proposed_path": "public/project-library/infinite-curios/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 24538,
+      "sha256": "1d0f26fcc2ab3f0cf257f439256826345b1888627566d79007a3813d43a1b8e3",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "hex-labs",
+      "proposed_path": "public/project-library/hex-labs/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 33244,
+      "sha256": "d5dcef458142ae130082c97d18c04320bbd85d75e0b81e346edf0b48f329ae26",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "hex-labs",
+      "proposed_path": "public/project-library/hex-labs/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 110592,
+      "sha256": "cdb9187ca141df6770cc7ce001a929ac2943c6cafa3543fa2509a7a2947d7a95",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "font-size-tweak-free",
+      "proposed_path": "public/project-library/font-size-tweak-free/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 11740,
+      "sha256": "6aa9812c0ec9ff4a17141fb61b2241c083efb7846f070d219829ad3eb5e63381",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "font-size-tweak-free",
+      "proposed_path": "public/project-library/font-size-tweak-free/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 33330,
+      "sha256": "1a0b3dac2d824ed15dbd2b0d0ae54850dc7d37b05b3f239ef5b1397723dc58e5",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "automated",
+      "proposed_path": "public/project-library/automated/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 8892,
+      "sha256": "9a08321d956fa500a79d7ff70254c65ab517fb00d5346ccb71fe6802caf49304",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "automated",
+      "proposed_path": "public/project-library/automated/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 19354,
+      "sha256": "4044029dfcee2b9cf6f489b416410304ba09da07c8cba2e1bdec2cbb115353de",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "get-optimized",
+      "proposed_path": "public/project-library/get-optimized/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 18960,
+      "sha256": "a9a74e79d594e7b507e69b982a1adf0ca104cfe59bb1f8d825e52f80175d88fb",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "get-optimized",
+      "proposed_path": "public/project-library/get-optimized/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 49862,
+      "sha256": "2a388358cef5b118650c00b27b207e1353c199328dc682076c15d3e712b20da2",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "virtual-stock-market",
+      "proposed_path": "public/project-library/virtual-stock-market/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 12020,
+      "sha256": "fac228cf037f540b10aa31e520ded5936e562be8f800c24a6bc57b0eb8d72fad",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "virtual-stock-market",
+      "proposed_path": "public/project-library/virtual-stock-market/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 40272,
+      "sha256": "91b53de39b79cfd44cf40424c6216102b69293708674f884c23c0655afa0d2d2",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "synthtax",
+      "proposed_path": "public/project-library/synthtax/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 8602,
+      "sha256": "ad07fa230637d700d42d8e74e424caecf1d75c4e1ed13807134090b16ea36b39",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "synthtax",
+      "proposed_path": "public/project-library/synthtax/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 18198,
+      "sha256": "19c168f979b146fdd6b1253d9029f422fde522b75ba484dfac02726560dc03b7",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "gregg-ai",
+      "proposed_path": "public/project-library/gregg-ai/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 9268,
+      "sha256": "80dd37df944f93afc8189568f181e5c7b6bf4e8ebca88f27377e4681ecab6177",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "gregg-ai",
+      "proposed_path": "public/project-library/gregg-ai/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 23838,
+      "sha256": "f338b9510c66adc9410297f85fcbd619c6d7fb3846e6c8834a0f8b127e8bcefe",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "pure-scottish",
+      "proposed_path": "public/project-library/pure-scottish/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 18260,
+      "sha256": "3527838a86978deda2f7b42dc217c10ba4991aa1ba31b94a95800c310b0bfa29",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "pure-scottish",
+      "proposed_path": "public/project-library/pure-scottish/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 38876,
+      "sha256": "381cbb3f13ecac65cdce066d5d5d9f573fd7003d82a336665ba3ef38410afee7",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "utility-platform",
+      "proposed_path": "public/project-library/utility-platform/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 10108,
+      "sha256": "55ee981ad5856b1651dae670a6f9146bcce191ee7a6ebaf424eaf2f4f74dca7a",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "utility-platform",
+      "proposed_path": "public/project-library/utility-platform/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 21746,
+      "sha256": "d4f0190950c1122b1bc5d2c7f5ba54974b26191fa7632397b6d10ea9742c00f8",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "offline-knowledge-usb",
+      "proposed_path": "public/project-library/offline-knowledge-usb/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 6846,
+      "sha256": "431816eb98ef4395820d704cd6b8793567d26e61723145674730dc4ee293062e",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "offline-knowledge-usb",
+      "proposed_path": "public/project-library/offline-knowledge-usb/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 14872,
+      "sha256": "870e7027764e5294b5aea73ded637214f5664e3c63e85b1d247f2bec682723fd",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "tease",
+      "proposed_path": "public/project-library/tease/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 9006,
+      "sha256": "594657cff74f7f28f41725e7c444c89d0efe33c68560cad668191c4bdcdc23f2",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "tease",
+      "proposed_path": "public/project-library/tease/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 24078,
+      "sha256": "ca0ce17fff9b2ec5e42c52e14070355ba335ee1965fec36b709f7189c0c8c00f",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "hex-colour-book",
+      "proposed_path": "public/project-library/hex-colour-book/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 6556,
+      "sha256": "14986a0e72ae78b1786301742b9dd1465332ec9acaebc04f2ddb001f7f4a7247",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "hex-colour-book",
+      "proposed_path": "public/project-library/hex-colour-book/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 14862,
+      "sha256": "1b5bbd1b91d74273c6c5aaedf3d42158aec0476e45a2c0fd33745d4e9a93ba74",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "ep-series",
+      "proposed_path": "public/project-library/ep-series/300.webp",
+      "width": 300,
+      "height": 450,
+      "bytes": 16646,
+      "sha256": "c69028b0961d5b89e15ab6f3049af4ab817142328917a02771e0c69cdd262b7f",
+      "source": "Unchanged accepted P02 composite preview"
+    },
+    {
+      "project_id": "ep-series",
+      "proposed_path": "public/project-library/ep-series/600.webp",
+      "width": 600,
+      "height": 900,
+      "bytes": 57188,
+      "sha256": "deccb42d560bfbf56094e585f7630b572ce57f23751ef6835219376bd26d26ce",
+      "source": "Unchanged accepted P02 composite preview"
+    }
+  ],
+  "optional_detail_symbols": [
+    {
+      "project_id": "font-size-tweak-pro",
+      "proposed_path": "public/project-library/font-size-tweak-pro/brand-symbol.webp",
+      "width": 128,
+      "height": 128,
+      "bytes": 11362,
+      "sha256": "4748812738820bb8df8b13868374d0aac2e6c20e5e814abfc9be793a2db26bb3",
+      "source": "Existing owner-selected P02 brand identity export; public use remains separately authorised"
+    },
+    {
+      "project_id": "clipsift",
+      "proposed_path": "public/project-library/clipsift/brand-symbol.webp",
+      "width": 128,
+      "height": 128,
+      "bytes": 4612,
+      "sha256": "b3bd679368a46b75e0d15c76360bb22e6a7e15f789aaae24aa5df0a7cb3b2e61",
+      "source": "Existing owner-selected P02 brand identity export; public use remains separately authorised"
+    }
+  ]
+}

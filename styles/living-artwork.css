@@ -1,0 +1,19 @@
+/* Opt-in artwork layers; the original complete poster always stays underneath. */
+.living-artwork{position:relative;display:block;aspect-ratio:2/3;isolation:isolate}
+.living-artwork__stage{position:absolute;inset:0;display:block;overflow:hidden;pointer-events:none;contain:layout paint;isolation:isolate}
+.living-artwork__stage[hidden]{display:none!important}
+.living-artwork__layer{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.living-artwork__character{position:absolute;display:block;image-rendering:pixelated;pointer-events:none}
+.living-artwork__effect--light{animation:artwork-light var(--art-light-cycle) ease-in-out infinite alternate}
+.living-artwork__effect--depth{animation:artwork-depth 12s ease-in-out infinite alternate}
+.living-artwork__effect--particles{animation:artwork-particles var(--art-particle-cycle) ease-in-out infinite alternate}
+.living-artwork__stage .living-artwork__layer{animation-play-state:paused}
+.living-artwork[data-playback="playing"] .living-artwork__layer{animation-play-state:running}
+.living-artwork__stage[data-treatment="gentle"] .living-artwork__layer{animation:none}
+@keyframes artwork-light{from{opacity:var(--art-light-high)}to{opacity:var(--art-light-low)}}
+@keyframes artwork-depth{from{transform:translateY(0)}to{transform:translateY(var(--art-depth))}}
+@keyframes artwork-particles{from{transform:translateY(0);opacity:1}to{transform:translateY(var(--art-particles));opacity:.78}}
+@media(prefers-reduced-motion:reduce){
+  .living-artwork__stage{display:none!important}
+  .living-artwork__layer{animation:none!important}
+}

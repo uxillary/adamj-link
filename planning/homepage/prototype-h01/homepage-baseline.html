@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en" class="dark" data-radius="square">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adam J — Creative Digital Developer</title>
+  <meta name="description" content="Creative digital developer crafting playful, useful experiences across web, tools, video, and sound. Clean UX, cohesive branding, and cheeky ideas that actually ship." />
+  <meta name="robots" content="index,follow" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="content-language" content="en-GB" />
+  <link rel="canonical" href="https://adamj.link/" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-9Z8TDRRCE4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-9Z8TDRRCE4');
+  </script>
+
+  <!-- Favicons -->
+  <link rel="shortcut icon" href="/public/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/public/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/public/favicon/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/public/favicon/apple-icon-180x180.png" />
+  <link rel="manifest" href="/public/favicon/manifest.json" />
+  <meta name="msapplication-TileColor" content="#0a0a0a" />
+  <meta name="msapplication-config" content="/public/favicon/browserconfig.xml" />
+
+  <!-- Color scheme & theme colors -->
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0a">
+
+  <!-- OG / Twitter -->
+  <meta property="og:title" content="Adam J — Creative Digital Developer" />
+  <meta property="og:description" content="Playful, useful, forward-thinking projects. Portfolio, blog, GitHub." />
+  <meta property="og:image" content="https://adamj.link/public/og.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://adamj.link/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Adam J — Creative Digital Developer" />
+  <meta name="twitter:description" content="Playful, useful, forward-thinking projects. Portfolio, blog, GitHub." />
+  <meta name="twitter:image" content="https://adamj.link/public/og.jpg" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Apply saved/system theme BEFORE paint to avoid flash -->
+  <script src="/scripts/theme.js"></script>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/scripts/tailwind-config.js"></script>
+
+  <link rel="preload" as="image" href="/public/hex-labs-thumb.png" />
+  <link rel="preload" as="image" href="/public/404cache-page.png" />
+
+  <link rel="stylesheet" href="/styles/main.css?v=writing-editorial">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Adam Johnston",
+    "url":"https://adamj.link",
+    "email":"mailto:adam@ajstudios.online",
+    "image":"https://adamj.link/public/AJ-inverted.png",
+    "description":"Portfolio and project hub for Adam Johnston, a creative digital developer focused on web products, developer tools, and practical UX.",
+    "sameAs":[
+      "https://ajstudios.online",
+      "https://github.com/uxillary",
+      "https://www.youtube.com/@admjski",
+      "https://devpost.com/uxillary"
+    ],
+    "jobTitle":"Creative Digital Developer",
+    "knowsAbout":["Web Development","UX","Branding","Multimedia","AI Tools","ECU Tuning Tools"]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"Adam J / adamj.link",
+    "url":"https://adamj.link/",
+    "inLanguage":"en-GB",
+    "publisher": {
+      "@type": "Person",
+      "name": "Adam Johnston",
+      "url": "https://adamj.link"
+    }
+  }
+  </script>
+</head>
+<body class="selection:bg-brand/30 selection:text-white">
+  <a href="#main" class="skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="relative sticky top-0 z-30 backdrop-blur-md bg-black/40 dark:bg-black/40 border-b border-zinc-800/60">
+    <div class="grid-bg absolute inset-0 pointer-events-none" id="bgGrid"></div>
+    <div class="max-w-6xl mx-auto px-7 py-4 sm:py-5 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-3 font-semibold tracking-[-0.01em] text-lg">
+        <img src="/public/AJ-inverted.png" alt="Adam J logo" class="h-8 w-8" />
+        <span class="hidden sm:inline"><span class="text-zinc-500">//</span> <span class="text-zinc-200">Adam</span><span class="text-brand">J</span></span>
+      </a>
+      <nav class="flex items-center gap-6" aria-label="Primary">
+        <a href="/projects" class="group relative text-sm uppercase tracking-wide text-zinc-200 hover:text-white transition-colors duration-200 focus-ring">Projects<span class="absolute left-0 -bottom-1 h-px w-0 bg-brand transition-[width] duration-200 ease-out group-hover:w-full"></span></a>
+        <a href="https://ajstudios.online" class="hidden sm:inline group relative text-sm uppercase tracking-wide text-zinc-400 hover:text-white transition-colors duration-200 focus-ring" target="_blank" rel="noopener noreferrer">Portfolio ↗<span class="absolute left-0 -bottom-1 h-px w-0 bg-brand transition-[width] duration-200 ease-out group-hover:w-full"></span></a>
+        <a href="#writing" class="hidden sm:inline group relative text-sm uppercase tracking-wide text-zinc-400 hover:text-white transition-colors duration-200 focus-ring">Writing<span class="absolute left-0 -bottom-1 h-px w-0 bg-brand transition-[width] duration-200 ease-out group-hover:w-full"></span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="max-w-5xl mx-auto px-6">
+    <!-- Hero -->
+    <section class="section pt-6 hero" aria-labelledby="hero-title">
+      <div class="hero-shell">
+        <div class="hero-copy">
+          <p class="hero-kicker">ADAMJ.LINK / PERSONAL WORKSPACE</p>
+          <h1 id="hero-title" class="hero-title">
+            <span>Creative Digital</span>
+            <span>Developer.</span>
+          </h1>
+          <p class="hero-statement">I design, build and experiment.</p>
+          <p class="hero-experience">Creating distinctive digital content across web and multimedia since 2015.</p>
+          <p class="hero-description">
+            This site's a living workspace for my web projects, tools, experiments and interactive media.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a href="/projects" class="hero-link hero-link-priority focus-ring">Explore projects <span aria-hidden="true">→</span></a>
+            <a href="https://ajstudios.online" class="hero-link focus-ring" target="_blank" rel="noopener noreferrer">Portfolio <span aria-hidden="true">↗</span></a>
+            <a href="#contact" class="hero-link focus-ring">Get in touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-status" aria-label="Workspace status">
+          <div class="hero-status-top">
+            <span class="hero-status-dot" aria-hidden="true"></span>
+            <span>Open to collaborate</span>
+          </div>
+          <dl class="hero-status-grid">
+            <div class="hero-contact">
+              <dt>Contact</dt>
+              <dd class="hero-contact-actions">
+                <a href="tel:+447396961595" aria-label="Call Adam on 07396 961 595" class="hero-contact-action">
+                  <svg class="hero-contact-icon" aria-hidden="true"><use href="/public/icons.svg#phone"></use></svg>
+                  <span><strong>Call</strong><small class="tabular-nums">07396 961 595</small></span>
+                  <span class="hero-contact-indicator" aria-hidden="true">→</span>
+                </a>
+                <a href="https://wa.me/447396961595" target="_blank" rel="noopener noreferrer" aria-label="Message Adam on WhatsApp (opens in a new tab)" class="hero-contact-action">
+                  <svg class="hero-contact-icon" aria-hidden="true"><use href="/public/icons.svg#whatsapp"></use></svg>
+                  <span><strong>WhatsApp</strong><small>Message me</small></span>
+                  <span class="hero-contact-indicator" aria-hidden="true">↗</span>
+                </a>
+                <a href="mailto:mail@adamj.link" aria-label="Email Adam at mail@adamj.link" class="hero-contact-action">
+                  <svg class="hero-contact-icon" aria-hidden="true"><use href="/public/icons.svg#mail"></use></svg>
+                  <span><strong>Email</strong><small>mail@adamj.link</small></span>
+                  <span class="hero-contact-indicator" aria-hidden="true">↗</span>
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+      <a class="hero-scroll-cue focus-ring" href="#activity">
+        <span>Scroll to explore</span><span class="hero-scroll-arrow" aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <section class="section activity-section" id="activity" aria-labelledby="activity-title">
+      <div class="activity-head">
+        <div>
+          <p class="eyebrow">Activity</p>
+          <h2 id="activity-title">Online stats and activity.</h2>
+        </div>
+        <p>A live snapshot of what I’ve been building.</p>
+      </div>
+
+      <div class="activity-panel">
+        <div class="activity-panel-head">
+          <div>
+            <span class="activity-kicker">Public Stats</span>
+            <h3 class="text-zinc-400">and counting ...</h3>
+          </div>
+          <span class="activity-source-note">Cloudflare KV + generated files</span>
+        </div>
+
+        <div class="activity-counters">
+          <div class="stat-pill" title="Global views from Cloudflare KV with local fallback">
+            <span id="views" class="value tabular-nums" aria-live="polite">—</span>
+            <span class="label">page views</span>
+            <span class="stat-source">KV</span>
+          </div>
+          <div class="stat-pill stat-pill-contributions" title="Lifetime and past-year GitHub contributions from generated files">
+            <span id="lifetime-contributions" class="value tabular-nums" aria-live="polite">—</span>
+            <span class="label">Github contributions</span>
+            <span class="stat-source">Total</span>
+            <span class="stat-secondary"><strong id="gh-contributions" class="tabular-nums" aria-live="polite">—</strong> past year</span>
+          </div>
+          <div class="stat-pill" title="YouTube video count from generated files">
+            <span id="youtube-counter" class="value tabular-nums" aria-live="polite">—</span>
+            <span class="label">youtube videos</span>
+            <span class="stat-source">Published</span>
+          </div>
+          <div class="stat-pill" title="Combined lifetime downloads for released apps">
+            <span id="app-downloads-counter" class="value tabular-nums" aria-live="polite">—</span>
+            <span class="label">app downloads</span>
+            <span class="stat-source">Total</span>
+          </div>
+          <div class="stat-pill" title="Blog posts total from generated files">
+            <span id="blog-counter" class="value tabular-nums" aria-live="polite">—</span>
+            <span class="label">blog posts</span>
+            <span class="stat-source">Published</span>
+          </div>
+          <div class="stat-pill" title="Total subscribers from generated files">
+            <span id="subscriber-counter" class="value tabular-nums" aria-live="polite">—</span>
+            <span class="label">subscribers</span>
+            <span class="stat-source">YouTube</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="activity-log">
+        <div class="activity-panel-head">
+          <div>
+            <span class="activity-kicker">Repository log</span>
+            <h3>Recent GitHub activity</h3>
+          </div>
+          <button id="refreshContribs" type="button" class="activity-refresh focus-ring" aria-label="Refresh contributions">
+            <svg width="16" height="16" class="icon-line" aria-hidden="true"><use href="/public/icons.svg#refresh"></use></svg>
+            <span>Refresh</span>
+          </button>
+        </div>
+
+        <div id="ossList" class="mt-2" aria-live="polite">
+          <div class="t-card">Loading recent contributions…</div>
+        </div>
+        <a href="https://github.com/uxillary" class="activity-link">View all on GitHub →</a>
+      </div>
+    </section>
+
+    <section class="section now-section" id="now" aria-labelledby="now-title">
+      <div class="now-shell">
+        <div class="now-intro">
+          <p class="eyebrow">Now</p>
+          <h2 id="now-title">Recently shipped</h2>
+          <p class="now-lede">The latest finished build, walkthrough and source.</p>
+        </div>
+
+        <article class="now-project" aria-labelledby="now-project-title">
+          <div class="now-project-grid">
+            <div class="now-project-copy-column">
+              <p class="now-project-label">Featured build</p>
+              <h3 id="now-project-title">clipsift</h3>
+              <div class="now-project-status" aria-label="Shipped September 2026">
+                <span><span class="now-status-dot" aria-hidden="true"></span>Shipped</span>
+                <time datetime="2026-09">Sep 2026</time>
+              </div>
+              <p class="now-project-copy"><strong>AI-assisted CCTV review, built around Gemma 3 and GPU inference.</strong></p>
+              <p class="now-project-detail">ClipSift scans local CCTV clips, samples representative frames and sorts them into a review queue without uploading footage.</p>
+
+              <ul class="now-tags" aria-label="Project technology">
+                <li>Gemma 3</li>
+                <li>RTX 3070 Ti</li>
+                <li>Google Cloud</li>
+                <li>Privacy-first</li>
+                <li>NVIDIA</li>
+              </ul>
+            </div>
+
+            <div class="now-media-column">
+              <div class="clipsift-video">
+                <iframe id="clipsift-walkthrough" src="https://www.youtube-nocookie.com/embed/yNnWoigpHvA" title="ClipSift CCTV review project walkthrough" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+              <p class="clipsift-video-label">Walkthrough <span aria-hidden="true">—</span> see ClipSift in action</p>
+              <aside class="clipsift-release" aria-label="ClipSift GUI alpha release">
+                <p class="clipsift-release-label">GUI alpha available</p>
+                <p>Desktop interface now available in alpha.</p>
+                <a class="clipsift-release-link focus-ring" href="https://uxillary.github.io/clipsift/" target="_blank" rel="noopener noreferrer">Open ClipSift site <span aria-hidden="true">↗</span></a>
+              </aside>
+            </div>
+
+            <div class="now-project-actions">
+              <div class="now-primary-actions">
+                <a class="now-action-primary focus-ring" href="https://www.youtube.com/watch?v=yNnWoigpHvA" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶</span> Watch walkthrough</a>
+                <a class="now-action-secondary focus-ring" href="https://github.com/uxillary/clipsift" target="_blank" rel="noopener noreferrer"><svg class="now-project-link-icon" aria-hidden="true"><use href="/public/icons.svg#github"></use></svg><span>View source <span aria-hidden="true">↗</span></span></a>
+              </div>
+              <nav class="now-project-links" aria-label="More ClipSift links">
+              <a href="https://www.youtube.com/watch?v=yNnWoigpHvA" target="_blank" rel="noopener noreferrer"><span>Open on YouTube <span aria-hidden="true">↗</span></span></a>
+              <a href="https://x.com/admjski/status/2098178133048398179?s=20" target="_blank" rel="noopener noreferrer"><svg class="now-project-link-icon" aria-hidden="true"><use href="/public/icons.svg#x"></use></svg><span>X submission post <span aria-hidden="true">↗</span></span></a>
+              </nav>
+            </div>
+          </div>
+
+          <footer class="now-info-strip">
+            <div class="now-info-item">
+              <p class="now-info-label">Outcome</p>
+              <h4>Submission complete.</h4>
+              <p>Walkthrough published <span aria-hidden="true">·</span> source public <span aria-hidden="true">·</span> GUI alpha released</p>
+            </div>
+            <div class="now-info-item">
+              <p class="now-info-label">What’s next</p>
+              <h4>Refining the alpha.</h4>
+              <p>More features, testing and documentation.</p>
+            </div>
+            <div class="now-info-item now-projects-item">
+              <p class="now-info-label">View all projects</p>
+              <a class="now-projects-link focus-ring" href="/projects">View all projects <span aria-hidden="true">→</span></a>
+              <p>Explore more things I’ve built and what’s in progress.</p>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section class="section writing-section" id="writing" aria-labelledby="writing-title">
+      <div class="writing-head">
+        <div>
+          <p class="eyebrow">Writing</p>
+          <h2 id="writing-title">Stuff i've published</h2>
+          <p class="now-lede">(that may be worth reading..)</p>
+        </div>
+        <div class="writing-actions">
+          <button id="refreshPosts" type="button" class="writing-refresh focus-ring" aria-label="Refresh posts">
+            <svg width="16" height="16" class="icon-line" aria-hidden="true"><use href="/public/icons.svg#refresh"></use></svg>
+            <span>Refresh</span>
+          </button>
+          <a class="writing-link" href="https://infinite-curios.pages.dev">All posts →</a>
+        </div>
+      </div>
+
+      <div class="writing-grid">
+        <!-- Posts: span 2 -->
+        <div class="writing-posts">
+          <div class="writing-panel-head">
+            <span class="writing-kicker">Blog feed</span>
+            <span>Latest posts</span>
+          </div>
+          <div id="blogList"
+               class="writing-post-list">
+          </div>
+        </div>
+
+        <!-- Book: secondary editorial artifact -->
+        <aside class="writing-aside" aria-labelledby="book-title">
+          <div class="writing-book">
+            <div class="writing-book-head">
+              <span class="writing-kicker">Featured book</span>
+              <span class="badge">Book</span>
+            </div>
+            <h3 id="book-title">Get Optimized</h3>
+            <div class="writing-book-body">
+              <img src="/public/3d-cover-sm.png" width="400" height="600" alt="Cover of Get Optimized — SEO Guide"
+                   class="w-16 sm:w-24 shrink-0" loading="lazy" decoding="async" />
+              <p class="text-sm text-zinc-300 leading-relaxed">
+                A practical guide to modern SEO - Written for students, developers, businesses, designers and content creators.
+              </p>
+            </div>
+            <ul class="writing-book-list">
+              <li>Making Sense of SEO</li>
+              <li>Increase your visibility online</li>
+              <li>AI-powered search strategies</li>
+            </ul>
+            <blockquote>
+              "Learn how to stay visible as search evolves beyond traditional Google rankings."
+            </blockquote>
+            <a href="https://www.amazon.co.uk/dp/B0F9B2MN62"
+               class="book-cta focus-ring">
+              <span>Buy book</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+      <div class="contact-head">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Open a direct line.</h2>
+        </div>
+        <p>Send a concise note about a project, collaboration, question, or useful idea.</p>
+      </div>
+
+      <div class="contact-shell">
+        <div class="contact-intro">
+          <span class="contact-kicker">Message protocol</span>
+          <ul>
+            <li>Write the context</li>
+            <li>Pass the human check</li>
+            <li>Send through the site API</li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form">
+          <div class="contact-fields">
+            <div class="contact-field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" required placeholder="Name" aria-invalid="false" />
+            </div>
+            <div class="contact-field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" required placeholder="Email" aria-invalid="false" />
+            </div>
+            <div class="contact-field contact-field-message">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="3" required placeholder="Message" aria-invalid="false"></textarea>
+            </div>
+          </div>
+
+          <div class="contact-verification">
+            <div class="contact-verification-head">
+              <div>
+                <span class="contact-kicker">Verification</span>
+                <p>Complete the lightweight check before sending.</p>
+              </div>
+              <button type="button" id="humanToggle" class="human-toggle focus-ring" aria-controls="humanChallenge" aria-expanded="false">
+                <span>Verify human</span>
+              </button>
+            </div>
+            <!-- Human challenge -->
+            <div id="humanChallenge" class="human-challenge">
+              <div class="human-challenge-head">
+                <div>
+                  <div class="eyebrow">Human check</div>
+                  <p id="hcStatus">Complete a quick branded challenge to enable Send.</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button id="hcRefresh" type="button" class="human-refresh focus-ring" aria-label="New challenge">
+                    <svg width="16" height="16" class="icon-line" aria-hidden="true"><use href="/public/icons.svg#refresh"></use></svg>
+                  </button>
+                </div>
+              </div>
+              <div id="hcMount" class="human-mount"></div>
+            </div>
+          </div>
+
+          <div class="contact-submit-row">
+            <button type="submit" class="contact-submit focus-ring">Send</button>
+            <p id="cf-status" class="contact-status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <div class="footer-primary">
+        <div>
+          <p class="footer-kicker">Direct contact</p>
+          <a href="mailto:mail@adamj.link" class="footer-email focus-ring group">
+            <svg class="icon-line transition-transform group-hover:scale-110" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg>
+            <span>mail@adamj.link</span>
+          </a>
+        </div>
+        <nav class="footer-social" aria-label="Social links">
+          <span class="footer-kicker">Social</span>
+          <div class="footer-icon-row">
+            <a aria-label="X (Twitter)" href="https://x.com/admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#x"></use></svg>
+            </a>
+            <a aria-label="GitHub" href="https://github.com/uxillary" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#github"></use></svg>
+            </a>
+            <a aria-label="Devpost" href="https://devpost.com/uxillary" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#devpost"></use></svg>
+            </a>
+            <a aria-label="YouTube" href="https://www.youtube.com/@admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.8 8s-.2-1.5-.8-2.2c-.8-.9-1.7-.9-2.1-1-2.9-.2-7.1-.2-7.1-.2h-.1s-4.2 0-7.1.2c-.4 0-1.3 0-2.1 1C2.4 6.5 2.2 8 2.2 8S2 9.6 2 11.1v1.7c0 1.5.2 3.1.2 3.1s.2 1.5.8 2.2c.8.9 1.8.9 2.2 1 1.6.1 6.9.2 6.9.2s4.2 0 7.1-.2c.4 0 1.3 0 2.1-1 .6-.7.8-2.2.8-2.2s.2-1.5.2-3.1v-1.7c0-1.5-.2-3.1-.2-3.1zM9.9 14.7V9.3l5.7 2.7-5.7 2.7z"/></svg>
+            </a>
+            <a aria-label="Instagram" href="https://instagram.com/admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#instagram"></use></svg>
+            </a>
+            <a aria-label="Facebook" href="https://facebook.com/admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#facebook"></use></svg>
+            </a>
+            <a aria-label="Buy Me A Coffee" href="https://buymeacoffee.com/admjski" class="footer-icon-link focus-ring group">
+              <svg class="transition-transform group-hover:scale-110" width="22" height="22" aria-hidden="true"><use href="/public/icons.svg#buymeacoffee"></use></svg>
+            </a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-secondary">
+        <span>© <span id="y"></span> Adam C Johnston — Fife, Scotland, UK</span>
+        <nav class="footer-legal" aria-label="Footer links">
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+          <a href="/privacy.html">Privacy</a>
+          <a href="/terms.html">Terms</a>
+          <a href="/site-info.html">Site Info</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Page utilities -->
+    <div class="utility-controls fixed bottom-4 right-4 z-40" role="group" aria-label="Page utilities">
+      <button id="scrollTop" type="button" class="utility-control r focus-ring" aria-label="Scroll to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </button>
+      <button id="themeToggle" type="button" class="utility-control r focus-ring" aria-label="Switch to light theme" title="Switch to light theme">
+        <i id="themeIcon" class="fa-solid fa-moon spin" aria-hidden="true"></i>
+      </button>
+  </div>
+
+  <script src="/scripts/main.js"></script>
+  <script src="/scripts/human-challenge.js"></script>
+  <script src="/scripts/infinite-curios-posts.js"></script>
+  <script src="/scripts/gh-contribs.js?v=event-ids"></script>
+</body>
+</html>

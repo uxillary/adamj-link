@@ -12,6 +12,14 @@ const updateThemeIcon = (isDark) => {
   toggle.setAttribute('title', `Switch to ${action} theme`);
 };
 updateThemeIcon(document.documentElement.classList.contains('dark'));
+
+// Every page uses the same saved theme, including already-open tabs.
+window.addEventListener('storage', event => {
+  if (event.key !== 'theme' || !['dark', 'light'].includes(event.newValue)) return;
+  const isDark = event.newValue === 'dark';
+  document.documentElement.classList.toggle('dark', isDark);
+  updateThemeIcon(isDark);
+});
 toggle.addEventListener('click', () => {
   icon.classList.add('spin-anim');
   setTimeout(() => icon.classList.remove('spin-anim'), 400);
@@ -29,8 +37,9 @@ toggle.addEventListener('click', () => {
   const fields = form.querySelectorAll('input[required], textarea[required]');
   const cfStatus = form.querySelector('#cf-status');
   const btn = form.querySelector('button[type="submit"]');
-  const status = document.getElementById('hcStatus');
-  const refreshBtn = document.getElementById('hcRefresh');
+  let sending = false;
+  let checking = false;
+  let connectionRevision = 0;
   // Contact collapse: reveal challenge when needed
   const humanChallenge = document.getElementById('humanChallenge');
   const humanToggle = document.getElementById('humanToggle');
@@ -64,7 +73,7 @@ toggle.addEventListener('click', () => {
     humanToggle.addEventListener('click', () => {
       showChallenge();
       if (humanChallenge) {
-        const focusable = humanChallenge.querySelector('button, [href], input, textarea, [tabindex]:not([tabindex="-1"])');
+        const focusable = humanChallenge.querySelector('.mc-you') || humanChallenge.querySelector('button');
         if (focusable) focusable.focus();
       }
     });
@@ -78,40 +87,29 @@ toggle.addEventListener('click', () => {
     btn.addEventListener('click', () => { showChallenge(); }, { once: false });
   }
 
-  // Disable submit until solved
-  if (btn) {
-    btn.disabled = true;
-    btn.classList.add('opacity-60','cursor-not-allowed');
-  }
+  const updateSubmit = () => {
+    if (!btn) return;
+    btn.disabled = sending || form.dataset.validated !== 'true';
+    btn.classList.toggle('opacity-60', btn.disabled);
+    btn.classList.toggle('cursor-not-allowed', btn.disabled);
+    btn.textContent = checking ? 'Checking…' : sending ? 'Sending…' : 'Send';
+    const resetButton = document.getElementById('hcRefresh');
+    if (resetButton) resetButton.disabled = sending;
+  };
+  updateSubmit();
 
   // Listen for completion from the challenge renderer
   window.addEventListener('human:solved', () => {
     form.dataset.validated = 'true';
-    if (btn) {
-      btn.disabled = false;
-      btn.classList.remove('opacity-60','cursor-not-allowed');
-    }
-    if (status) status.textContent = 'Nice one — challenge complete. You can send your message.';
+    updateSubmit();
   });
 
-  // Allow user to roll a different challenge
-  if (refreshBtn) {
-    refreshBtn.addEventListener('click', () => {
-      form.dataset.validated = '';
-      if (btn) {
-        btn.disabled = true;
-        btn.classList.add('opacity-60','cursor-not-allowed');
-      }
-      if (status) status.textContent = 'Swapped the challenge — complete it to enable Send.';
-      if (window.humanChallenge && typeof window.humanChallenge.reset === 'function') {
-        window.humanChallenge.reset();
-      }
-      if (humanChallenge) {
-        challengeShown = true;
-        setChallengeCollapsed(false);
-      }
-    });
-  }
+  window.addEventListener('human:reset', () => {
+    connectionRevision++;
+    window.contactProtection?.reset();
+    form.dataset.validated = '';
+    updateSubmit();
+  });
 
   fields.forEach(f=>{
     f.addEventListener('input',()=>{
@@ -120,16 +118,15 @@ toggle.addEventListener('click', () => {
   });
 
   form.addEventListener('submit', async (e)=>{
+    e.preventDefault();
+    if (sending) return;
     if (!form.dataset.validated) {
-      e.preventDefault();
-      alert('Please complete the challenge first.');
+      showChallenge();
+      humanChallenge?.querySelector('.mc-you')?.focus();
       return;
     }
-    e.preventDefault();
-    if(btn){
-      btn.disabled = true;
-      btn.textContent = 'Sending...';
-    }
+    sending = true;
+    updateSubmit();
     if(cfStatus){
       cfStatus.textContent = '';
       cfStatus.classList.remove('text-red-500');
@@ -138,19 +135,28 @@ toggle.addEventListener('click', () => {
     for(const f of fields){
       if(!f.checkValidity()){
         f.setAttribute('aria-invalid','true');
-        if(btn){
-          btn.disabled = false;
-          btn.textContent = 'Send';
-        }
+        sending = false;
+        updateSubmit();
         f.focus();
         return;
       }
     }
     try{
+      const revision = connectionRevision;
+      checking = true;
+      updateSubmit();
+      if (cfStatus) cfStatus.textContent = 'Checking your connection…';
+      if (!window.contactProtection) throw new Error('The security check could not load. Please reload or email mail@adamj.link.');
+      data.turnstileToken = await window.contactProtection.getToken(text => { if (cfStatus) cfStatus.textContent = text; });
+      if (revision !== connectionRevision || form.dataset.validated !== 'true') throw new DOMException('Connection reset', 'AbortError');
+      checking = false;
+      updateSubmit();
+      if (cfStatus) cfStatus.textContent = '';
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'content-type':'application/json' },
-        body: JSON.stringify(data)
+        body: JSON.stringify(data),
+        signal: AbortSignal.timeout(15000)
       });
       const result = await res.json().catch(()=>({}));
       if(res.ok && result.success){
@@ -159,15 +165,15 @@ toggle.addEventListener('click', () => {
         throw new Error(result.error || 'Failed to send. Please try again later.');
       }
     }catch(err){
-      if(btn){
-        btn.disabled = false;
-        btn.textContent = 'Send';
-      }
-      if(cfStatus){
+      if(cfStatus && err.name !== 'AbortError'){
         cfStatus.textContent = err.message;
         cfStatus.classList.add('text-red-500');
       }
-      console.error('Contact form error:', err);
+    }finally{
+      window.contactProtection?.reset();
+      sending = false;
+      checking = false;
+      updateSubmit();
     }
   });
 })();
@@ -241,9 +247,28 @@ toggle.addEventListener('click', () => {
   const btn = document.getElementById('scrollTop');
   if(!btn) return;
   btn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   });
 })();
+
+// One shared keyboard policy keeps compact targets clear of the utility stack.
+// Large artwork and controls that cannot fit retain native browser scrolling.
+document.addEventListener('focusin', event => {
+  const target = event.target;
+  if (!target.closest('main, .site-footer') || !target.matches(':focus-visible')) return;
+  requestAnimationFrame(() => {
+    if (document.activeElement !== target || document.querySelector('dialog[open]')) return;
+    const utility = document.querySelector('.utility-controls')?.getBoundingClientRect();
+    const header = document.querySelector('body>header')?.getBoundingClientRect();
+    if (!utility || !header) return;
+    const box = target.getBoundingClientRect();
+    const headerBottom = Math.max(0, header.bottom);
+    if (box.height > utility.top - headerBottom - 16) return;
+    if (box.right > utility.left && box.left < utility.right && box.bottom > utility.top && box.top < utility.bottom) {
+      window.scrollBy({top: box.bottom - utility.top + 8, behavior: 'instant'});
+    }
+  });
+});
 
 const UPCOMING_PROJECTS = [
   { title: 'Digital World', type: 'GAME / PLATFORM', status: 'ACTIVE', stage: 'BUILD', description: 'Persistent browser-based world built around profiles, progression, collectibles, cards, badges, mini-games, community features and a player-driven economy.' },
