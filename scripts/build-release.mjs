@@ -23,6 +23,8 @@ if(held.length)throw Error(`Project media remain on publication hold: ${held.joi
 const args=process.argv.slice(2),check=args.includes('--check'),outIndex=args.indexOf('--out');
 if(args.some((arg,i)=>!['--check','--out'].includes(arg)&&!(outIndex>=0&&i===outIndex+1)))throw Error('Use --check and/or --out <directory>');
 if(outIndex>=0&&!args[outIndex+1])throw Error('Missing --out directory');
+// This also runs in Cloudflare's build: a slug-badge regression cannot be published.
+execFileSync(process.execPath,['--test',path.join(root,'tests/blog-feed.test.mjs')],{cwd:root,stdio:'pipe'});
 for(const script of ['build-homepage.mjs','sync-site-shell.mjs','build-project-library.mjs']){
   execFileSync(process.execPath,[path.join(root,'scripts',script),'--check'],{stdio:'pipe'});
 }
