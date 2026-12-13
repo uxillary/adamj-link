@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T05:05:30.334Z",
+  "generatedAt": "2026-12-13T03:54:48.709Z",
   "items": [
     {
-      "id": "29874826270",
+      "id": "29979231963",
       "repo": "zenplay",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/d28eb5151b3200630563f2239c846938dd56e3e2",
-      "shortRef": "d28eb51",
-      "timeAgo": "10 hours ago",
+      "url": "https://github.com/uxillary/zenplay/commit/9dbc97df9520e5871308c2dafec8131859833194",
+      "shortRef": "9dbc97d",
+      "timeAgo": "13 hours ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -16,18 +16,53 @@
         "stars": 0
       },
       "commitMeta": {
-        "additions": 2479,
-        "deletions": 68,
-        "filesChanged": 55
+        "additions": 111376,
+        "deletions": 158,
+        "filesChanged": 300
       }
     },
     {
-      "id": "29852882666",
+      "id": "29978142777",
+      "repo": "maintenance-goblin",
+      "title": "codex/release-polish",
+      "type": "Create",
+      "url": "https://github.com/uxillary/maintenance-goblin",
+      "shortRef": "",
+      "timeAgo": "2 days ago",
+      "summary": "Created branch",
+      "repoMeta": {
+        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
+        "language": "Python",
+        "stars": 0
+      }
+    },
+    {
+      "id": "29971794062",
+      "repo": "adamj-link",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/adamj-link/commit/03a554a0db6141268a7110fef5dacd02fba212ec",
+      "shortRef": "03a554a",
+      "timeAgo": "2 days ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 1396,
+        "deletions": 187,
+        "filesChanged": 64
+      }
+    },
+    {
+      "id": "29962901899",
       "repo": "zenplay",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/6f837a885dc943b8bc163188cb0c6a23e12b9dd9",
-      "shortRef": "6f837a8",
+      "url": "https://github.com/uxillary/zenplay/commit/7ba88b755256d42027a698c549396a7f0cbeea9f",
+      "shortRef": "7ba88b7",
       "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
@@ -36,58 +71,18 @@
         "stars": 0
       },
       "commitMeta": {
-        "additions": 2867,
-        "deletions": 50,
-        "filesChanged": 43
-      }
-    },
-    {
-      "id": "29844112929",
-      "repo": "zenplay",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/78c8f468d4c32b312903be5f8dd9c2f18c88be02",
-      "shortRef": "78c8f46",
-      "timeAgo": "a day ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
-        "language": "TypeScript",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 1781,
-        "deletions": 20,
+        "additions": 1637,
+        "deletions": 38,
         "filesChanged": 45
       }
     },
     {
-      "id": "29811664256",
-      "repo": "zenplay",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/8548b2b09ad3dd0f60c730a1a231ae05f3d3ded6",
-      "shortRef": "8548b2b",
-      "timeAgo": "2 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
-        "language": "TypeScript",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 1493,
-        "deletions": 34,
-        "filesChanged": 28
-      }
-    },
-    {
-      "id": "29807232659",
+      "id": "29961248435",
       "repo": "adamj-link",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/adamj-link/commit/d514a6ebc15dc7e139035e187e18c14e8abce2ed",
-      "shortRef": "d514a6e",
+      "url": "https://github.com/uxillary/adamj-link/commit/026b22063f4f3ade8d23b55ef53993c9effe9a83",
+      "shortRef": "026b220",
       "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
@@ -96,19 +91,39 @@
         "stars": 0
       },
       "commitMeta": {
-        "additions": 1413,
-        "deletions": 43,
-        "filesChanged": 37
+        "additions": 792,
+        "deletions": 426,
+        "filesChanged": 46
       }
     },
     {
-      "id": "29804826839",
+      "id": "29945225812",
+      "repo": "adamj-link",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/adamj-link/commit/b810f573e21cfa69c2ba5813324783de5114e4ce",
+      "shortRef": "b810f57",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 153,
+        "deletions": 128,
+        "filesChanged": 6
+      }
+    },
+    {
+      "id": "29937156091",
       "repo": "automated",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/automated/commit/23efbfe00a851ad245144d9eba7a9d26d3344238",
-      "shortRef": "23efbfe",
-      "timeAgo": "a day ago",
+      "url": "https://github.com/uxillary/automated/commit/cac7c4b0d55412e494c4ac0c4832d55743e1ab44",
+      "shortRef": "cac7c4b",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "for all automated tasks",
@@ -116,39 +131,19 @@
         "stars": 0
       },
       "commitMeta": {
-        "additions": 2002,
-        "deletions": 575,
-        "filesChanged": 87
+        "additions": 10005,
+        "deletions": 58,
+        "filesChanged": 206
       }
     },
     {
-      "id": "29790819875",
-      "repo": "tray-xmr",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/tray-xmr/commit/883a13d45b9d5f1908e30634ed4eb563676c741d",
-      "shortRef": "883a13d",
-      "timeAgo": "a day ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Windows tray silent notification to give feedback on current XMR balance from mining",
-        "language": "Astro",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 203,
-        "deletions": 0,
-        "filesChanged": 2
-      }
-    },
-    {
-      "id": "29790644122",
+      "id": "29934078633",
       "repo": "zenplay",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/78a87813fa0fe0ae4a6f95704348a30f8c6ae201",
-      "shortRef": "78a8781",
-      "timeAgo": "a day ago",
+      "url": "https://github.com/uxillary/zenplay/commit/21a5013d6ae9d473929300deb60e187ac0844e2e",
+      "shortRef": "21a5013",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -156,29 +151,29 @@
         "stars": 0
       },
       "commitMeta": {
-        "additions": 1427,
-        "deletions": 147,
-        "filesChanged": 67
+        "additions": 15645,
+        "deletions": 32,
+        "filesChanged": 145
       }
     },
     {
-      "id": "29775237549",
-      "repo": "greg-ai",
+      "id": "29926621621",
+      "repo": "adamj-link",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/greg-ai/commit/4e8bc0b92005c55756bdaf929a559daddeebde23",
-      "shortRef": "4e8bc0b",
-      "timeAgo": "2 days ago",
+      "url": "https://github.com/uxillary/adamj-link/commit/9177d311e920d4443d035f7a14b9705321a54485",
+      "shortRef": "9177d31",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
-        "description": "A Scottish voice, kept human. Local recording, a private voice library and experiments with Qwen3-TTS.",
-        "language": "Python",
-        "stars": 2
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
+        "stars": 0
       },
       "commitMeta": {
-        "additions": 411,
-        "deletions": 185,
-        "filesChanged": 15
+        "additions": 19789,
+        "deletions": 1084,
+        "filesChanged": 300
       }
     }
   ]
