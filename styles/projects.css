@@ -104,7 +104,7 @@ html.project-library-js{scroll-padding-top:88px}
 .project-library .archive p{font-size:12px}
 .project-library .archive-links{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:8px 40px;margin:22px 0;align-items:center}
 .project-library .archive-links a{font-size:12px;display:flex;align-items:center;justify-content:space-between;min-height:var(--target-min);padding:10px 0}
-.project-library .archive-links .archive-project{display:grid;grid-template-columns:82px minmax(0,1fr);grid-column:1;grid-row:1/span 3;align-items:start;gap:18px;padding:6px 0}
+.project-library .archive-links .archive-project{display:grid;grid-template-columns:82px minmax(0,1fr);grid-column:1;grid-row:1/span 2;align-items:start;gap:18px;padding:6px 0}
 .project-library .archive-project>img{display:block;width:82px;height:123px;aspect-ratio:2/3;object-fit:contain;box-shadow:var(--shadow-card)}
 .project-library .archive-project-copy{display:grid;gap:8px;min-width:0}
 .project-library .archive-project-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px}

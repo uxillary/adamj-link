@@ -1701,12 +1701,12 @@
     },
     {
       "id": "blackvein",
-      "name": "Blackvein",
+      "name": "Deepvein",
       "tier": 2,
       "category": "Games",
       "status": "In development",
       "line": "Extract. Bind. Ascend.",
-      "description": "An occult industrial creature RPG where your companions shape both your adventures and your settlement. Descend into procedural dungeons, build out your mining equipment and restore a pixel-art frontier through turn-based battles, crafting and idle production.",
+      "description": "An occult industrial RPG of creatures, resources and buried power. Explore a fractured pixel-art frontier, reclaim corrupted creatures and build a crew for turn-based battles and idle production. Mine ore, fuel furnaces, craft equipment and restore an abandoned settlement, with one inventory connecting exploration, industry and trade.",
       "technologies": [
         "TypeScript",
         "Phaser",
@@ -1716,36 +1716,36 @@
       "accent": "#bd8867",
       "media": {
         "cover": {
-          "src": "/public/project-library/blackvein/v1/300.webp",
+          "src": "/public/project-library/deepvein/v1/300.webp",
           "srcset": [
             {
-              "src": "/public/project-library/blackvein/v1/300.webp",
+              "src": "/public/project-library/deepvein/v1/300.webp",
               "width": 300,
               "height": 450,
-              "bytes": 55904,
-              "sha256": "f025f587029ce1f5a836879464682e5f47d31e383d232abec36fbf641dd40402"
+              "bytes": 46238,
+              "sha256": "46cb881f044d87764008a6bfa864521f4d9f18e7171163464753ba1df548f485"
             },
             {
-              "src": "/public/project-library/blackvein/v1/600.webp",
+              "src": "/public/project-library/deepvein/v1/600.webp",
               "width": 600,
               "height": 900,
-              "bytes": 191270,
-              "sha256": "b98bc3137430862da74051f99440ffa50101f787da4d8e568a389bb150d6407a"
+              "bytes": 161050,
+              "sha256": "f0f7bf26c30717ceb813a0936815fc4f0f021fccdc2be34ebc12174f0686cb2a"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Blackvein — violet stone title above its foundry, hooded explorer and mineral turtle companion",
+          "alt": "DEEPVEIN — violet-fissured slate title and split mineral shard above a monumental mine entrance, hooded operator and corrupted companion",
           "fit": "contain",
           "provenance": {
             "kind": "generated-promotional-artwork",
             "tool": "built-in-imagegen",
             "publication": "owner-approved",
-            "createdAt": "2026-12-11",
-            "sourceSha256": "b8a19212c382f3d370a40d35c95e7e9b2885ce6c964e3910b9231c7bc39e3227",
-            "reference": "current Blackvein brand kit",
-            "note": "Local owner-requested artwork revision; not an application screenshot. Previous artwork retained.",
-            "publicationApprovedAt": "2026-12-12"
+            "createdAt": "2026-12-13",
+            "sourceSha256": "31bdb6469d406fe7a37242bbb4c1916c1605d5fe2b110645e90a608a2856dc64",
+            "reference": "Selected Deepvein Faultline identity; current website hero and mineral-shard wordmark",
+            "note": "Owner-requested branding refresh. Promotional illustration, not a gameplay screenshot. Previous Blackvein artwork preserved.",
+            "publicationApprovedAt": "2026-12-14"
           }
         },
         "motion": null,
@@ -1753,21 +1753,22 @@
       },
       "details": {
         "capabilities": [
-          "Procedural dungeons across three environments, with guarded caches and saved runs",
-          "Expanded mining routes, explorer and companion equipment, and fuelled furnace crafting",
-          "Companion memories, a keepsake room and railway expeditions with branching restoration"
+          "Procedural woodland, mine and marsh dungeons, corrupted-creature rescues and a crew that fights, works and evolves",
+          "Shared mining and crafting stores, timed settlement upgrades, idle patrols and a Material desk for buying and selling resources with Cinders",
+          "Nate’s debt and locked strongbox, the Cold Lift restoration, companion histories and railway expeditions with branching salvage routes"
         ],
-        "note": "In development across shared web, Reddit and desktop previews. Recent work also adds Nate’s story, corruption choices and save import/recovery. Steam remains the long-term target; native packaging and Steamworks are not connected. Blackvein remains a working title."
+        "note": "The new Faultline identity pairs dark slate lettering and a split mineral shard with violet seams, monumental mineworks and corrupted creature forms. A new Astro website brings together production, creatures, the fictional Black Exchange and a development journal; it is still a local candidate. Browser, Reddit and desktop builds share the game. Steam and Android releases remain planned; native packaging and Steamworks are not connected. The company market uses paper credits, separate from Cinders. Deepvein is the current working identity; older game screens still carry Blackvein."
       },
       "aliases": [
-        "Deepvein",
+        "Blackvein",
+        "Faultline",
         "crypto-game"
       ],
       "discovery": [
         "workshop",
         "creative"
       ],
-      "latest": "New depths: procedural dungeons, expanded mining and companion stories."
+      "latest": "A darker Faultline identity, corrupted creatures and a growing resource economy."
     },
     {
       "id": "btc-m8k",
@@ -2036,12 +2037,12 @@
     },
     {
       "id": "hex-labs",
-      "name": "Hex Labs / HEX",
+      "name": "Hex Labs",
       "tier": 2,
       "category": "Web & design",
-      "status": "Website / pre-launch",
+      "status": "Website",
       "line": "Build. Understand. Explore.",
-      "description": "Hex Labs brings practical browser tools and supporting guides together. The separate HEX project explores how hexadecimal colour works through 32 curated colour specimens.",
+      "description": "Practical browser tools, guides and courses for exploring data and technical ideas. Hex Labs brings together utilities such as a hex-to-decimal converter, binary editor and checksum calculator with supporting learning material.",
       "technologies": [
         "Astro",
         "TypeScript",
@@ -2093,14 +2094,13 @@
       },
       "details": {
         "capabilities": [
-          "Hex Labs: practical browser tools and guides",
-          "HEX: learn to read hexadecimal colour",
-          "HEX: 32 curated colour specimens"
+          "Browser tools for hex conversion, binary editing and checksum calculations",
+          "Practical guides explaining tools and technical concepts",
+          "Structured courses covering remapping and music production fundamentals"
         ],
-        "note": "Two separate projects share this entry. Hex Labs has a public website; HEX is pre-launch and awaiting a domain."
+        "note": "Hex Labs is separate from HEX Colour Guide, the colour reference in the workshop row."
       },
       "aliases": [
-        "Hex2",
         "Hex Labs"
       ],
       "discovery": [
@@ -2122,6 +2122,10 @@
         "local desktop studio"
       ],
       "links": [
+        {
+          "label": "Visit website",
+          "url": "https://greg-voice-project.admjski.chatgpt.site/"
+        },
         {
           "label": "View source",
           "url": "https://github.com/uxillary/greg-ai"
@@ -2698,33 +2702,39 @@
     },
     {
       "id": "hex-colour-book",
-      "name": "Hex Colour Book",
+      "name": "HEX Colour Guide",
       "tier": 3,
-      "category": "Publishing",
-      "status": "Concept",
-      "line": "Colour, collected.",
-      "description": "A visual publishing concept exploring hexadecimal colour through design and reference.",
-      "technologies": [],
-      "links": [],
-      "accent": "#8aaae2",
+      "category": "Web & design",
+      "status": "Website",
+      "line": "Understand colour. Don’t just copy it.",
+      "description": "Learn to read hexadecimal colour through 60 curated specimens, an interactive six-digit HEX reader, visual guides and palette collections. Explore RGB channels, compare colours and understand the structure behind each code.",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "CSS"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://hex2.pages.dev/"
+        }
+      ],
+      "accent": "#55e6a5",
       "media": {
         "cover": {
-          "src": "/public/project-library/hex-colour-book/300.webp",
+          "src": "/public/project-library/hex-colour-guide/v1/cover.svg",
           "srcset": [
             {
-              "src": "/public/project-library/hex-colour-book/300.webp",
-              "width": 300,
-              "height": 450
-            },
-            {
-              "src": "/public/project-library/hex-colour-book/600.webp",
+              "src": "/public/project-library/hex-colour-guide/v1/cover.svg",
               "width": 600,
-              "height": 900
+              "height": 900,
+              "bytes": 1983,
+              "sha256": "7797cbe9412b14fc2a6da0f04484c53a69469e7636954bbd77344b49cf6961bf"
             }
           ],
           "width": 600,
           "height": 900,
-          "alt": "Hex Colour Book project cover",
+          "alt": "HEX Colour Guide — mint, lilac and peach colour specimen cards on an ivory cover",
           "fit": "contain"
         },
         "motion": null,
@@ -2732,13 +2742,19 @@
       },
       "details": {
         "capabilities": [
-          "Hexadecimal colour reference",
-          "Visual publishing exploration"
+          "60 curated colour specimens with channel readings and contrast measurements",
+          "Interactive six-digit HEX reader and visual learning guides",
+          "Five palette collections with practical colour comparisons"
         ],
-        "note": ""
+        "note": "The colour reference website is available now; a physical reference book remains exploratory."
       },
-      "aliases": [],
+      "aliases": [
+        "HEX",
+        "Hex2",
+        "Hex Colour Book"
+      ],
       "discovery": [
+        "web",
         "creative",
         "workshop"
       ]
