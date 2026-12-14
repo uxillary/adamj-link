@@ -7,7 +7,7 @@
       "name": "Font Size Tweak Pro",
       "tier": 1,
       "category": "Tools",
-      "status": "Commercial edition",
+      "status": "Released · v0.3.0",
       "line": "Your Windows. A clearer view.",
       "description": "Fine-tune classic Windows text sizes with reversible changes, named presets and a clearer view of everyday work.",
       "technologies": [
@@ -1244,7 +1244,7 @@
       "name": "Maintenance Goblin",
       "tier": 1,
       "category": "Tools",
-      "status": "Released · v0.2.0",
+      "status": "Released · v0.3.0",
       "line": "A useful little troublemaker.",
       "description": "Choose a Windows maintenance plan, watch live CPU, memory and storage readings, and follow each built-in task through clear progress and exportable logs.",
       "technologies": [
@@ -1256,7 +1256,7 @@
       "links": [
         {
           "label": "View release",
-          "url": "https://github.com/uxillary/maintenance-goblin/releases/latest"
+          "url": "https://github.com/uxillary/maintenance-goblin/releases/tag/v0.3.0"
         },
         {
           "label": "Visit website",
@@ -1388,7 +1388,7 @@
           "Selectable tasks with individual progress and outcomes",
           "Explained Windows tools and exportable reports"
         ],
-        "note": "The public release is v0.2.0. Source development may contain newer work."
+        "note": "The public release is v0.3.0 (unsigned). Screenshots show the earlier v0.2.0 interface."
       },
       "aliases": [],
       "discovery": [
@@ -1402,12 +1402,12 @@
           "Select tasks and follow their progress",
           "Export clear maintenance reports"
         ],
-        "note": "Screenshots show the published v0.2.0 interface. Source development may contain newer work.",
+        "note": "Current release: v0.3.0 (unsigned). Screenshots show the earlier v0.2.0 interface.",
         "summary": "Familiar Windows maintenance tools in one clear dashboard. Choose your tasks, watch live CPU, memory and storage readings, and follow progress through to an exportable report.",
         "links": [
           {
             "label": "View release",
-            "url": "https://github.com/uxillary/maintenance-goblin/releases/latest"
+            "url": "https://github.com/uxillary/maintenance-goblin/releases/tag/v0.3.0"
           },
           {
             "label": "Visit website",
