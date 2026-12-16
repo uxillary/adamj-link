@@ -1,129 +1,124 @@
 {
-  "generatedAt": "2026-12-15T09:28:29.600Z",
+  "generatedAt": "2026-12-16T05:33:30.739Z",
   "items": [
     {
-      "id": "30218683511",
-      "repo": "maintenance-goblin",
+      "id": "30301634672",
+      "repo": "automated",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/b654a80530f6e8d4cacfb637e7b56c7ce6c39500",
-      "shortRef": "b654a80",
+      "url": "https://github.com/uxillary/automated/commit/04c0e9d13795e5c4273f64cb3077a20897d1e23c",
+      "shortRef": "04c0e9d",
       "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
+        "description": "for all automated tasks",
+        "language": "JavaScript",
         "stars": 0
       },
       "commitMeta": {
-        "additions": 23,
-        "deletions": 23,
-        "filesChanged": 4
+        "additions": 146,
+        "deletions": 25,
+        "filesChanged": 9
       }
     },
     {
-      "id": "30215767031",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/cfd019fa9b577e572de44bf6c11a2dacb98338b0",
-      "shortRef": "cfd019f",
-      "timeAgo": "a day ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 402,
-        "deletions": 47,
-        "filesChanged": 16
-      }
-    },
-    {
-      "id": "30209123034",
-      "repo": "maintenance-goblin",
-      "title": "codex/dashboard-redesign",
-      "type": "Create",
-      "url": "https://github.com/uxillary/maintenance-goblin",
+      "id": "30298629286",
+      "repo": "adamj-link",
+      "title": "system-hero",
+      "type": "Delete",
+      "url": "https://github.com/uxillary/adamj-link",
       "shortRef": "",
       "timeAgo": "a day ago",
-      "summary": "Created branch",
+      "summary": "Deleted branch",
       "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
         "stars": 0
       }
     },
     {
-      "id": "30209122643",
-      "repo": "maintenance-goblin",
+      "id": "30296001609",
+      "repo": "adamj-link",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/d9298a92b5a9587764d2b275c514b81bf2ae0968",
-      "shortRef": "d9298a9",
+      "url": "https://github.com/uxillary/adamj-link/commit/ecfc6e69eaa329caa7a702f2d16bcbc25f56c638",
+      "shortRef": "ecfc6e6",
       "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
         "stars": 0
       },
       "commitMeta": {
-        "additions": 0,
+        "additions": 13,
+        "deletions": 13,
+        "filesChanged": 3
+      }
+    },
+    {
+      "id": "30293350488",
+      "repo": "adamj-link",
+      "title": "codex/rss-regression-guards",
+      "type": "Delete",
+      "url": "https://github.com/uxillary/adamj-link",
+      "shortRef": "",
+      "timeAgo": "a day ago",
+      "summary": "Deleted branch",
+      "repoMeta": {
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
+        "stars": 0
+      }
+    },
+    {
+      "id": "30287325606",
+      "repo": "adamj-link",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/adamj-link/commit/dbe2266488347254ebf667190a028fe6ff608568",
+      "shortRef": "dbe2266",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 268,
+        "deletions": 117,
+        "filesChanged": 21
+      }
+    },
+    {
+      "id": "30278495430",
+      "repo": "greg-ai",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/greg-ai/commit/dc8212483d20a7a3134675eac7e92068ce624402",
+      "shortRef": "dc82124",
+      "timeAgo": "2 days ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "A Scottish voice, kept human. Local recording, a private voice library and experiments with Qwen3-TTS.",
+        "language": "Python",
+        "stars": 2
+      },
+      "commitMeta": {
+        "additions": 15,
         "deletions": 0,
-        "filesChanged": 0
+        "filesChanged": 2
       }
     },
     {
-      "id": "30207737425",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/4ed861d576f4cdcf347af0a754adfd793b9e7cd2",
-      "shortRef": "4ed861d",
-      "timeAgo": "a day ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 29,
-        "deletions": 25,
-        "filesChanged": 7
-      }
-    },
-    {
-      "id": "30197112466",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/80c75acca80b6b302b2b4c0819a4336db4af50a0",
-      "shortRef": "80c75ac",
-      "timeAgo": "14 hours ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 32,
-        "deletions": 1,
-        "filesChanged": 1
-      }
-    },
-    {
-      "id": "30195450807",
+      "id": "30270117617",
       "repo": "zenplay",
       "title": "Commit",
       "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/9bf4b46e910f15d726231fe66b58cd2cb1d9d746",
-      "shortRef": "9bf4b46",
-      "timeAgo": "14 hours ago",
+      "url": "https://github.com/uxillary/zenplay/commit/f29dc045d8147109c106379c913aa8544410c78b",
+      "shortRef": "f29dc04",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -131,39 +126,19 @@
         "stars": 0
       },
       "commitMeta": {
-        "additions": 22,
-        "deletions": 2,
-        "filesChanged": 2
+        "additions": 16553,
+        "deletions": 307,
+        "filesChanged": 300
       }
     },
     {
-      "id": "30195294951",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/4ed861d576f4cdcf347af0a754adfd793b9e7cd2",
-      "shortRef": "4ed861d",
-      "timeAgo": "a day ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 29,
-        "deletions": 25,
-        "filesChanged": 7
-      }
-    },
-    {
-      "id": "30194503366",
+      "id": "30265097750",
       "repo": "maintenance-goblin",
       "title": "Commit",
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/8b31e71b6913e275ad435b9c229e5e1905daa6d4",
       "shortRef": "8b31e71",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -174,6 +149,26 @@
         "additions": 3,
         "deletions": 0,
         "filesChanged": 2
+      }
+    },
+    {
+      "id": "30246955928",
+      "repo": "zenplay",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/zenplay/commit/1dc00387fff97b420b30401775e59eebf8160744",
+      "shortRef": "1dc0038",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
+        "language": "JavaScript",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 1902,
+        "deletions": 0,
+        "filesChanged": 11
       }
     }
   ]
