@@ -1244,7 +1244,7 @@
       "name": "Maintenance Goblin",
       "tier": 1,
       "category": "Tools",
-      "status": "Released · v0.3.0",
+      "status": "Released · v0.3.1",
       "line": "A useful little troublemaker.",
       "description": "Choose a Windows maintenance plan, watch live CPU, memory and storage readings, and follow each built-in task through clear progress and exportable logs.",
       "technologies": [
@@ -1256,7 +1256,7 @@
       "links": [
         {
           "label": "View release",
-          "url": "https://github.com/uxillary/maintenance-goblin/releases/tag/v0.3.0"
+          "url": "https://github.com/uxillary/maintenance-goblin/releases/tag/v0.3.1"
         },
         {
           "label": "Visit website",
@@ -1293,46 +1293,46 @@
           {
             "id": "overview",
             "type": "image",
-            "title": "Maintenance overview",
-            "alt": "Maintenance overview — Maintenance Goblin",
-            "caption": "Published v0.2.0 interface: system overview and built-in Windows maintenance actions.",
-            "src": "/public/project-library/maintenance-goblin/gallery/overview-900.webp",
-            "width": 956,
-            "height": 748,
+            "title": "System overview",
+            "alt": "Maintenance Goblin v0.3.1 system overview with live metrics and the maintenance plan",
+            "caption": "v0.3.1 dashboard in simulation mode, showing live system usage and the selected maintenance tasks.",
+            "src": "/public/project-library/maintenance-goblin/gallery/hud-v0.3.1-900.webp",
+            "width": 1360,
+            "height": 920,
             "srcset": [
               {
-                "src": "/public/project-library/maintenance-goblin/gallery/overview-480.webp",
+                "src": "/public/project-library/maintenance-goblin/gallery/hud-v0.3.1-480.webp",
                 "width": 480,
-                "height": 376,
-                "bytes": 16656,
-                "sha256": "468e0d9254fcd36cf3c37da4c654c4440088d8eb3bb695ec53e99d62d80a0781"
+                "height": 325,
+                "bytes": 14356,
+                "sha256": "a6ed6b7c3ad5b4a8d96c1ccd297612a43cb5ec1f735520d7d70787c2535b212b"
               },
               {
-                "src": "/public/project-library/maintenance-goblin/gallery/overview-900.webp",
+                "src": "/public/project-library/maintenance-goblin/gallery/hud-v0.3.1-900.webp",
                 "width": 900,
-                "height": 704,
-                "bytes": 43632,
-                "sha256": "70438a66ab7a2cf284efbbd39a39cb05dc606da65a619cbabd5fef6d82984b1b"
+                "height": 609,
+                "bytes": 43412,
+                "sha256": "910a857a2b00341a52c9b0e412b5ff19620b351748ba9f612e799420230e31db"
               }
             ],
             "thumbnail": {
-              "src": "/public/project-library/maintenance-goblin/gallery/overview-thumb.webp",
+              "src": "/public/project-library/maintenance-goblin/gallery/hud-v0.3.1-thumb.webp",
               "width": 180,
-              "height": 141,
-              "bytes": 3566,
-              "sha256": "93d221fdf0786aa19fc74bc7ccf9a406322095e7f68fc48862748d9b2f966189"
+              "height": 122,
+              "bytes": 3110,
+              "sha256": "a37838ab5d43dca05264e86c6a736b532398e99d94efb6fcf120b282028387fa"
             },
             "full": {
-              "src": "/public/project-library/maintenance-goblin/gallery/overview-full.webp",
-              "width": 956,
-              "height": 748,
-              "bytes": 13278,
-              "sha256": "ef82d0a2de73114f969b4f4cd59e6fc28df92baedbec3ea853172d80f1b83e77"
+              "src": "/public/project-library/maintenance-goblin/gallery/hud-v0.3.1-full.webp",
+              "width": 1360,
+              "height": 920,
+              "bytes": 98654,
+              "sha256": "0bb7075be2978f47d5098869955cb758a0bfab9d25a6006ba1371aa7913c4c5b"
             },
             "provenance": {
-              "sourceUrl": "https://uxillary.github.io/maintenance-goblin/img/ui1.png",
+              "sourceUrl": "https://uxillary.github.io/maintenance-goblin/img/dashboard-v0.3.1.png",
               "clearance": "published-first-party",
-              "reviewedAt": "2026-12-10"
+              "reviewedAt": "2026-12-19"
             }
           },
           {
@@ -1388,7 +1388,7 @@
           "Selectable tasks with individual progress and outcomes",
           "Explained Windows tools and exportable reports"
         ],
-        "note": "The public release is v0.3.0 (unsigned). Screenshots show the earlier v0.2.0 interface."
+        "note": "Maintenance Goblin v0.3.1 is unsigned. The dashboard preview shows simulation mode."
       },
       "aliases": [],
       "discovery": [
@@ -1402,12 +1402,12 @@
           "Select tasks and follow their progress",
           "Export clear maintenance reports"
         ],
-        "note": "Current release: v0.3.0 (unsigned). Screenshots show the earlier v0.2.0 interface.",
+        "note": "Maintenance Goblin v0.3.1 is unsigned. The dashboard preview shows simulation mode.",
         "summary": "Familiar Windows maintenance tools in one clear dashboard. Choose your tasks, watch live CPU, memory and storage readings, and follow progress through to an exportable report.",
         "links": [
           {
             "label": "View release",
-            "url": "https://github.com/uxillary/maintenance-goblin/releases/tag/v0.3.0"
+            "url": "https://github.com/uxillary/maintenance-goblin/releases/tag/v0.3.1"
           },
           {
             "label": "Visit website",
