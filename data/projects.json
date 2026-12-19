@@ -1339,45 +1339,48 @@
             "id": "log",
             "type": "image",
             "title": "Maintenance log",
-            "alt": "Maintenance log — Maintenance Goblin",
-            "caption": "Published v0.2.0 interface: the maintenance log. Demonstration results are specific to the captured machine.",
-            "src": "/public/project-library/maintenance-goblin/gallery/log-900.webp",
-            "width": 954,
-            "height": 862,
+            "alt": "Maintenance Goblin v0.3.1 Session logs showing the results of six simulated tasks",
+            "caption": "v0.3.1 session log after six simulated maintenance tasks.",
+            "src": "/public/project-library/maintenance-goblin/gallery/logs-v0.3.1-900.webp",
+            "width": 1362,
+            "height": 953,
             "srcset": [
               {
-                "src": "/public/project-library/maintenance-goblin/gallery/log-480.webp",
+                "src": "/public/project-library/maintenance-goblin/gallery/logs-v0.3.1-480.webp",
                 "width": 480,
-                "height": 434,
-                "bytes": 15190,
-                "sha256": "5758ef52478bf07e95005d208ca7dffc7a9eedf0298788c921f972a977ea804e"
+                "height": 336,
+                "bytes": 12710,
+                "sha256": "e28e68deb050d028044972bb12ca5688f2eddf6c8773cb18a5099ebd95238e76"
               },
               {
-                "src": "/public/project-library/maintenance-goblin/gallery/log-900.webp",
+                "src": "/public/project-library/maintenance-goblin/gallery/logs-v0.3.1-900.webp",
                 "width": 900,
-                "height": 813,
-                "bytes": 45332,
-                "sha256": "713ad131d07b35ada65edb4857baf52c977089834a73b8f3c3ea1519994f8d30"
+                "height": 630,
+                "bytes": 38970,
+                "sha256": "5ddeb4f72ab2c534c5658dd4b9eeacce3d32ba84747bfdba7e32931046cd3fc4"
               }
             ],
             "thumbnail": {
-              "src": "/public/project-library/maintenance-goblin/gallery/log-thumb.webp",
+              "src": "/public/project-library/maintenance-goblin/gallery/logs-v0.3.1-thumb.webp",
               "width": 180,
-              "height": 163,
-              "bytes": 2538,
-              "sha256": "80a9e8ee69166ed0b01aba76490a96b7b56d560c61d70c44d0250c08c2562796"
+              "height": 126,
+              "bytes": 2030,
+              "sha256": "128a5e19c0eceecd9e6251dbd3e5b967f190f3e59829496dde4fa116f5d4a632"
             },
             "full": {
-              "src": "/public/project-library/maintenance-goblin/gallery/log-full.webp",
-              "width": 954,
-              "height": 862,
-              "bytes": 11636,
-              "sha256": "bde7e97c7a1592bfd25acb508dc62fad46812d52e81590c5361e913c6a4562c3"
+              "src": "/public/project-library/maintenance-goblin/gallery/logs-v0.3.1-full.webp",
+              "width": 1362,
+              "height": 953,
+              "bytes": 101376,
+              "sha256": "8b4b42cd81cfbb2526e88b304e629789d6fb884cad2afb90febb590f9f372b80"
             },
             "provenance": {
-              "sourceUrl": "https://uxillary.github.io/maintenance-goblin/img/ui2.png",
-              "clearance": "published-first-party",
-              "reviewedAt": "2026-12-10"
+              "sourceUrl": "https://github.com/uxillary/maintenance-goblin/releases/tag/v0.3.1",
+              "clearance": "owner-accepted-local-integration",
+              "publication": "owner-approved",
+              "publicationApprovedAt": "2026-12-19",
+              "captureDate": "2026-12-19",
+              "captureMode": "Published v0.3.1 Windows executable in simulation mode with isolated app data"
             }
           }
         ]
