@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-12-18T17:22:48.995Z",
+  "generatedAt": "2026-12-19T03:51:52.810Z",
   "items": [
+    {
+      "id": "24042417590",
+      "repo": "maintenance-goblin",
+      "title": "maintenance-goblin",
+      "type": "Release",
+      "url": "https://github.com/uxillary/maintenance-goblin",
+      "shortRef": "",
+      "timeAgo": "2 hours ago",
+      "summary": "Release",
+      "repoMeta": {
+        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
+        "language": "Python",
+        "stars": 0
+      }
+    },
     {
       "id": "30517449007",
       "repo": "zenplay",
@@ -8,7 +23,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/8eeccb6a2dc198fb4769f34126732eec329a737e",
       "shortRef": "8eeccb6",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -68,7 +83,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/1db3530da29a4eebfc9dddb66786cb13ba9dddc0",
       "shortRef": "1db3530",
-      "timeAgo": "3 days ago",
+      "timeAgo": "4 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -153,21 +168,6 @@
       "repoMeta": {
         "description": "ultra-light polished landing for Adam J",
         "language": "HTML",
-        "stars": 0
-      }
-    },
-    {
-      "id": "30328926698",
-      "repo": "maintenance-goblin",
-      "title": "codex/add-useful-free-tools-section-to-website",
-      "type": "Delete",
-      "url": "https://github.com/uxillary/maintenance-goblin",
-      "shortRef": "",
-      "timeAgo": "4 days ago",
-      "summary": "Deleted branch",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
         "stars": 0
       }
     }
