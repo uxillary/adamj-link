@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T16:30:29.841Z",
+  "generatedAt": "2026-12-20T03:39:45.404Z",
   "items": [
     {
       "id": "24042417590",
@@ -8,7 +8,7 @@
       "type": "Release",
       "url": "https://github.com/uxillary/maintenance-goblin",
       "shortRef": "",
-      "timeAgo": "14 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Release",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -23,7 +23,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/8eeccb6a2dc198fb4769f34126732eec329a737e",
       "shortRef": "8eeccb6",
-      "timeAgo": "2 days ago",
+      "timeAgo": "3 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
@@ -83,7 +83,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/zenplay/commit/1db3530da29a4eebfc9dddb66786cb13ba9dddc0",
       "shortRef": "1db3530",
-      "timeAgo": "4 days ago",
+      "timeAgo": "5 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
