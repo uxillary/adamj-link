@@ -8,7 +8,7 @@
       "tier": 1,
       "category": "Tools",
       "status": "Released · v0.3.0",
-      "line": "Your Windows. A clearer view.",
+      "line": "Fine-tune text sizes on Windows.",
       "description": "Fine-tune classic Windows text sizes with reversible changes, named presets and a clearer view of everyday work.",
       "technologies": [
         "Tauri 2",
@@ -236,7 +236,7 @@
       "tier": 1,
       "category": "Games",
       "status": "Playable PWA",
-      "line": "A little play. A calmer pace.",
+      "line": "Eight ad-free games you can play offline.",
       "description": "Eight familiar games in a calm, ad-free collection, with offline play, optional accounts and accessibility settings for a more comfortable pace.",
       "technologies": [
         "React",
@@ -448,7 +448,7 @@
       "tier": 1,
       "category": "Tools",
       "status": "In development",
-      "line": "A small spark. A living workshop.",
+      "line": "A desktop app for managing Monero mining.",
       "description": "A Windows-first Monero mining manager with transparent controls and a character-led workshop starring Squish.",
       "technologies": [
         "Tauri 2",
@@ -844,7 +844,7 @@
       "tier": 1,
       "category": "AI & audio",
       "status": "Developer preview",
-      "line": "Think. Build. Explore.",
+      "line": "Local AI chat and code review for your projects.",
       "description": "A local AI development companion for repository-aware chat, reviewed code edits and local Git workflows with Elma.",
       "technologies": [
         "Tauri 2",
@@ -1245,7 +1245,7 @@
       "tier": 1,
       "category": "Tools",
       "status": "Released · v0.3.1",
-      "line": "A useful little troublemaker.",
+      "line": "Windows maintenance tools in one app.",
       "description": "Choose a Windows maintenance plan, watch live CPU, memory and storage readings, and follow each built-in task through clear progress and exportable logs.",
       "technologies": [
         "Python",
@@ -1429,7 +1429,7 @@
       "tier": 1,
       "category": "AI & audio",
       "status": "Alpha · v0.1.0",
-      "line": "Find the moments that matter.",
+      "line": "Sort CCTV clips for review.",
       "description": "Review CCTV clips locally with AI-assisted sorting into Person Detected, Needs Review and No Person Detected. Inspect sampled evidence frames while the original footage stays untouched.",
       "technologies": [
         "Python",
@@ -1708,7 +1708,7 @@
       "tier": 2,
       "category": "Games",
       "status": "In development",
-      "line": "Extract. Bind. Ascend.",
+      "line": "Mine, craft and train creatures in a pixel-art RPG.",
       "description": "An occult industrial RPG of creatures, resources and buried power. Explore a fractured pixel-art frontier, reclaim corrupted creatures and build a crew for turn-based battles and idle production. Mine ore, fuel furnaces, craft equipment and restore an abandoned settlement, with one inventory connecting exploration, industry and trade.",
       "technologies": [
         "TypeScript",
@@ -1771,7 +1771,7 @@
         "workshop",
         "creative"
       ],
-      "latest": "A darker Faultline identity, corrupted creatures and a growing resource economy."
+      "latest": "Explore mines, rescue creatures and rebuild an old settlement."
     },
     {
       "id": "btc-m8k",
@@ -1779,8 +1779,8 @@
       "tier": 2,
       "category": "Games",
       "status": "Local prototype",
-      "line": "Insert nothing. Play free.",
-      "description": "A retro Bitcoin arcade with quick-play games, pixel characters and a little collection to make your own. Catch coins, time your next block, explore a free hourly roll and reveal a daily scratch card — all in a charcoal-and-orange world built around small wins.",
+      "line": "Quick arcade games with Bitcoin-themed challenges.",
+      "description": "A Bitcoin-themed arcade prototype. Catch coins, stack blocks, try the hourly roll or reveal a daily scratch card. You can also customise your avatar and arcade cabinet.",
       "latest": "A Bitcoin arcade with quick-play games, pixel characters and daily challenges.",
       "technologies": [
         "JavaScript",
@@ -1851,7 +1851,7 @@
       "tier": 2,
       "category": "Publishing",
       "status": "Book in progress",
-      "line": "Scots words. Big personality.",
+      "line": "An illustrated book of Scots words and slang.",
       "description": "An illustrated, humorous collection of Scots vocabulary and Scottish slang, currently in development.",
       "technologies": [
         "Canva authoring",
@@ -1902,7 +1902,7 @@
       "tier": 2,
       "category": "Publishing",
       "status": "Book & website",
-      "line": "Make sense of search.",
+      "line": "A practical guide to SEO.",
       "description": "A practical SEO book by A J Charles, paired with a learning website and a public experiment: can an SEO book use its own advice to rank?",
       "technologies": [
         "Astro",
@@ -1962,7 +1962,7 @@
       "tier": 2,
       "category": "Tools",
       "status": "Released · v1.1.0",
-      "line": "A clearer everyday Windows.",
+      "line": "A free tool for classic Windows text sizes.",
       "description": "A free portable utility for classic Windows font metrics, with a sample preview and restore controls.",
       "technologies": [
         "Python",
@@ -2044,7 +2044,7 @@
       "tier": 2,
       "category": "Web & design",
       "status": "Website",
-      "line": "Build. Understand. Explore.",
+      "line": "Browser tools for hex, binary and checksums.",
       "description": "Practical browser tools, guides and courses for exploring data and technical ideas. Hex Labs brings together utilities such as a hex-to-decimal converter, binary editor and checksum calculator with supporting learning material.",
       "technologies": [
         "Astro",
@@ -2116,7 +2116,7 @@
       "tier": 2,
       "category": "AI & audio",
       "status": "Research / prototype",
-      "line": "A voice, finding its shape.",
+      "line": "Experiments with Scottish accents in AI speech.",
       "description": "A personal exploration of Scottish speech and local voice AI, aiming to carry a speaker’s accent, rhythm and character into generated speech. Includes a guided recording studio and local synthesis experiments.",
       "technologies": [
         "Python",
@@ -2180,8 +2180,8 @@
       "tier": 2,
       "category": "Web & design",
       "status": "Website",
-      "line": "A place for the curious.",
-      "description": "A digital workshop for useful browser tools, project notes and unexpected discoveries.",
+      "line": "Browser tools, guides and project notes.",
+      "description": "I use 404cache to share browser tools, project notes and guides about building for the web.",
       "technologies": [
         "Next.js",
         "React",
@@ -2287,7 +2287,7 @@
       "tier": 3,
       "category": "Web & design",
       "status": "Public dashboard",
-      "line": "Your work. In motion.",
+      "line": "Dashboards for tracking GitHub projects.",
       "description": "GitHub-powered dashboards and automation for project metrics and website preview captures.",
       "technologies": [
         "Node.js",
@@ -2436,7 +2436,7 @@
       "tier": 3,
       "category": "Games",
       "status": "In development",
-      "line": "Trade. Collect. Explore.",
+      "line": "A browser game about trading in a fictional market.",
       "description": "A fictional browser market game with local progress, a playful economy and recovered-software minigames.",
       "technologies": [
         "React",
@@ -2510,7 +2510,7 @@
       "tier": 3,
       "category": "Tools",
       "status": "In development",
-      "line": "Small tools. Useful answers.",
+      "line": "Browser tools for everyday fixes and checks.",
       "description": "A growing collection of practical browser tools, fixes, diagnostics and generators. Working title.",
       "technologies": [
         "Astro",
@@ -2576,7 +2576,7 @@
       "tier": 3,
       "category": "Tools",
       "status": "Windows MVP",
-      "line": "Useful knowledge. No connection.",
+      "line": "Offline reference material and portable tools.",
       "description": "An offline-first knowledge and utility platform, currently focused on a portable Windows MVP.",
       "technologies": [
         "Electron",
@@ -2642,7 +2642,7 @@
       "tier": 3,
       "category": "Publishing",
       "status": "In development",
-      "line": "A little creative mischief.",
+      "line": "Draft and plan posts before you publish.",
       "description": "A local-first publishing workspace for draft variations, destination plans and creator-confirmed outcomes.",
       "technologies": [
         "React",
@@ -2709,7 +2709,7 @@
       "tier": 3,
       "category": "Web & design",
       "status": "Website",
-      "line": "Understand colour. Don’t just copy it.",
+      "line": "Learn how hex colour codes work.",
       "description": "Learn to read hexadecimal colour through 60 curated specimens, an interactive six-digit HEX reader, visual guides and palette collections. Explore RGB channels, compare colours and understand the structure behind each code.",
       "technologies": [
         "Astro",
@@ -2768,7 +2768,7 @@
       "tier": 3,
       "category": "AI & audio",
       "status": "Work in progress",
-      "line": "Three connected atmospheres.",
+      "line": "Three EPs in progress.",
       "description": "EP_01, EP_02 and EP_03: three related music projects collected as one series. Unreleased work in progress.",
       "technologies": [],
       "links": [],

@@ -66,9 +66,9 @@ const first=projects[0],firstMedia=first.media.gallery[0];
 // enhancement loads. Without JS these links open genuine full-size images.
 const initialGallery=`<div class="gallery-heading"><span class="gallery-title">${esc(firstMedia.title)}</span><a class="gallery-enlarge" href="${esc(firstMedia.full.src)}">Full screen ↗</a></div><figure><a class="gallery-stage" href="${esc(firstMedia.full.src)}"><img src="${esc(firstMedia.src)}" srcset="${esc([...firstMedia.srcset,firstMedia.full].map(v=>`${v.src} ${v.width}w`).join(', '))}" sizes="(max-width:600px) calc(100vw - 72px), (max-width:780px) 85vw, (max-width:1180px) 45vw, 660px" width="${firstMedia.width}" height="${firstMedia.height}" alt="${esc(firstMedia.alt)}" decoding="async" fetchpriority="high"></a><figcaption>${first.media.gallery.map((m,i)=>`<span class="gallery-caption-item${i===0?' is-current':''}"${i?' aria-hidden="true"':''}>${esc(m.caption)}</span>`).join('')}</figcaption></figure><div class="gallery-thumbs" style="--gallery-columns:3">${first.media.gallery.map(m=>`<a class="static-thumb" href="${esc(m.full.src)}"><img src="${esc(m.thumbnail.src)}" width="${m.thumbnail.width}" height="${m.thumbnail.height}" alt="" loading="lazy"><span>${esc(m.title)}</span></a>`).join('')}</div>`;
 const groups = [
-  ['featured','featured','01 / Selected work','Independent by design.','Six projects with a world of their own.'],
-  ['collection','collection','02 / The collection','More to discover.','Useful tools, curious ideas and creative work.'],
-  ['workshop','workshop','03 / In the workshop','Still taking shape.','A look at what’s being explored and built.']
+  ['featured','featured','01 / Selected work','Featured projects','Windows apps, browser games and local AI tools.'],
+  ['collection','collection','02 / The collection','More projects','Games, books, websites and tools.'],
+  ['workshop','workshop','03 / In the workshop','From the workshop','Early builds, experiments and side projects.']
 ];
 const sections = groups.map(([id,cls,kicker,title,description], i) => {
   const items = projects.filter(p => p.tier === i+1);
