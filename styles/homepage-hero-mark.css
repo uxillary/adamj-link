@@ -1,0 +1,119 @@
+.homepage-page .hero-with-mark {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 32px clamp(28px, 5vw, 72px);
+  min-height: auto;
+  padding-block: 54px 30px;
+}
+
+.hero-mark-art {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  min-width: 0;
+  border: 1px solid #252c28;
+  background: radial-gradient(ellipse at 75% 16%, #141b17, #090c0a 76%);
+}
+
+.hero-mark {
+  position: absolute;
+  right: -2%;
+  bottom: -15%;
+  width: 108%;
+  aspect-ratio: 1;
+}
+
+.hero-mark-stroke {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-mark-stroke-first {
+  clip-path: polygon(59% 0, 80% 0, 21% 100%, 0 100%);
+  /* The first stop meets the diagonal; the light fades into the same face. */
+  background:
+    linear-gradient(120.54deg,
+      #4b9f7d 37.11%,
+      #71dfb0 calc(37.11% + 1px),
+      #58ad8a calc(37.11% + 2.5px),
+      rgb(85 230 165 / .2) calc(37.11% + 4.5px),
+      transparent calc(37.11% + 7px)),
+    linear-gradient(124deg, #344039 8%, #202a24 49%, #0e1310 87%);
+}
+
+.hero-mark-stroke-second {
+  clip-path: polygon(90% 15%, 90% 51%, 66.7% 90%, 45.7% 90%);
+  background: linear-gradient(124deg, #343f38 20%, #26312b 58%, #111713 91%);
+}
+
+.hero-mark-stroke-third {
+  clip-path: polygon(100% 64.6%, 100% 100%, 79% 100%);
+  background: linear-gradient(124deg, #2c362f 38%, #222c25 74%, #141b16 100%);
+}
+
+.hero-browse-link {
+  display: flex;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+  padding: 12px 16px;
+  border-block: 1px solid var(--border);
+  background: color-mix(in srgb, var(--brand-ink) 4%, transparent);
+  color: var(--text);
+}
+
+.hero-browse-link:hover,
+.hero-browse-link:focus-visible {
+  background: color-mix(in srgb, var(--brand-ink) 9%, transparent);
+  color: var(--brand-ink);
+}
+
+.hero-browse-label {
+  font-size: clamp(18px, 2.1vw, 25px);
+  font-weight: 570;
+  letter-spacing: -.03em;
+}
+
+.hero-browse-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-soft);
+  font: 12px/1.4 var(--font-mono);
+  white-space: nowrap;
+}
+
+.hero-browse-arrow {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid currentColor;
+  color: var(--brand-ink);
+  font: 22px/1 system-ui, sans-serif;
+}
+
+@media (max-width: 720px) {
+  .homepage-page .hero-with-mark {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 23px;
+    padding-block: 30px 24px;
+  }
+
+  .homepage-page .hero-with-mark h1 {
+    font-size: clamp(34px, 8.4vw, 56px);
+  }
+
+  .hero-mark-art {
+    aspect-ratio: 5 / 3;
+  }
+
+  .hero-browse-link {
+    padding-inline: 12px;
+  }
+
+  .hero-browse-meta {
+    gap: 9px;
+  }
+}
