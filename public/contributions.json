@@ -1,6 +1,46 @@
 {
-  "generatedAt": "2026-12-25T04:39:16.603Z",
+  "generatedAt": "2026-12-25T18:18:44.836Z",
   "items": [
+    {
+      "id": "31243780208",
+      "repo": "font-size-tweak",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/font-size-tweak/commit/4a6590a03c06f54678b34a4dd952af65a901a997",
+      "shortRef": "4a6590a",
+      "timeAgo": "2 days ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
+        "language": "HTML",
+        "stars": 11
+      },
+      "commitMeta": {
+        "additions": 54,
+        "deletions": 15,
+        "filesChanged": 7
+      }
+    },
+    {
+      "id": "31242858381",
+      "repo": "font-size-tweak",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/font-size-tweak/commit/640e48ddae582b7a6b0be45aeb8a0ffd5bf3348d",
+      "shortRef": "640e48d",
+      "timeAgo": "2 days ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
+        "language": "HTML",
+        "stars": 11
+      },
+      "commitMeta": {
+        "additions": 158,
+        "deletions": 42,
+        "filesChanged": 13
+      }
+    },
     {
       "id": "24668998599",
       "repo": "font-size-tweak",
@@ -8,7 +48,7 @@
       "type": "Release",
       "url": "https://github.com/uxillary/font-size-tweak",
       "shortRef": "",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Release",
       "repoMeta": {
         "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
@@ -63,7 +103,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/20c5b4dafca9071e1597a80229e49a7203fda8e3",
       "shortRef": "20c5b4d",
-      "timeAgo": "6 days ago",
+      "timeAgo": "7 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -83,7 +123,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/2614f46545e3647a2e385782107fcd044e54b670",
       "shortRef": "2614f46",
-      "timeAgo": "6 days ago",
+      "timeAgo": "7 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -103,7 +143,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/maintenance-goblin/commit/bc495fde998fb0538e377ee28a5be4a63d181e85",
       "shortRef": "bc495fd",
-      "timeAgo": "6 days ago",
+      "timeAgo": "7 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
@@ -123,52 +163,12 @@
       "type": "Release",
       "url": "https://github.com/uxillary/maintenance-goblin",
       "shortRef": "",
-      "timeAgo": "6 days ago",
+      "timeAgo": "7 days ago",
       "summary": "Release",
       "repoMeta": {
         "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
         "language": "Python",
         "stars": 0
-      }
-    },
-    {
-      "id": "30517449007",
-      "repo": "zenplay",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/8eeccb6a2dc198fb4769f34126732eec329a737e",
-      "shortRef": "8eeccb6",
-      "timeAgo": "8 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
-        "language": "JavaScript",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 1652,
-        "deletions": 142,
-        "filesChanged": 46
-      }
-    },
-    {
-      "id": "30426404183",
-      "repo": "zenplay",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/zenplay/commit/ec03c0b83c8761cd4e9626c1210f3589bcf275b1",
-      "shortRef": "ec03c0b",
-      "timeAgo": "9 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Put the Feng Shui into your play. Complte ad-free, no fuss experience. Bringing the ultimate accessible experience to your classic gameplay experiences,  Nana, Granny and Grandad proof.",
-        "language": "JavaScript",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 1478,
-        "deletions": 24,
-        "filesChanged": 22
       }
     }
   ]
