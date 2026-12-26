@@ -1,6 +1,6 @@
 import {createProjectArtwork} from './project-artwork.js?v=autoplay1';
 import {mountMediaGallery} from './media-gallery.js?v=d1';
-import {escape,actions,tech,projectHref,renderProjectShowcase,renderFeaturedProject,libraryProject} from './project-details.js?v=shelves2';
+import {escape,actions,tech,projectHref,renderProjectShowcase,renderFeaturedProject,libraryProject} from './project-details.js?v=495ac45';
 
 (() => {
  const projects=JSON.parse(document.querySelector('#project-data').textContent).projects.map(libraryProject), byId=new Map(projects.map(p=>[p.id,p]));
