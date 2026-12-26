@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 180">
+  <title>GREG — Scottish voice AI</title>
+  <defs><linearGradient id="graphite" x2="0" y2="1"><stop stop-color="#25313f"/><stop offset="1" stop-color="#090c11"/></linearGradient></defs>
+  <rect width="120" height="180" fill="url(#graphite)"/>
+  <svg x="8" y="22" width="104" height="26" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 260"><defs><linearGradient id="metal" x1="0" y1="0" x2="0.2" y2="1"><stop stop-color="#f3f6fa"/><stop offset=".45" stop-color="#b8c3d0"/><stop offset="1" stop-color="#727c8a"/></linearGradient></defs><g fill="none" stroke="url(#metal)" stroke-width="25" stroke-linecap="square" stroke-linejoin="bevel"><path d="M224 62V48L204 28H66L46 48V202L66 222H204L224 202V138H146"/><path d="M304 222V28H448L474 54V108L448 134H304M398 134L478 222"/><path d="M724 28H554V222H724M554 126H696"/><path d="M994 62V48L974 28H836L816 48V202L836 222H974L994 202V138H916"/></g></svg>
+  <path d="M8 98v2m8-10v18m8-30v42m8-30v18m8-22v26m8-46v66m8-51v36m8-25v14m8-26v38m8-48v58m8-42v26m8-30v34m8-24v14m8-9v4" stroke="#a5dcfa" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="60" cy="154" r="5" fill="#ff8a72"/>
+</svg>

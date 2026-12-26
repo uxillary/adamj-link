@@ -18,7 +18,27 @@ for(const key of ['selected','building','creativeLinks']){
 const featured=get(plan.recentlyShipped),release=featured.lifecycle?.release;
 if(featured.lifecycle?.phase!=='alpha'||!release||!/^\d{4}-\d{2}-\d{2}$/.test(release.publishedAt)||!featured.links.some(l=>l.url===release.url))throw Error('Homepage release needs verified canonical alpha facts');
 if(!get(plan.book).publication?.purchaseUrl?.startsWith('https://'))throw Error('Missing canonical book destination');
-function artwork(p,slot){const c=p.media.cover,live=!!p.media.motion?.enabled,size=slot==='hero'?260:slot==='building'?100:230;return `<article class="project-capsule ${live?'character-capsule':''}" style="--project-accent:${p.accent}" data-home-project="${p.id}">${live?`<button type="button" class="cover" disabled data-character="${p.id}" data-surface="${slot}-${p.id}" aria-label="Select ${esc(p.name)} artwork" aria-pressed="false" aria-describedby="motion-help">`:`<a class="cover" href="${href(p)}" aria-label="Explore ${esc(p.name)}">`}<img src="${c.src}" srcset="${c.srcset.map(s=>`${s.src} ${s.width}w`).join(', ')}" sizes="${slot==='building'?'(max-width:600px) 60px, 100px':`(max-width:600px) 43vw, ${size}px`}" width="600" height="900" alt="${esc(c.alt)}" ${slot==='hero'?'':'loading="lazy"'} decoding="async"><span class="cover-fallback" hidden>${esc(p.name)}</span>${live?'</button>':'</a>'}<div class="card-label"><a href="${href(p)}"><strong>${esc(p.name)}</strong></a><span>${esc(p.status)}</span>${slot!=='hero'?`<p>${esc(slot==='building'?(p.latest||p.line):p.line)}</p>`:''}</div></article>`}
+function buildingCard(id) {
+  const p=get(id),c=p.media.cover,animated=p.media.motion?.enabled,images=p.media.gallery;
+  const card=plan.homeCards?.[id]||{};
+  const preview=card.preview||images[0],update=plan.updates[id]||p.line;
+  const poster=card.cover?`<img src="${esc(card.cover)}" width="300" height="450" loading="lazy" alt=""><span class="cover-fallback" hidden>${esc(p.name)}</span>`:`<img src="${esc(c.src)}" srcset="${c.srcset.map(s=>`${s.src} ${s.width}w`).join(', ')}" sizes="(max-width:600px) 80px, 110px" width="600" height="900" alt="" loading="lazy" decoding="async"><span class="cover-fallback" hidden>${esc(p.name)}</span>`;
+  const shots=images.map(m=>({src:m.full.src,alt:m.alt,caption:m.caption}));
+  if(card.preview)shots.unshift({src:preview.src,alt:preview.alt,caption:preview.caption});
+  return `<article class="project-capsule work-card${animated?' character-capsule':''}" style="--project-accent:${card.accent||p.accent}" data-home-project="${p.id}">
+    ${animated?`<button type="button" class="cover" disabled data-character="${p.id}" data-surface="building-${p.id}" aria-label="Select ${esc(p.name)} artwork" aria-pressed="false" aria-describedby="motion-help">${poster}</button>`:
+      `<a class="cover" href="${href(p)}" aria-label="Explore ${esc(p.name)}">${poster}</a>`}
+    <div class="work-copy">
+      <span class="work-state">${esc(p.status)}</span>
+      <h3><a href="${href(p)}">${esc(p.name)} <span aria-hidden="true">↗</span></a></h3>
+      <p>${esc(update)}</p>
+    </div>
+    ${preview?`<a class="work-preview" href="${esc(shots[0].src)}" data-shots="${esc(JSON.stringify(shots))}" aria-label="View ${esc(p.name)} screenshots" aria-haspopup="dialog">
+      <img src="${esc(preview.srcset?.[0].src||preview.src)}" alt="${esc(preview.alt)}" loading="lazy" decoding="async" width="${preview.width}" height="${preview.height}">
+      <span aria-hidden="true"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg>${shots.length}</span>
+    </a>`:''}
+  </article>`;
+}
 const iconPaths={
   branch:'<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 7v10m12-10c0 6-12 3-12 10"/>',
   download:'<path d="M12 3v12m-4-4 4 4 4-4M4 15v5h16v-5"/>',
@@ -44,19 +64,35 @@ function hero(){return `<section class="hero section hero-library hero-with-mark
 </section>`}
 function activity(){return `<section class="activity section" id="activity" aria-labelledby="activity-title"><div class="section-side"><h2 id="activity-title">Recent activity</h2></div><div class="activity-body"><div class="metric-strip" aria-label="Main statistics"><div class="metric"><span class="metric-icon">${icon('branch')}</span><strong id="lifetime-contributions">—</strong><span class="metric-label">GitHub contributions <small>lifetime</small></span></div><div class="metric"><span class="metric-icon">${icon('download')}</span><strong id="app-downloads-counter">—</strong><span class="metric-label">App downloads <small>released apps</small></span></div><div class="metric"><span class="metric-icon">${icon('video')}</span><strong id="youtube-counter">—</strong><span class="metric-label">Published videos <small>YouTube</small></span></div></div><div class="secondary-metrics" aria-label="More statistics"><div>${icon('eye')}<b id="views">—</b><span data-view-label>views in this browser</span></div><div>${icon('calendar')}<b id="gh-contributions">—</b><span>contributions / past year</span></div><div>${icon('book')}<b id="blog-counter">—</b><span>published blog posts</span></div><div>${icon('people')}<b id="subscriber-counter">—</b><span>YouTube subscribers</span></div></div><details class="activity-more"><summary><span>More numbers & public activity</span><span class="activity-expand-mark" aria-hidden="true">＋</span></summary><div class="activity-log"><div class="subhead"><h3>${icon('branch')} Recent GitHub activity</h3><button id="refreshContribs" type="button" aria-label="Refresh contributions">Refresh ↻</button></div><p class="activity-explainer">Recent updates from my public GitHub projects.</p><div id="ossList" aria-live="polite"><p>Loading public activity…</p></div><a class="text-link" href="https://github.com/uxillary">View all on GitHub ↗</a></div></details></div></section>`}
 function shipped() {
-  const p=get(plan.recentlyShipped),walkthrough=p.links.find(l=>l.label==='Watch walkthrough'),image=plan.walkthroughImage;
-  if(!walkthrough||!image?.src?.startsWith('/public/'))throw Error('Missing reviewed walkthrough or local thumbnail');
-  return `<section class="shipped section" id="shipped" aria-labelledby="shipped-title" style="--project-accent:${p.accent}">
-  <span id="now" class="section-anchor" aria-hidden="true"></span><span id="projects" class="section-anchor" aria-hidden="true"></span>
-  <div class="section-head"><div><p class="eyebrow">01 / Recently shipped</p><h2 id="shipped-title">Latest release</h2></div><span class="section-note">Public alpha · ${new Intl.DateTimeFormat('en-GB',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(p.lifecycle.release.publishedAt))}</span></div>
-  <div class="release-story"><div class="release-media"><div class="walkthrough-embed"><a class="walkthrough-launch" href="${esc(walkthrough.url)}" data-inline-walkthrough aria-label="Play ${esc(p.name)} walkthrough here"><img src="${esc(image.src)}" srcset="${image.srcset.map(v=>`${v.src} ${v.width}w`).join(', ')}" sizes="(max-width:600px) calc(100vw - 76px), 380px" width="${image.width}" height="${image.height}" alt="${esc(image.alt)}" loading="lazy" decoding="async"><span class="walkthrough-play" aria-hidden="true">▶</span><span class="walkthrough-label">Watch the walkthrough</span></a></div><a class="video-original" href="${esc(walkthrough.url)}" target="_blank" rel="noopener">Open on YouTube ↗</a></div>
-  <div class="release-copy"><p class="eyebrow">${esc(p.status)}</p><h3>${esc(p.name)}</h3><p class="release-line">${esc(p.line)}</p><p>${esc(p.description)}</p>
-  <div class="release-actions"><a class="primary-action" href="${p.lifecycle.release.url}" target="_blank" rel="noopener">Get the alpha ${arrow}</a><a class="quiet-action" href="${href(p)}">Project details →</a></div>
-  <details class="release-more"><summary>Features, setup & source <span aria-hidden="true">＋</span></summary><ul class="release-capabilities">${p.details.capabilities.map(c=>`<li>${esc(c)}</li>`).join('')}</ul><p>${esc(p.details.note)}</p><div class="release-fine"><a href="${p.links.find(l=>l.label==='Visit website').url}" target="_blank" rel="noopener">Project website ↗</a><a href="${p.links.find(l=>l.label==='View source').url}" target="_blank" rel="noopener">View source ↗</a><span>AI assistance. Results need human review.</span></div></details></div></div>
-  <div class="selected-work" id="selected"><p class="eyebrow">Other releases</p>${plan.selected.map(id=>{const q=get(id);return `<a class="selected-item" href="${href(q)}" style="--project-accent:${q.accent}"><img src="${q.media.cover.src}" width="54" height="81" loading="lazy" alt=""><span><strong>${esc(q.name)}</strong><small>${esc(q.line)}</small></span><span class="selected-state">${esc(q.status)}</span><span aria-hidden="true">↗</span></a>`}).join('')}</div></section>`;
+  const p=get(plan.recentlyShipped),walkthrough=p.links.find(l=>l.label==='Watch walkthrough');
+  if(!walkthrough)throw Error('Missing walkthrough link');
+  const items=[p,...plan.selected.map(get)].map(q=>{
+    const links=q===p
+      ? `<a href="${esc(release.url)}" target="_blank" rel="noopener" aria-label="Get the ${esc(q.name)} alpha on GitHub">Get alpha ${arrow}</a>
+         <a href="${esc(walkthrough.url)}" data-inline-walkthrough aria-haspopup="dialog"><span aria-hidden="true">▶</span> Walkthrough</a>`
+      : '';
+    return `<article class="release-item">
+      <a class="release-link" href="${href(q)}">
+        <img src="${esc(q.media.cover.src)}" width="48" height="72" alt="" loading="lazy">
+        <strong>${esc(q.name)} <span aria-hidden="true">↗</span></strong>
+        <small>${esc(q===p?'Sort CCTV clips locally for review.':q.line)}</small>
+      </a>
+      <div class="release-meta">${links||esc(q.status)}</div>
+    </article>`;
+  });
+  return `<section class="shipped section" id="shipped" aria-labelledby="shipped-title">
+    <span id="now" class="section-anchor" aria-hidden="true"></span><span id="projects" class="section-anchor" aria-hidden="true"></span>
+    <h2 id="shipped-title" class="eyebrow">01 / Releases</h2>
+    <div class="selected-work" id="selected">${items.join('')}</div>
+    <dialog class="walkthrough-dialog" aria-labelledby="walkthrough-title">
+      <header><h2 id="walkthrough-title">${esc(p.name)} walkthrough</h2><form method="dialog"><button autofocus>Close ×</button></form></header>
+      <div class="walkthrough-frame"></div>
+      <footer><a href="${esc(walkthrough.url)}" target="_blank" rel="noopener">Open on YouTube ↗</a></footer>
+    </dialog>
+  </section>`;
 }
-function building(){return `<section class="building section" id="building" aria-labelledby="building-title"><div class="section-head"><div><p class="eyebrow">02 / Currently building</p><h2 id="building-title">What I’m working on</h2></div><div><a class="text-link" href="/projects">See all projects ↗</a></div></div><div class="building-grid">${plan.building.map(id=>artwork(get(id),'building')).join('')}</div><p class="building-note">See each project page for screenshots, more details and any available links.</p></section>`}
-function writing(){const book=get(plan.book);return `<section class="writing section" id="writing" aria-labelledby="writing-title"><div class="section-head"><div><p class="eyebrow">03 / Blog & books</p><h2 id="writing-title">Writing &amp; updates</h2></div><div class="writing-actions"><button id="refreshPosts" type="button">Refresh posts ↻</button><a class="text-link" href="${get('infinite-curios').links[0].url}">All writing ↗</a></div></div><div class="writing-grid"><div class="writing-posts"><p class="eyebrow">Latest from 404cache</p><div id="blogList" class="writing-post-list"><p>Loading the latest posts…</p></div><noscript><p><a href="https://infinite-curios.pages.dev">Read the latest writing at 404cache ↗</a></p></noscript></div><aside class="book-story"><a href="${href(book)}"><img src="${plan.bookImage.src}" width="${plan.bookImage.width}" height="${plan.bookImage.height}" loading="lazy" alt="${esc(plan.bookImage.alt)}"></a><div><p class="eyebrow">On the bookshelf</p><h3>${esc(book.name)}</h3><p>${esc(book.description)}</p><a class="text-link" href="${book.publication.purchaseUrl}">Find the book ↗</a></div></aside></div><div class="creative-line"><span class="eyebrow">Books & music</span>${plan.creativeLinks.map(id=>{const p=get(id);return `<a href="${href(p)}">${esc(p.name)} <span>${esc(p.status)}</span> ↗</a>`}).join('')}</div></section>`}
+function building(){return `<section class="building section" id="building" aria-labelledby="building-title"><div class="section-head"><div><p class="eyebrow">02 / In progress</p><h2 id="building-title">What I’m working on</h2></div><div><a class="text-link" href="/projects">All ${data.length} projects ↗</a></div></div><div class="building-grid">${plan.building.map(buildingCard).join('')}</div></section>`}
+function writing(){const book=get(plan.book);return `<section class="writing section" id="writing" aria-labelledby="writing-title"><div class="section-head"><div><p class="eyebrow">03 / Blog & books</p><h2 id="writing-title">Writing &amp; updates</h2></div><div class="writing-actions"><button id="refreshPosts" type="button">Refresh posts ↻</button><a class="text-link" href="${get('infinite-curios').links[0].url}">All writing ↗</a></div></div><div class="writing-grid"><div class="writing-posts"><p class="eyebrow">Latest from 404cache</p><div id="blogList" class="writing-post-list"><p>Loading the latest posts…</p></div><noscript><p><a href="https://infinite-curios.pages.dev">Read the latest writing at 404cache ↗</a></p></noscript></div><aside id="get-optimized" class="book-story"><a href="${href(book)}"><img src="${plan.bookImage.src}" width="${plan.bookImage.width}" height="${plan.bookImage.height}" loading="lazy" alt="${esc(plan.bookImage.alt)}"></a><div><h3><a href="${href(book)}">${esc(book.name)}</a></h3><p><a href="${esc(book.links[0].url)}">${esc(book.line)} ↗</a></p><a class="text-link" href="${book.publication.purchaseUrl}">Amazon ↗</a></div></aside></div><div class="creative-line"><span class="eyebrow">Books &amp; audio</span>${plan.creativeLinks.map(id=>{const p=get(id),card=plan.homeCards?.[id]||{};return `<a href="${href(p)}"><img src="${esc(card.cover||p.media.cover.src)}" width="30" height="45" loading="lazy" alt=""><span>${esc(card.name||p.name)}<small>${esc(card.status||p.status)}</small></span></a>`}).join('')}</div></section>`}
 const records=[...new Set(plan.building)].map(get).filter(p=>p.media.motion).map(p=>({id:p.id,name:p.name,motion:p.media.motion}));
 const replacements={HERO:hero(),ACTIVITY:activity(),SHIPPED:shipped(),BUILDING:building(),WRITING:writing(),ARTWORK_DATA:JSON.stringify(records).replace(/</g,'\\u003c')};
 let result=read('homepage/homepage.template.html');

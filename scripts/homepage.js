@@ -12,10 +12,12 @@ button.addEventListener('click',()=>{enabled=!enabled;if(enabled){if(mode==='off
 document.addEventListener('artworkstatechange',sync);player.reduced.addEventListener('change',()=>{if(!player.reduced.matches&&enabled){const target=selected||preferred();if(target)player.play(target,{source:selected?'explicit':'hover'})}sync()});const intentObserver=new IntersectionObserver(()=>{if(enabled&&!player.desired&&!selected){const candidate=preferred();if(candidate)player.play(candidate,{source:'hover'})}},{threshold:.05});for(const s of surfaces)intentObserver.observe(s.root);sync();
 for(const image of document.querySelectorAll('.cover>img')){const fail=()=>{image.hidden=true;const fallback=image.nextElementSibling;if(fallback)fallback.hidden=false};image.addEventListener('error',fail);if(image.complete&&!image.naturalWidth)fail();}
 const view=document.querySelector('#views'),viewLabel=document.querySelector('[data-view-label]');function viewSource(){viewLabel.textContent=view.parentElement.title==='Global views'?'homepage views':'views in this browser'}new MutationObserver(viewSource).observe(view.parentElement,{attributes:true,attributeFilter:['title']});viewSource();
-// Inline, click-to-load player: the local thumbnail avoids third-party requests
-// until the visitor chooses the video. The ordinary YouTube link works without JS.
+// Load YouTube only when the walkthrough is requested. Closing stops playback.
+const walkthrough=document.querySelector('.walkthrough-dialog');
+const playerHost=walkthrough.querySelector('.walkthrough-frame');
+walkthrough.addEventListener('close',()=>playerHost.replaceChildren());
 for(const link of document.querySelectorAll('[data-inline-walkthrough]'))link.addEventListener('click',event=>{
-  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  if(!walkthrough.showModal||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
   const id=new URL(link.href).searchParams.get('v');
   if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))return;
   event.preventDefault();
@@ -25,6 +27,41 @@ for(const link of document.querySelectorAll('[data-inline-walkthrough]'))link.ad
   frame.allow='encrypted-media; picture-in-picture';
   frame.referrerPolicy='strict-origin-when-cross-origin';
   frame.allowFullscreen=true;frame.tabIndex=0;
-  link.closest('.walkthrough-embed').replaceChildren(frame);
-  frame.focus({preventScroll:true});
+  playerHost.replaceChildren(frame);
+  walkthrough.showModal();
+});
+
+// Enhance the full-size image links with one shared viewer for current work.
+const viewer=document.querySelector('.work-viewer');
+const image=viewer.querySelector('img'),controls=viewer.querySelector('.viewer-footer > div');
+let shots=[],position=0,projectName='';
+function showShot(offset){
+  position=(position+offset+shots.length)%shots.length;
+  const shot=shots[position];
+  viewer.querySelector('#work-viewer-title').textContent=projectName+' · '+(position+1)+' / '+shots.length;
+  image.alt=shot.alt;
+  image.src=shot.src;
+  viewer.querySelector('.viewer-caption').textContent=shot.caption;
+  viewer.querySelector('.viewer-original').href=shot.src;
+}
+for(const link of document.querySelectorAll('.work-preview')){
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.shiftKey||event.altKey||event.metaKey||!viewer.showModal)return;
+    event.preventDefault();
+    shots=JSON.parse(link.dataset.shots);
+    projectName=link.closest('.work-card').querySelector('h3 a').firstChild.textContent.trim();
+    position=0;
+    controls.hidden=shots.length===1;
+    showShot(0);
+    viewer.showModal();
+  });
+}
+controls.firstElementChild.addEventListener('click',()=>showShot(-1));
+controls.lastElementChild.addEventListener('click',()=>showShot(1));
+viewer.querySelector('.viewer-close').addEventListener('click',()=>viewer.close());
+viewer.addEventListener('keydown',event=>{
+  if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
+    event.preventDefault();
+    showShot(event.key==='ArrowLeft'?-1:1);
+  }
 });

@@ -17,8 +17,7 @@
       <div class="post-card ${index === 0 ? 'post-card-featured' : 'post-card-secondary'} border border-zinc-800/60 overflow-hidden animate-pulse shrink-0 snap-start">
         <div class="p-4">
           <div class="h-3 w-24 mb-2 bg-white/10"></div>
-          <div class="h-4 w-3/4 mb-2 bg-white/10"></div>
-          <div class="h-3 w-5/6 bg-white/10"></div>
+          <div class="h-4 w-3/4 bg-white/10"></div>
         </div>
       </div>
     `).join('');
@@ -41,7 +40,6 @@
               <div class="p-4 flex flex-col">
                 <div class="post-meta"><span>${date}</span>${cat}</div>
                 <h3 class="text-lg font-semibold leading-tight">${it.title}</h3>
-                <p class="mt-2 text-sm text-zinc-400/90 line-clamp-2">${it.summary || ''}</p>
                 <span class="post-arrow" aria-hidden="true"><span>↗</span></span>
               </div>
             </a>

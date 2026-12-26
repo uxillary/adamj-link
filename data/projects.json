@@ -2606,8 +2606,8 @@
       "tier": 2,
       "category": "Publishing",
       "status": "Book & website",
-      "line": "A practical guide to SEO.",
-      "description": "A practical SEO book by A J Charles, paired with a learning website and a public experiment: can an SEO book use its own advice to rank?",
+      "line": "16 free SEO lessons and 3 tools",
+      "description": "I turned my SEO book into a free course. Pick a page of your own and improve it as you go.",
       "technologies": [
         "Astro",
         "TypeScript",
@@ -2617,7 +2617,11 @@
       "links": [
         {
           "label": "Visit website",
-          "url": "https://get-optimized.pages.dev"
+          "url": "https://get-optimized.pages.dev/"
+        },
+        {
+          "label": "Try the tools",
+          "url": "https://get-optimized.pages.dev/tools/"
         },
         {
           "label": "View book",
@@ -2642,73 +2646,222 @@
           ],
           "width": 600,
           "height": 900,
-          "alt": "Get Optimized project cover",
+          "alt": "Get Optimized by A J Charles",
           "fit": "contain"
         },
         "motion": null,
         "gallery": [
           {
-            "id": "learn",
+            "id": "overview",
             "type": "image",
-            "title": "Learning hub",
-            "alt": "Get Optimized learning site with a diagram of a search result",
-            "caption": "The six-level SEO course and its case studies.",
-            "src": "/public/project-library/get-optimized/gallery/learn-900.webp",
+            "title": "Homepage",
+            "alt": "Get Optimized book cover beside the free SEO course and links to the tools, dictionary and case studies.",
+            "caption": "The book and its free companion site.",
+            "src": "/public/project-library/get-optimized/gallery/overview-900.webp",
+            "width": 1440,
+            "height": 810,
+            "srcset": [
+              {
+                "src": "/public/project-library/get-optimized/gallery/overview-480.webp",
+                "width": 480,
+                "height": 270,
+                "bytes": 17354,
+                "sha256": "9a9cd93f068b3b1aa274b91b3936bf867e6627c0c8899174365e9576abe8413b"
+              },
+              {
+                "src": "/public/project-library/get-optimized/gallery/overview-900.webp",
+                "width": 900,
+                "height": 506,
+                "bytes": 51102,
+                "sha256": "2c7580f195ece00227ff45f1e6063e88bf014c9afce65ca9e67965e670ebc3cd"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/get-optimized/gallery/overview-thumb.webp",
+              "width": 192,
+              "height": 108,
+              "bytes": 4640,
+              "sha256": "72347a59487c277ee16819111ae13e9ac3b20830af63a41ae5dc1c4650b20c6a"
+            },
+            "full": {
+              "src": "/public/project-library/get-optimized/gallery/overview-full.webp",
+              "width": 1440,
+              "height": 810,
+              "bytes": 89010,
+              "sha256": "28b3ad66e8612c898dd1a7d00c534a51c9c167cfbf67c70205fe3fcab53477f4"
+            },
+            "provenance": {
+              "sourceProject": "Get Optimized",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "Local Astro build /",
+              "publicationApprovedAt": "2026-12-26"
+            }
+          },
+          {
+            "id": "lessons",
+            "type": "image",
+            "title": "Lesson map",
+            "alt": "Six illustrated topics above the SEO lessons and a progress bar.",
+            "caption": "Work through the lessons in order or jump to a topic.",
+            "src": "/public/project-library/get-optimized/gallery/lessons-900.webp",
             "width": 1440,
             "height": 900,
             "srcset": [
               {
-                "src": "/public/project-library/get-optimized/gallery/learn-480.webp",
+                "src": "/public/project-library/get-optimized/gallery/lessons-480.webp",
                 "width": 480,
                 "height": 300,
-                "bytes": 11244,
-                "sha256": "a029305343197a6f2cbdecf6e709a2ea8762025a6d12667cf2b102af626f277d"
+                "bytes": 17128,
+                "sha256": "14fb2dc5c53e4ea917278cc9e60e2df769d462573e0d9b0af4d462707b5ac0aa"
               },
               {
-                "src": "/public/project-library/get-optimized/gallery/learn-900.webp",
+                "src": "/public/project-library/get-optimized/gallery/lessons-900.webp",
                 "width": 900,
                 "height": 563,
-                "bytes": 34006,
-                "sha256": "c12967d9b363d38639eca2c583d05882f1d811d06af62bbfff4c180378faab27"
+                "bytes": 52186,
+                "sha256": "8df415205451fb429161da41c1dd8fd7174652f2d13f0389d1d980b7d51f604f"
               }
             ],
             "thumbnail": {
-              "src": "/public/project-library/get-optimized/gallery/learn-thumb.webp",
+              "src": "/public/project-library/get-optimized/gallery/lessons-thumb.webp",
               "width": 192,
               "height": 120,
-              "bytes": 3236,
-              "sha256": "7901b13c8a5fcb437d6bb937f0c46a6927ef10abbd4d66fc905b21fade33ed73"
+              "bytes": 4320,
+              "sha256": "3e625ef31cd16dc90e2a196872a845c8e45b8d3555947822bdcc31ce4e1e9710"
             },
             "full": {
-              "src": "/public/project-library/get-optimized/gallery/learn-full.webp",
+              "src": "/public/project-library/get-optimized/gallery/lessons-full.webp",
               "width": 1440,
               "height": 900,
-              "bytes": 56868,
-              "sha256": "0b4a3e51169040da910d525513b70153f0f99e25e40122b8eefc83f8f005eb4f"
+              "bytes": 97462,
+              "sha256": "7139ef7d28db877c94ecdcf56bb2afc87bbd7f3c62083bc546cfc4758f55c002"
             },
             "provenance": {
-              "sourceUrl": "https://get-optimized.pages.dev/",
-              "clearance": "public-site-capture",
-              "reviewedAt": "2026-12-26"
+              "sourceProject": "Get Optimized",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "Local Astro build /learn/",
+              "publicationApprovedAt": "2026-12-26"
+            }
+          },
+          {
+            "id": "metadata",
+            "type": "image",
+            "title": "Metadata Builder",
+            "alt": "A draft title and description for Get Optimized alongside a search result preview.",
+            "caption": "Preview how a title and description could appear in search.",
+            "src": "/public/project-library/get-optimized/gallery/metadata-900.webp",
+            "width": 1440,
+            "height": 900,
+            "srcset": [
+              {
+                "src": "/public/project-library/get-optimized/gallery/metadata-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 14192,
+                "sha256": "e2148717a871d5733e2fae0e2336b73d238fbcdb36bef18edce718be2cc12c0d"
+              },
+              {
+                "src": "/public/project-library/get-optimized/gallery/metadata-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 47264,
+                "sha256": "7febcf66af4606eec43776c43401729426722d35bcbf65f5197bf64031bf3770"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/get-optimized/gallery/metadata-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 3476,
+              "sha256": "0effa2449d2e4bbbcfab262574d2f4ea1616fdb35126253ad833b81645105c48"
+            },
+            "full": {
+              "src": "/public/project-library/get-optimized/gallery/metadata-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 87758,
+              "sha256": "121d86860509045b0013c3ac1f6bad16cc7a15fb352ba1b156e6c014150e8164"
+            },
+            "provenance": {
+              "sourceProject": "Get Optimized",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "Local Astro build /tools/metadata-builder/#homepage",
+              "publicationApprovedAt": "2026-12-26"
+            }
+          },
+          {
+            "id": "study",
+            "type": "image",
+            "title": "Case study",
+            "alt": "A line chart of cumulative GitHub release downloads for Font Size Tweak with seven-day and thirty-day changes.",
+            "caption": "The Font Size Tweak study tracks downloads separately from search traffic.",
+            "src": "/public/project-library/get-optimized/gallery/study-900.webp",
+            "width": 1440,
+            "height": 900,
+            "srcset": [
+              {
+                "src": "/public/project-library/get-optimized/gallery/study-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 10174,
+                "sha256": "9dc2a03cf30e2ee4b1af68cd05ac0605fbae50549590f9b5d06a23ddae7e0f7d"
+              },
+              {
+                "src": "/public/project-library/get-optimized/gallery/study-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 34830,
+                "sha256": "708a3bfc81c1a8fe8d8cf71423259a7b55df8ebcb1f3ba7b672fc9f4020f89f9"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/get-optimized/gallery/study-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 2498,
+              "sha256": "1ac1dfcb0a8a34ee3bd73acfb418541c254bf8e0618d1c9a6f153c4f2c0fa88d"
+            },
+            "full": {
+              "src": "/public/project-library/get-optimized/gallery/study-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 65114,
+              "sha256": "84c1f40f2db52421a72ed1d103c4004a2d24f1f3b758690e58c871096dbc8a78"
+            },
+            "provenance": {
+              "sourceProject": "Get Optimized",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "Local Astro build /lab/font-size-tweak/",
+              "publicationApprovedAt": "2026-12-26"
             }
           }
         ]
       },
       "details": {
         "capabilities": [
-          "Six levels of practical SEO lessons",
-          "Case studies, including Font Size Tweak"
+          "16 lessons across six levels, with progress saved in your browser",
+          "Preview search results, map internal links and check a page before publishing",
+          "Look up 62 SEO terms and follow the Font Size Tweak case study"
         ],
         "note": ""
       },
       "aliases": [],
       "discovery": [
-        "creative"
+        "creative",
+        "web"
       ],
       "publication": {
         "purchaseUrl": "https://www.amazon.co.uk/dp/B0F9B2MN62"
       },
-      "summary": "Can an SEO book rank using its own advice? I’m testing it on the companion site."
+      "summary": "I turned my SEO book into a free course. Pick a page of your own and improve it as you go."
     },
     {
       "id": "font-size-tweak-free",

@@ -6,13 +6,15 @@
     "zenplay"
   ],
   "building": [
-    "ember",
-    "aiide-elma",
     "blackvein",
-    "btc-m8k"
+    "btc-m8k",
+    "tease",
+    "aiide-elma"
   ],
   "book": "get-optimized",
   "creativeLinks": [
+    "zenplay-books",
+    "gregg-ai",
     "pure-scottish",
     "ep-series"
   ],
@@ -44,5 +46,29 @@
       }
     ]
   },
-  "heroMode": "project-library"
+  "heroMode": "project-library",
+  "updates": {
+    "blackvein": "I’m building the chapter where you find Ember in a village overtaken by corruption.",
+    "btc-m8k": "Six arcade games and a weekly heist where you dodge your own past moves.",
+    "tease": "Write one post, tailor it for each site and plan the week in a calendar.",
+    "aiide-elma": "Elma can suggest an edit to a local file and show you exactly what would change."
+  },
+  "homeCards": {
+    "tease": {
+      "cover": "/public/homepage-media/tease.svg",
+      "accent": "#ff70b6",
+      "preview": {
+        "src": "/public/homepage-media/tease-planner.webp",
+        "alt": "Tease calendar with a draft post planned for Sunday",
+        "caption": "Planner · Sample post and calendar. Publishing is manual.",
+        "width": 1260,
+        "height": 830
+      }
+    },
+    "gregg-ai": {
+      "cover": "/public/homepage-media/greg-voice.svg",
+      "name": "GREG",
+      "status": "Scottish voice AI"
+    }
+  }
 }
