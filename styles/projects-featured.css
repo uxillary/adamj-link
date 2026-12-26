@@ -1,13 +1,11 @@
 /* Selected D composition. Shared shell, cards, gallery and motion stay reusable. */
-.project-library-d .feature-stage{scroll-margin-top:100px;margin-bottom:14px}
+.project-library-d .feature-stage{scroll-margin-top:8px;margin-bottom:14px}
 .project-library-d .feature-frame{display:grid;grid-template-columns:minmax(230px,.95fr) minmax(320px,1.65fr) 140px;gap:24px;padding:27px;align-items:center}
 .project-library-d .feature-copy{min-width:0}
 .project-library-d .feature-copy h3{font-size:33px;margin:12px 0 14px;line-height:1.15;overflow-wrap:anywhere}
-.project-library-d .feature-line{font-size:15px;color:var(--text);line-height:1.6}
-.project-library-d .feature-platform{font:9px/1.6 var(--font-mono);color:var(--text-soft);margin-top:9px}
-.project-library-d .feature-status{display:inline-block;font-size:10px;padding:3px 8px;background:color-mix(in srgb,var(--project-accent) 9%,var(--surface));border-radius:var(--radius-control);margin:12px 0 0;color:var(--project-ink)}
-.project-library-d .feature-copy .description{font-size:12px;line-height:1.85;margin:13px 0 15px}
-.project-library-d .feature-facts{list-style:none;padding:0;margin:16px 0 18px;color:var(--text-soft);font-size:11px;line-height:1.7}
+.project-library-d .feature-status{display:inline-block;font-size:10px;padding:3px 8px;background:color-mix(in srgb,var(--project-accent) 9%,var(--surface));border-radius:var(--radius-control);margin:0;color:var(--project-ink)}
+.project-library-d .feature-copy .description{font-size:15px;line-height:1.6;margin:16px 0 12px;color:var(--text)}
+.project-library-d .feature-facts{list-style:none;padding:0;margin:16px 0 18px;color:var(--text-soft);font-size:13px;line-height:1.6}
 .project-library-d .feature-facts li{position:relative;padding-left:15px;margin:5px 0}
 .project-library-d .feature-facts li::before{content:'·';position:absolute;left:0;color:var(--project-ink);font-size:18px;line-height:1.05}
 .project-library-d .feature-copy .detail-actions{gap:8px 17px;margin:18px 0 8px}
@@ -49,14 +47,19 @@
 .project-library-d .is-feature .gallery-stage img{box-shadow:none}
 .project-library-d .is-feature figcaption{font-size:10px;line-height:1.65;min-height:0;padding:10px 0 13px}
 .project-library-d .is-feature .gallery-thumbs{display:grid;grid-template-columns:repeat(var(--gallery-columns),minmax(0,1fr));gap:8px}
-.project-library-d .is-feature .gallery-thumbs button{display:grid;grid-template-rows:45px auto;gap:7px;width:100%;min-height:76px;padding:7px;font-size:9px;background:color-mix(in srgb,var(--surface) 65%,var(--surface-raised))}
-.project-library-d .is-feature .gallery-thumbs img{height:45px;margin:0}
+.project-library-d .is-feature .gallery-thumbs button{display:grid;grid-template-rows:58px auto;gap:6px;width:100%;min-height:76px;padding:5px;font-size:10px;background:color-mix(in srgb,var(--surface) 65%,var(--surface-raised))}
+.project-library-d .is-feature .gallery-thumbs img{height:58px;margin:0;object-fit:cover;object-position:center}
 .project-library-d .is-feature .gallery-thumbs span{line-height:1.4}
-.project-library-d .is-feature .gallery-thumbs button[aria-pressed=true]{box-shadow:none}
+.project-library-d .is-feature .gallery-thumbs button[aria-pressed=true]{box-shadow:inset 0 -2px var(--project-ink)}
+.project-library-d .panel-gallery .gallery-stage{height:clamp(210px,25vw,330px)}
+.project-library-d .panel-gallery .gallery-thumbs button{display:block;min-height:44px;padding:3px}
+.project-library-d .panel-gallery .gallery-thumbs img{height:48px}
+.project-library-d .panel-gallery .gallery-thumbs span{display:none}
+.project-library-d .panel-gallery figcaption{padding-bottom:6px}
 @media(max-width:1180px){
  .project-library-d .feature-frame{grid-template-columns:minmax(200px,1fr) minmax(260px,1.4fr) 115px;gap:20px;padding:23px}
- .project-library-d .feature-copy h3{font-size:29px}.project-library-d .feature-copy .description{font-size:11px}
- .project-library-d .feature-facts{font-size:10px}.project-library-d .feature-context{gap:17px}
+ .project-library-d .feature-copy h3{font-size:29px}.project-library-d .feature-copy .description{font-size:14px}
+ .project-library-d .feature-facts{font-size:12px}.project-library-d .feature-context{gap:17px}
  .project-library-d .is-feature .gallery-stage{height:292px;max-height:292px}
  .project-library-d .grid-1{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
  .project-library-d .grid-3{gap:18px}.project-library-d .grid-3 :is(.cover,.card-label){max-width:98px}
@@ -69,12 +72,12 @@
  .project-library-d .feature-context .tech-list{max-width:none}
 }
 @media(max-width:600px){
- .project-library-d .feature-frame{position:relative;grid-template-columns:minmax(0,1fr);padding:16px;gap:14px}
- .project-library-d .feature-heading{min-height:96px;padding-right:78px}
+ .project-library-d .feature-frame{position:relative;grid-template-columns:minmax(0,1fr);padding:16px;gap:8px}
+ .project-library-d .feature-heading{min-height:92px;padding-right:78px}
  .project-library-d .feature-poster{position:absolute;top:16px;right:16px;width:64px;grid-column:auto;grid-row:auto}
- .project-library-d .feature-copy h3{font-size:24px;margin:8px 0 6px}.project-library-d .feature-line{font-size:12px;line-height:1.5}
- .project-library-d .feature-copy .description{font-size:12px;line-height:1.65;margin:10px 0}.project-library-d .feature-platform{font-size:10px;margin-top:4px}
- .project-library-d .feature-status{font-size:10px;margin-top:7px}.project-library-d .feature-facts{margin:8px 0 10px;font-size:11px}
+ .project-library-d .feature-copy h3{font-size:24px;margin:8px 0 6px}
+ .project-library-d .feature-copy .description{font-size:12px;line-height:1.65;margin:10px 0}
+ .project-library-d .feature-status{font-size:10px;margin-top:2px}.project-library-d .feature-facts{margin:8px 0 10px;font-size:11px}
  .project-library-d .feature-facts li{padding-left:10px;margin:3px 0}.project-library-d .feature-context>p{font-size:10px;line-height:1.6}
  .project-library-d .feature-context{padding-top:10px;gap:7px}.project-library-d .feature-context .tech-list span{font-size:9px}
  .project-library-d .feature-copy .detail-actions{font-size:11px;gap:4px 12px;margin:12px 0 2px}

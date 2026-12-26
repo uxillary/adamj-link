@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-12",
+  "reviewedAt": "2026-12-26",
   "projects": [
     {
       "id": "font-size-tweak-pro",
@@ -57,149 +57,148 @@
         },
         "gallery": [
           {
-            "id": "home",
-            "type": "image",
-            "title": "Comfortable text",
-            "alt": "Comfortable text — Font Size Tweak Pro",
-            "caption": "Home and named presets — published pre-release Windows app screen.",
-            "src": "/public/project-library/font-size-tweak-pro/gallery/home-900.webp",
-            "width": 1180,
-            "height": 901,
-            "srcset": [
-              {
-                "src": "/public/project-library/font-size-tweak-pro/gallery/home-480.webp",
-                "width": 480,
-                "height": 367,
-                "bytes": 14390,
-                "sha256": "7e3b5cec7ed1a437ac591e5f45fd439b62105ec972dca137e87479e372d56c80"
-              },
-              {
-                "src": "/public/project-library/font-size-tweak-pro/gallery/home-900.webp",
-                "width": 900,
-                "height": 687,
-                "bytes": 37670,
-                "sha256": "c38b8cb0a06095263c6c06e0ffabfd6cbcb809ebc18690738d90ee662c183387"
-              }
-            ],
-            "thumbnail": {
-              "src": "/public/project-library/font-size-tweak-pro/gallery/home-thumb.webp",
-              "width": 180,
-              "height": 137,
-              "bytes": 3492,
-              "sha256": "2ec51c300909c8f988041169f523cd479025eb34489f66018bf51759293be748"
-            },
-            "full": {
-              "src": "/public/project-library/font-size-tweak-pro/gallery/home-full.webp",
-              "width": 1180,
-              "height": 901,
-              "bytes": 94172,
-              "sha256": "adb73bd69acd0429087aede04d606bf2fe86d8350ff485e81f3333557a4c19be"
-            },
-            "provenance": {
-              "sourceUrl": "https://fontsizetweak.pro/assets/media/fst-pro-home.webp",
-              "clearance": "published-first-party",
-              "reviewedAt": "2026-12-10"
-            }
-          },
-          {
-            "id": "fine-tune",
+            "id": "sliders",
             "type": "image",
             "title": "Fine tune",
-            "alt": "Fine tune — Font Size Tweak Pro",
-            "caption": "Individual classic Windows text areas — published pre-release app screen.",
-            "src": "/public/project-library/font-size-tweak-pro/gallery/fine-tune-900.webp",
-            "width": 1180,
-            "height": 901,
+            "alt": "Five sliders for classic Windows text sizes, with pending changes",
+            "caption": "Development build · Set a different size for each text area.",
+            "src": "/public/project-library/font-size-tweak-pro/gallery/sliders-900.webp",
+            "width": 1534,
+            "height": 1248,
             "srcset": [
               {
-                "src": "/public/project-library/font-size-tweak-pro/gallery/fine-tune-480.webp",
+                "src": "/public/project-library/font-size-tweak-pro/gallery/sliders-480.webp",
                 "width": 480,
-                "height": 367,
-                "bytes": 13000,
-                "sha256": "e156660f69865bd9f278ea32322614644a32be0908f3b79ea62efb461ce55b9c"
+                "height": 391,
+                "bytes": 12810,
+                "sha256": "6ddf8a448c2d3d8325211d7bc1fbb9576624e0d9ec22097091021a65304b706f"
               },
               {
-                "src": "/public/project-library/font-size-tweak-pro/gallery/fine-tune-900.webp",
+                "src": "/public/project-library/font-size-tweak-pro/gallery/sliders-900.webp",
                 "width": 900,
-                "height": 687,
-                "bytes": 34942,
-                "sha256": "b6a57e7c9d3e21723ee46d85c2eafe8d20c6405469ba55ae973a2536ec97d26f"
+                "height": 732,
+                "bytes": 42706,
+                "sha256": "bfb1e935d5ea6228feb5ba1d08c73fbefb802e431e699af935bc5c577466cfb7"
               }
             ],
             "thumbnail": {
-              "src": "/public/project-library/font-size-tweak-pro/gallery/fine-tune-thumb.webp",
-              "width": 180,
-              "height": 137,
-              "bytes": 3390,
-              "sha256": "4efd9f1e94f93fa22de621091ed048b8dd29c4646a1ed9a6515707d8096e3df2"
+              "src": "/public/project-library/font-size-tweak-pro/gallery/sliders-thumb.webp",
+              "width": 192,
+              "height": 156,
+              "bytes": 3424,
+              "sha256": "28539fe7743bf329a15c30045651ce14162c82c6d2222dac9191b3e4ffac8942"
             },
             "full": {
-              "src": "/public/project-library/font-size-tweak-pro/gallery/fine-tune-full.webp",
-              "width": 1180,
-              "height": 901,
-              "bytes": 62962,
-              "sha256": "bc4b4bd65daffe2ffdf8ee24803cce04a599f10cce3783cf32cfe311a72b4959"
+              "src": "/public/project-library/font-size-tweak-pro/gallery/sliders-full.webp",
+              "width": 1534,
+              "height": 1248,
+              "bytes": 93290,
+              "sha256": "63bc43fc1341eceafe677a71e2dcf9275363d829688ed87d756afac80eb7ce6a"
             },
             "provenance": {
-              "sourceUrl": "https://fontsizetweak.pro/assets/media/fst-pro-fine-tune.webp",
+              "sourceUrl": "https://fontsizetweak.pro/assets/media/fst-pro-fine-tune-vp01.webp",
               "clearance": "published-first-party",
-              "reviewedAt": "2026-12-10"
+              "reviewedAt": "2026-12-26"
             }
           },
           {
-            "id": "preview",
+            "id": "comparison",
             "type": "image",
-            "title": "Preview",
-            "alt": "Preview — Font Size Tweak Pro",
-            "caption": "Illustrative sample preview inside the app; not a capture of Windows after applying changes.",
-            "src": "/public/project-library/font-size-tweak-pro/gallery/preview-900.webp",
-            "width": 1180,
-            "height": 901,
+            "title": "Before and after",
+            "alt": "Illustration of two matching folder windows with larger text on the right",
+            "caption": "Illustration · Larger labels at the same display scale.",
+            "src": "/public/project-library/font-size-tweak-pro/gallery/comparison-900.webp",
+            "width": 1536,
+            "height": 1024,
             "srcset": [
               {
-                "src": "/public/project-library/font-size-tweak-pro/gallery/preview-480.webp",
+                "src": "/public/project-library/font-size-tweak-pro/gallery/comparison-480.webp",
                 "width": 480,
-                "height": 367,
-                "bytes": 10858,
-                "sha256": "7fcd7d27513763c70fb49f382a5fb9f4b34ee27fe0d76e0c3fbec803bfef4c90"
+                "height": 320,
+                "bytes": 24028,
+                "sha256": "f80bcbd035e7563d73365d498a549b83d0e8015710508c163201c1ffd345c8b7"
               },
               {
-                "src": "/public/project-library/font-size-tweak-pro/gallery/preview-900.webp",
+                "src": "/public/project-library/font-size-tweak-pro/gallery/comparison-900.webp",
                 "width": 900,
-                "height": 687,
-                "bytes": 28316,
-                "sha256": "661069815c75e55e76958e642ab6eee3ec2ce8389d32b76f5e768308857c6766"
+                "height": 600,
+                "bytes": 63814,
+                "sha256": "dd3e2aa0ca15553e7178a40aca3419bb51d44d75a9bba74c0a0abc13af124098"
               }
             ],
             "thumbnail": {
-              "src": "/public/project-library/font-size-tweak-pro/gallery/preview-thumb.webp",
-              "width": 180,
-              "height": 137,
-              "bytes": 2892,
-              "sha256": "84804cb7a252fe11bbf5b881338a133abcbe209dfcb948e1612da8017a876a6a"
+              "src": "/public/project-library/font-size-tweak-pro/gallery/comparison-thumb.webp",
+              "width": 192,
+              "height": 128,
+              "bytes": 6880,
+              "sha256": "ec34d7ed3041bcaecab3b394616ba8b1805300bae8a634f5e9eb52fd55a79f26"
             },
             "full": {
-              "src": "/public/project-library/font-size-tweak-pro/gallery/preview-full.webp",
-              "width": 1180,
-              "height": 901,
-              "bytes": 54308,
-              "sha256": "3618a1bcc442abd844420776c3fd4aa5d4895f1976781618778a907c5052e042"
+              "src": "/public/project-library/font-size-tweak-pro/gallery/comparison-full.webp",
+              "width": 1536,
+              "height": 1024,
+              "bytes": 121234,
+              "sha256": "e199d5d063b77c14c07f53cc01dfe0984f09d9cd4619afb9e8fb7dca5244f959"
             },
             "provenance": {
-              "sourceUrl": "https://fontsizetweak.pro/assets/media/fst-pro-preview.webp",
+              "sourceUrl": "https://fontsizetweak.pro/assets/media/explorer-before-after-v4.webp",
               "clearance": "published-first-party",
-              "reviewedAt": "2026-12-10"
+              "reviewedAt": "2026-12-26"
+            }
+          },
+          {
+            "id": "sample",
+            "type": "image",
+            "title": "Preview",
+            "alt": "Font Size Tweak Pro showing a sample menu and message box",
+            "caption": "Development build · Compare selected sizes with the current settings.",
+            "src": "/public/project-library/font-size-tweak-pro/gallery/sample-900.webp",
+            "width": 1534,
+            "height": 1248,
+            "srcset": [
+              {
+                "src": "/public/project-library/font-size-tweak-pro/gallery/sample-480.webp",
+                "width": 480,
+                "height": 391,
+                "bytes": 8748,
+                "sha256": "02b50865ff92f7aa654dc975bb783e5ba9d5bd6a1c60b1e6beb398fbb1cfcc09"
+              },
+              {
+                "src": "/public/project-library/font-size-tweak-pro/gallery/sample-900.webp",
+                "width": 900,
+                "height": 732,
+                "bytes": 28716,
+                "sha256": "4b8ab36f2389ef2be6b0a9cd419c09449bbd7372a55dbc114b9ff3928ca7e146"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/font-size-tweak-pro/gallery/sample-thumb.webp",
+              "width": 192,
+              "height": 156,
+              "bytes": 2266,
+              "sha256": "d0f483796b1f1c28a3ea69f95b9016d1bcbc124b71fae92cc160ef54dbc2102b"
+            },
+            "full": {
+              "src": "/public/project-library/font-size-tweak-pro/gallery/sample-full.webp",
+              "width": 1534,
+              "height": 1248,
+              "bytes": 67096,
+              "sha256": "7bc96d0fbb31ef43e206774c3af2cba2b40bdf78a984b029519a3de550cef940"
+            },
+            "provenance": {
+              "sourceUrl": "https://fontsizetweak.pro/assets/media/fst-pro-preview-vp01.webp",
+              "clearance": "published-first-party",
+              "reviewedAt": "2026-12-26"
             }
           }
         ]
       },
       "details": {
         "capabilities": [
-          "Adjust classic Windows text areas",
-          "Save named presets",
-          "Review changes and restore previous sizes"
+          "Preview sizes and save named presets",
+          "Restore earlier settings from History"
         ],
-        "note": "Changes target supported classic Windows text areas. They do not resize every modern app."
+        "note": "Some modern apps use their own text settings."
       },
       "aliases": [
         "FST Pro",
@@ -210,14 +209,7 @@
       ],
       "featured": {
         "platform": "Windows desktop",
-        "description": "Make supported classic Windows text easier to read without changing your display scaling. Save a comfortable setup, preview changes and restore previous sizes.",
-        "facts": [
-          "Adjust supported Windows text areas",
-          "Save and return to named presets",
-          "Preview changes and restore earlier sizes"
-        ],
-        "note": "Targets classic Windows text areas; modern apps may use their own text settings.",
-        "summary": "Make supported classic Windows text easier to read without changing your display scaling. Save a comfortable setup, preview changes and restore previous sizes.",
+        "summary": "Resize five classic Windows text areas without changing display scaling.",
         "links": [
           {
             "label": "Visit website",
@@ -236,8 +228,8 @@
       "tier": 1,
       "category": "Games",
       "status": "Playable PWA",
-      "line": "Eight ad-free games you can play offline.",
-      "description": "Eight familiar games in a calm, ad-free collection, with offline play, optional accounts and accessibility settings for a more comfortable pace.",
+      "line": "Ten ad-free games with offline play.",
+      "description": "Ten ad-free games, with daily puzzles, weekly journeys and offline play.",
       "technologies": [
         "React",
         "TypeScript",
@@ -279,86 +271,93 @@
         "motion": null,
         "gallery": [
           {
-            "id": "solitaire",
+            "id": "freecell",
             "type": "image",
-            "title": "Solitaire",
-            "alt": "Solitaire — ZenPlay",
-            "caption": "Classic Solitaire, captured from the public game on 10 December 2026.",
-            "src": "/public/project-library/zenplay/gallery/solitaire-900.webp",
-            "width": 1366,
-            "height": 1024,
+            "title": "FreeCell",
+            "alt": "A fresh FreeCell deal with eight columns and four open cells",
+            "caption": "FreeCell with all 52 cards in view.",
+            "src": "/public/project-library/zenplay/gallery/freecell-900.webp",
+            "width": 1440,
+            "height": 900,
             "srcset": [
               {
-                "src": "/public/project-library/zenplay/gallery/solitaire-480.webp",
+                "src": "/public/project-library/zenplay/gallery/freecell-480.webp",
                 "width": 480,
-                "height": 360,
-                "bytes": 14050,
-                "sha256": "3d34d6bb924c6b8af9bd740703f6e53ef3e92057548b8b255e925b4519e817e2"
+                "height": 300,
+                "bytes": 13566,
+                "sha256": "a501274ca82fd13727bac3058bbe8d0654b8bb4c0e0829184cae3c85dc613091"
               },
               {
-                "src": "/public/project-library/zenplay/gallery/solitaire-900.webp",
+                "src": "/public/project-library/zenplay/gallery/freecell-900.webp",
                 "width": 900,
-                "height": 675,
-                "bytes": 36410,
-                "sha256": "a6da0bd178837fda7202fbc196a8f811b89bb3137a8de8c02e753f093ccfdfeb"
+                "height": 563,
+                "bytes": 42086,
+                "sha256": "fb235c1a5998f173985b9a7c771fb425a9d4a2ee3911114e262987762bd0b625"
               }
             ],
             "thumbnail": {
-              "src": "/public/project-library/zenplay/gallery/solitaire-thumb.webp",
-              "width": 180,
-              "height": 135,
-              "bytes": 3692,
-              "sha256": "3d06ed84242b3aa521f206e39d4223391033fab5d64dd8a877baa8c235650a9b"
+              "src": "/public/project-library/zenplay/gallery/freecell-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 3984,
+              "sha256": "f7e0b6f225cd087b95d4bf6634de9314d0d040ab27efb93345573266d10069e3"
             },
             "full": {
-              "src": "/public/project-library/zenplay/gallery/solitaire-full.webp",
-              "width": 1366,
-              "height": 1024,
-              "bytes": 776906,
-              "sha256": "e4b68bb603643a7319753fdf1dd138858915d001a94d8a2c7af7b009d59f9d18"
+              "src": "/public/project-library/zenplay/gallery/freecell-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 75930,
+              "sha256": "22dc12bca537c8f21dc03b94ca901f1e7d6b697a5b9d1a2dfcde8d88c47e43d7"
             },
             "provenance": {
-              "sourceUrl": "https://playadfree.games/games/solitaire/",
+              "sourceUrl": "https://playadfree.games/games/freecell/",
               "clearance": "public-site-capture",
-              "reviewedAt": "2026-12-10"
+              "reviewedAt": "2026-12-26"
             }
           },
           {
-            "id": "sudoku",
+            "id": "daily",
             "type": "image",
-            "title": "Sudoku on mobile",
-            "alt": "Sudoku on mobile — ZenPlay",
-            "caption": "The public Sudoku game at a 430px viewport, with its number pad and notes controls.",
-            "src": "/public/project-library/zenplay/gallery/sudoku-480.webp",
-            "width": 430,
-            "height": 1000,
+            "title": "Daily Table",
+            "alt": "Sudoku, Word Search and Pairs on the Daily Table",
+            "caption": "Three puzzles for the day, in any order.",
+            "src": "/public/project-library/zenplay/gallery/daily-900.webp",
+            "width": 1440,
+            "height": 900,
             "srcset": [
               {
-                "src": "/public/project-library/zenplay/gallery/sudoku-480.webp",
-                "width": 430,
-                "height": 1000,
-                "bytes": 29378,
-                "sha256": "b7fc7a34521efa950c33e406f28cbad9f71a15b91595e3c8bfdae039a6dd13c2"
+                "src": "/public/project-library/zenplay/gallery/daily-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 9094,
+                "sha256": "bbcce6e6c019f912bd6c6aa3ac6ffff4a772689d2e378c331745e8b8bd8c39ef"
+              },
+              {
+                "src": "/public/project-library/zenplay/gallery/daily-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 27272,
+                "sha256": "eabfa641e7ce0cc1ed476317f8757860296d4ceae1f9836e5a8c8000e0183f1a"
               }
             ],
             "thumbnail": {
-              "src": "/public/project-library/zenplay/gallery/sudoku-thumb.webp",
-              "width": 180,
-              "height": 419,
-              "bytes": 9986,
-              "sha256": "58c019204940137fd1cb1828b08a5fbf0e87ee3bab28a62d6b9b2d78ff944c38"
+              "src": "/public/project-library/zenplay/gallery/daily-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 2504,
+              "sha256": "011931e77390282c1b88faed36a21f29cbe1daf7bff158e5c733048a0b009d37"
             },
             "full": {
-              "src": "/public/project-library/zenplay/gallery/sudoku-full.webp",
-              "width": 430,
-              "height": 1000,
-              "bytes": 50518,
-              "sha256": "b3789d55b6a08e79c40af2161cd8ec9b44e9a08f20c2e79b28d1a58c41ac6c32"
+              "src": "/public/project-library/zenplay/gallery/daily-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 50982,
+              "sha256": "d43b219e3d8ba1358a06a1e7a79dcb9d9e6111aba00d6c103fc018c8cdf0962b"
             },
             "provenance": {
-              "sourceUrl": "https://playadfree.games/games/sudoku/",
+              "sourceUrl": "https://playadfree.games/daily/",
               "clearance": "public-site-capture",
-              "reviewedAt": "2026-12-10"
+              "reviewedAt": "2026-12-26"
             }
           },
           {
@@ -366,7 +365,7 @@
             "type": "image",
             "title": "Mahjong Solitaire",
             "alt": "Mahjong Solitaire — ZenPlay",
-            "caption": "Classic Turtle board with enlarged tiles, captured from the public game on 10 December 2026.",
+            "caption": "Mahjong Solitaire with enlarged tiles.",
             "src": "/public/project-library/zenplay/gallery/mahjong-900.webp",
             "width": 1366,
             "height": 1024,
@@ -410,26 +409,26 @@
       },
       "details": {
         "capabilities": [
-          "Eight familiar games, without adverts or tracking",
-          "Installable with offline play once its offline copy is ready",
-          "Simple Mode, larger text and game pieces, and high contrast"
+          "Three daily puzzles and a weekly journey",
+          "Simple Mode, larger pieces and high contrast"
         ],
-        "note": ""
+        "note": "Offline play works once the games are saved. Account features need a connection."
       },
-      "aliases": [],
+      "aliases": [
+        "FreeCell",
+        "Solitaire",
+        "Mahjong",
+        "Word Search",
+        "Sudoku",
+        "Pairs",
+        "offline"
+      ],
       "discovery": [
         "web"
       ],
       "featured": {
         "platform": "Browser · installable PWA",
-        "description": "Eight familiar games in a calm, ad-free collection. Make play more comfortable with Simple Mode, larger text and game pieces, or high contrast. Install the app and return offline once its offline copy is ready.",
-        "facts": [
-          "Eight familiar games, ad-free",
-          "Offline play after the app is cached",
-          "Simple Mode, larger pieces and high contrast"
-        ],
-        "note": "Optional account features require a connection; local play stays on your device.",
-        "summary": "Eight familiar games in a calm, ad-free collection. Make play more comfortable with Simple Mode, larger text and game pieces, or high contrast. Install the app and return offline once its offline copy is ready.",
+        "summary": "Play ten ad-free games, from FreeCell to Mahjong Solitaire.",
         "links": [
           {
             "label": "Play ZenPlay",
@@ -644,7 +643,7 @@
             "type": "image",
             "title": "Session overview",
             "alt": "Ember — Session overview. Current development interface, captured 11 December 2026. Simulated telemetry in the isolated app preview; no mining ran.",
-            "caption": "Current development interface, captured 11 December 2026. Simulated telemetry in the isolated app preview; no mining ran.",
+            "caption": "A simulated session. No mining was running.",
             "src": "/public/project-library/ember/current-preview/ember-session-preview-900.webp",
             "width": 1440,
             "height": 889,
@@ -694,7 +693,7 @@
             "type": "image",
             "title": "Ready to begin",
             "alt": "Ember — Ready to begin. Current Home interface in the isolated Ready preview. Mining remains stopped; no wallet or real telemetry is shown.",
-            "caption": "Current Home interface in the isolated Ready preview. Mining remains stopped; no wallet or real telemetry is shown.",
+            "caption": "Ready to start, with no wallet connected.",
             "src": "/public/project-library/ember/current-preview/ember-overview-900.webp",
             "width": 1440,
             "height": 889,
@@ -744,7 +743,7 @@
             "type": "image",
             "title": "Session statistics",
             "alt": "Ember — Session statistics. Current Statistics interface with simulated observations. Example rates, submissions and pool data are not measured results.",
-            "caption": "Current Statistics interface with simulated observations. Example rates, submissions and pool data are not measured results.",
+            "caption": "Sample performance and pool data.",
             "src": "/public/project-library/ember/current-preview/ember-statistics-900.webp",
             "width": 1440,
             "height": 889,
@@ -793,11 +792,10 @@
       },
       "details": {
         "capabilities": [
-          "Windows-first mining controls",
-          "A character-led workshop",
-          "Transparent mining management"
+          "Track performance across sessions",
+          "See Squish’s workshop change as you mine"
         ],
-        "note": "In development. Follow the source repository for setup and progress."
+        "note": "Development build with simulated readings. No public installer yet."
       },
       "aliases": [
         "Squish",
@@ -807,14 +805,7 @@
       ],
       "discovery": [],
       "featured": {
-        "platform": "Windows · in development",
-        "description": "A Windows-first workspace for explicit, supervised Monero mining, local telemetry and a personal workshop starring Squish.",
-        "facts": [
-          "Start and Stop remain explicit user actions.",
-          "Local session telemetry and performance history.",
-          "Squish’s Workshop reflects the app’s lifecycle."
-        ],
-        "note": "No qualified application release is currently published. Use the public repository for project information and distribution progress.",
+        "platform": "Windows desktop",
         "steps": [
           [
             "Review the setup",
@@ -829,7 +820,7 @@
             "Monitor locally and keep Stop and Quit under your control."
           ]
         ],
-        "summary": "A Windows-first workspace for explicit, supervised Monero mining, local telemetry and a personal workshop starring Squish.",
+        "summary": "Start and stop Monero mining from a Windows desktop app.",
         "links": [
           {
             "label": "Project & progress",
@@ -1044,7 +1035,7 @@
             "type": "image",
             "title": "Local workspace",
             "alt": "AIIDE / Elma — Local workspace. Current mainline frontend, captured 11 December 2026. Empty workspace with Ollama offline; no AI request was made.",
-            "caption": "Current mainline frontend, captured 11 December 2026. Empty workspace with Ollama offline; no AI request was made.",
+            "caption": "Empty workspace with Ollama offline.",
             "src": "/public/project-library/aiide-elma/current-preview/elma-workspace-900.webp",
             "width": 1440,
             "height": 950,
@@ -1094,7 +1085,7 @@
             "type": "image",
             "title": "Project explorer",
             "alt": "AIIDE / Elma — Project explorer. Current interface with an isolated sample repository fixture. File names, Git status and paths are sample data; Ollama is offline.",
-            "caption": "Current interface with an isolated sample repository fixture. File names, Git status and paths are sample data; Ollama is offline.",
+            "caption": "Sample repository and Git status.",
             "src": "/public/project-library/aiide-elma/current-preview/elma-project-900.webp",
             "width": 1440,
             "height": 950,
@@ -1144,7 +1135,7 @@
             "type": "image",
             "title": "Read-only file view",
             "alt": "AIIDE / Elma — Read-only file view. Current read-only viewer with sample README content. The repository bridge is isolated; no real project files or Git operations are used.",
-            "caption": "Current read-only viewer with sample README content. The repository bridge is isolated; no real project files or Git operations are used.",
+            "caption": "Read-only README in the sample project.",
             "src": "/public/project-library/aiide-elma/current-preview/elma-file-review-900.webp",
             "width": 1440,
             "height": 950,
@@ -1193,11 +1184,10 @@
       },
       "details": {
         "capabilities": [
-          "Repository-aware chat with a local Ollama model",
-          "Review one-file code changes before applying",
-          "Local Git diffs, staging and reviewed commits"
+          "Review a single-file edit before applying it",
+          "Inspect diffs, stage changes and commit locally"
         ],
-        "note": "Developer preview. Consult the source documentation for the current development setup and local model requirements."
+        "note": "Setup requires Git, Ollama, a local model and the development tools."
       },
       "aliases": [
         "Elma",
@@ -1208,14 +1198,7 @@
         "developer"
       ],
       "featured": {
-        "platform": "Windows · developer preview",
-        "description": "Explore a repository with Elma, ask a local Ollama model for help and review a proposed one-file edit. Inspect Git diffs, stage changes and review the staged snapshot before choosing to make a local commit.",
-        "facts": [
-          "Repository-aware chat with local Ollama",
-          "Review a one-file edit before applying",
-          "Git diffs, staging and reviewed local commits"
-        ],
-        "note": "Developer preview requiring Git, Ollama, a local model and the development toolchain. Image generation remains separate experimental branch work.",
+        "platform": "Windows desktop",
         "steps": [
           [
             "Open a repository",
@@ -1230,7 +1213,7 @@
             "Inspect a one-file change before choosing Apply or Reject."
           ]
         ],
-        "summary": "Explore a repository with Elma, ask a local Ollama model for help and review a proposed one-file edit. Inspect Git diffs, stage changes and review the staged snapshot before choosing to make a local commit.",
+        "summary": "Ask Elma about your code using a local Ollama model.",
         "links": [
           {
             "label": "View source",
@@ -1295,7 +1278,7 @@
             "type": "image",
             "title": "System overview",
             "alt": "Maintenance Goblin v0.3.1 system overview with live metrics and the maintenance plan",
-            "caption": "v0.3.1 dashboard in simulation mode, showing live system usage and the selected maintenance tasks.",
+            "caption": "Dashboard in simulation mode.",
             "src": "/public/project-library/maintenance-goblin/gallery/hud-v0.3.1-900.webp",
             "width": 1360,
             "height": 920,
@@ -1340,7 +1323,7 @@
             "type": "image",
             "title": "Maintenance log",
             "alt": "Maintenance Goblin v0.3.1 Session logs showing the results of six simulated tasks",
-            "caption": "v0.3.1 session log after six simulated maintenance tasks.",
+            "caption": "Session log after six simulated tasks.",
             "src": "/public/project-library/maintenance-goblin/gallery/logs-v0.3.1-900.webp",
             "width": 1362,
             "height": 953,
@@ -1387,11 +1370,10 @@
       },
       "details": {
         "capabilities": [
-          "Live CPU, memory and storage readings",
-          "Selectable tasks with individual progress and outcomes",
-          "Explained Windows tools and exportable reports"
+          "Watch CPU, memory and storage use",
+          "Track each task and export the report"
         ],
-        "note": "Maintenance Goblin v0.3.1 is unsigned. The dashboard preview shows simulation mode."
+        "note": "The v0.3.1 download is unsigned. Screenshots show simulations."
       },
       "aliases": [],
       "discovery": [
@@ -1399,14 +1381,7 @@
       ],
       "featured": {
         "platform": "Windows desktop",
-        "description": "Familiar Windows maintenance tools in one clear dashboard. Choose your tasks, watch live CPU, memory and storage readings, and follow progress through to an exportable report.",
-        "facts": [
-          "Live CPU, memory and storage readings",
-          "Select tasks and follow their progress",
-          "Export clear maintenance reports"
-        ],
-        "note": "Maintenance Goblin v0.3.1 is unsigned. The dashboard preview shows simulation mode.",
-        "summary": "Familiar Windows maintenance tools in one clear dashboard. Choose your tasks, watch live CPU, memory and storage readings, and follow progress through to an exportable report.",
+        "summary": "Run Windows maintenance tasks from one dashboard.",
         "links": [
           {
             "label": "View release",
@@ -1490,7 +1465,7 @@
             "type": "image",
             "title": "Scan workspace",
             "alt": "ClipSift — Scan workspace. Current source GUI, captured on Windows 11 December 2026. Idle with empty results, isolated preferences and inference disabled.",
-            "caption": "Current source GUI, captured on Windows 11 December 2026. Idle with empty results, isolated preferences and inference disabled.",
+            "caption": "Idle workspace with no footage loaded.",
             "src": "/public/project-library/clipsift/current-preview/clipsift-idle-900.webp",
             "width": 1282,
             "height": 933,
@@ -1540,7 +1515,7 @@
             "type": "image",
             "title": "Scan configuration",
             "alt": "ClipSift — Scan configuration. Detail crop of the same current idle GUI: folder, device, sampling and frame controls. No footage or private absolute paths are loaded.",
-            "caption": "Detail crop of the same current idle GUI: folder, device, sampling and frame controls. No footage or private absolute paths are loaded.",
+            "caption": "Folder, device and frame sampling settings.",
             "src": "/public/project-library/clipsift/current-preview/clipsift-configuration-900.webp",
             "width": 1233,
             "height": 227,
@@ -1590,7 +1565,7 @@
             "type": "image",
             "title": "Evidence workspace",
             "alt": "ClipSift — Evidence workspace. Detail crop of the same idle GUI: filters, result queue and evidence preview. Empty panels show the genuine unpopulated interface, not scan results.",
-            "caption": "Detail crop of the same idle GUI: filters, result queue and evidence preview. Empty panels show the genuine unpopulated interface, not scan results.",
+            "caption": "Empty review queue and evidence viewer.",
             "src": "/public/project-library/clipsift/current-preview/clipsift-evidence-workspace-900.webp",
             "width": 1233,
             "height": 382,
@@ -1659,14 +1634,7 @@
         }
       },
       "featured": {
-        "platform": "Windows · alpha",
-        "description": "Turn a folder of CCTV clips into a local review queue: Person Detected, Needs Review or No Person Detected. Filter the results and inspect sampled evidence frames alongside each clip, without modifying the originals.",
-        "facts": [
-          "Three result groups for review",
-          "Inspect sampled evidence frames",
-          "Local processing; untouched originals"
-        ],
-        "note": "Alpha software. Follow the documented Windows and model setup. AI classifications are review aids and need human review.",
+        "platform": "Windows desktop",
         "steps": [
           [
             "Choose local footage",
@@ -1681,7 +1649,7 @@
             "Inspect the results yourself; automated labels are not proof."
           ]
         ],
-        "summary": "Turn a folder of CCTV clips into a local review queue: Person Detected, Needs Review or No Person Detected. Filter the results and inspect sampled evidence frames alongside each clip, without modifying the originals.",
+        "summary": "Sort CCTV clips locally by whether the AI spots a person.",
         "links": [
           {
             "label": "Alpha release",
@@ -1699,7 +1667,14 @@
             "label": "Watch walkthrough",
             "url": "https://www.youtube.com/watch?v=yNnWoigpHvA"
           }
-        ]
+        ],
+        "details": {
+          "capabilities": [
+            "Filter clips by detection or review status",
+            "Check sampled frames without altering originals"
+          ],
+          "note": "Results need human review. The Windows app and AI model are large downloads."
+        }
       }
     },
     {
@@ -1708,14 +1683,23 @@
       "tier": 2,
       "category": "Games",
       "status": "In development",
-      "line": "Mine, craft and train creatures in a pixel-art RPG.",
-      "description": "An occult industrial RPG of creatures, resources and buried power. Explore a fractured pixel-art frontier, reclaim corrupted creatures and build a crew for turn-based battles and idle production. Mine ore, fuel furnaces, craft equipment and restore an abandoned settlement, with one inventory connecting exploration, industry and trade.",
+      "line": "A pixel-art RPG about finding your dog.",
+      "description": "A hidden passage separates you from your dog, Ember. By the time you find her, the village has changed.",
       "technologies": [
         "TypeScript",
         "Phaser",
         "Vite"
       ],
-      "links": [],
+      "links": [
+        {
+          "label": "Play Cinder Hollow",
+          "url": "https://deepvein-rpg.pages.dev/play/"
+        },
+        {
+          "label": "Explore the story",
+          "url": "https://deepvein-rpg.pages.dev/"
+        }
+      ],
       "accent": "#bd8867",
       "media": {
         "cover": {
@@ -1752,24 +1736,163 @@
           }
         },
         "motion": null,
-        "gallery": []
+        "gallery": [
+          {
+            "id": "before",
+            "type": "image",
+            "title": "The village",
+            "alt": "A pixel-art village with blossom trees, a well and a villager",
+            "caption": "Ember story preview · The village before the corruption.",
+            "src": "/public/project-library/deepvein/gallery/before-900.webp",
+            "width": 1600,
+            "height": 1000,
+            "srcset": [
+              {
+                "src": "/public/project-library/deepvein/gallery/before-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 24576,
+                "sha256": "ae4c536e7423f4c0e1bcad7b0f277f067dbaf955389c94820d06e83ab6490b01"
+              },
+              {
+                "src": "/public/project-library/deepvein/gallery/before-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 96578,
+                "sha256": "7862c6cd3b4b40bacc4cf3b15997a8157dc8fd0e3e377026cf10682e1cab7270"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/deepvein/gallery/before-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 4852,
+              "sha256": "30600d27aecb4adba1087226ac7bf8bcf63aa9dfad5affed181c84ff65f1ad6a"
+            },
+            "full": {
+              "src": "/public/project-library/deepvein/gallery/before-full.webp",
+              "width": 1600,
+              "height": 1000,
+              "bytes": 236894,
+              "sha256": "34982856b7886d4989a0dc0526deaae167638b875609cdec87f053717be410a8"
+            },
+            "provenance": {
+              "sourceUrl": "https://deepvein-rpg.pages.dev/",
+              "clearance": "published-first-party",
+              "reviewedAt": "2026-12-26"
+            }
+          },
+          {
+            "id": "after",
+            "type": "image",
+            "title": "Corruption",
+            "alt": "The same well and village square surrounded by twisted roots and grey houses",
+            "caption": "Ember story preview · The same square after the corruption.",
+            "src": "/public/project-library/deepvein/gallery/after-900.webp",
+            "width": 1600,
+            "height": 1000,
+            "srcset": [
+              {
+                "src": "/public/project-library/deepvein/gallery/after-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 30700,
+                "sha256": "79cd540c8aec116e58fa07f9703df5c924d5c9d03d7652d89c4fee6d845ca57c"
+              },
+              {
+                "src": "/public/project-library/deepvein/gallery/after-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 122578,
+                "sha256": "87cfa7b634e3bd1751fa982c5a8eecab2f9b9fbae29017aa873ff13b6542afb5"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/deepvein/gallery/after-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 5752,
+              "sha256": "eed8f234896bc6d8f2d8099a9c40dd279f0dc66227940fa7a309b5a6e2f0482f"
+            },
+            "full": {
+              "src": "/public/project-library/deepvein/gallery/after-full.webp",
+              "width": 1600,
+              "height": 1000,
+              "bytes": 319066,
+              "sha256": "5a963d121456c2ac64996263e2727d966904afc98cb2169017c8479dd482fcb3"
+            },
+            "provenance": {
+              "sourceUrl": "https://deepvein-rpg.pages.dev/",
+              "clearance": "published-first-party",
+              "reviewedAt": "2026-12-26"
+            }
+          },
+          {
+            "id": "hollow",
+            "type": "image",
+            "title": "Cinder Hollow",
+            "alt": "The mine, furnace and foundry in the playable adventure",
+            "caption": "Cinder Hollow · The earlier adventure you can play now.",
+            "src": "/public/project-library/deepvein/gallery/hollow-900.webp",
+            "width": 1412,
+            "height": 658,
+            "srcset": [
+              {
+                "src": "/public/project-library/deepvein/gallery/hollow-480.webp",
+                "width": 480,
+                "height": 224,
+                "bytes": 25904,
+                "sha256": "5c73ec547cceb8439d60d0a519421ce828d18fdd716d23ef62942ea30e5ac324"
+              },
+              {
+                "src": "/public/project-library/deepvein/gallery/hollow-900.webp",
+                "width": 900,
+                "height": 419,
+                "bytes": 109080,
+                "sha256": "b02bcac40791f862c9242b2882a24da0b9ad749ca68facc08d26c69c8ed5e7f5"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/deepvein/gallery/hollow-thumb.webp",
+              "width": 192,
+              "height": 89,
+              "bytes": 4616,
+              "sha256": "e83894090590d61b6ddc82aa9963e1e10fe07aa6172c4a88d3b93d8b4d1c61d3"
+            },
+            "full": {
+              "src": "/public/project-library/deepvein/gallery/hollow-full.webp",
+              "width": 1412,
+              "height": 658,
+              "bytes": 234574,
+              "sha256": "ba4e530ce1f77401bd40738ab241334a03fe3ca40ba8c9b375bcfa70e0a442ae"
+            },
+            "provenance": {
+              "sourceUrl": "https://deepvein-rpg.pages.dev/",
+              "clearance": "published-first-party",
+              "reviewedAt": "2026-12-26"
+            }
+          }
+        ]
       },
       "details": {
         "capabilities": [
-          "Procedural woodland, mine and marsh dungeons, corrupted-creature rescues and a crew that fights, works and evolves",
-          "Shared mining and crafting stores, timed settlement upgrades, idle patrols and a Material desk for buying and selling resources with Cinders",
-          "Nate’s debt and locked strongbox, the Cold Lift restoration, companion histories and railway expeditions with branching salvage routes"
+          "Explore a grove and a village overtaken by corruption",
+          "Mine ore, craft gear and rescue creatures in Cinder Hollow"
         ],
-        "note": "The new Faultline identity pairs dark slate lettering and a split mineral shard with violet seams, monumental mineworks and corrupted creature forms. A new Astro website brings together production, creatures, the fictional Black Exchange and a development journal; it is still a local candidate. Browser, Reddit and desktop builds share the game. Steam and Android releases remain planned; native packaging and Steamworks are not connected. The company market uses paper credits, separate from Cinders. Deepvein is the current working identity; older game screens still carry Blackvein."
+        "note": "The playable build is Cinder Hollow. Ember’s story is still in development."
       },
       "aliases": [
         "Blackvein",
         "Faultline",
-        "crypto-game"
+        "crypto-game",
+        "Ember",
+        "Cinder Hollow",
+        "creature RPG"
       ],
       "discovery": [
         "workshop",
-        "creative"
+        "creative",
+        "web"
       ],
       "latest": "Explore mines, rescue creatures and rebuild an old settlement."
     },
@@ -1779,8 +1902,8 @@
       "tier": 2,
       "category": "Games",
       "status": "Local prototype",
-      "line": "Quick arcade games with Bitcoin-themed challenges.",
-      "description": "A Bitcoin-themed arcade prototype. Catch coins, stack blocks, try the hourly roll or reveal a daily scratch card. You can also customise your avatar and arcade cabinet.",
+      "line": "A pixel arcade with six skill games.",
+      "description": "Play six arcade games with demo sats. In Echo Heist, dodge echoes of your own moves as you grab gems.",
       "latest": "A Bitcoin arcade with quick-play games, pixel characters and daily challenges.",
       "technologies": [
         "JavaScript",
@@ -1825,15 +1948,111 @@
           }
         },
         "motion": null,
-        "gallery": []
+        "gallery": [
+          {
+            "id": "lobby",
+            "type": "image",
+            "title": "Arcade lobby",
+            "alt": "Pixel-art game cabinets and a customisable arcade room",
+            "caption": "Local demo · The game floor and Neon Loft.",
+            "src": "/public/project-library/btc-m8k/gallery/lobby-900.webp",
+            "width": 1440,
+            "height": 900,
+            "srcset": [
+              {
+                "src": "/public/project-library/btc-m8k/gallery/lobby-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 21012,
+                "sha256": "ca3bf7cd6d568ec749018554df1dce18cf64090cc596fd152c9e4ce057333945"
+              },
+              {
+                "src": "/public/project-library/btc-m8k/gallery/lobby-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 68920,
+                "sha256": "cba0c7c2a2838959bf374e51fe4905bdc4495a926664fff3a05243be77a3d6e4"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/btc-m8k/gallery/lobby-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 4762,
+              "sha256": "28abd2d29f4c1b81e12c1ac3275858f87d1f8b468b729153e5f6211517f6a95c"
+            },
+            "full": {
+              "src": "/public/project-library/btc-m8k/gallery/lobby-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 127368,
+              "sha256": "e23c2484257f723a193d8dd6d55b62419622d633af933c45dc9e9e2b76ead1fa"
+            },
+            "provenance": {
+              "sourceProject": "M8K",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "isolated guest session",
+              "publicationApprovedAt": "2026-12-26"
+            }
+          },
+          {
+            "id": "heist",
+            "type": "image",
+            "title": "Echo Heist",
+            "alt": "A pixel character dodging a drone and collecting gems in the vault",
+            "caption": "Echo Heist · A free-play run in the local demo.",
+            "src": "/public/project-library/btc-m8k/gallery/heist-900.webp",
+            "width": 1050,
+            "height": 850,
+            "srcset": [
+              {
+                "src": "/public/project-library/btc-m8k/gallery/heist-480.webp",
+                "width": 480,
+                "height": 389,
+                "bytes": 6690,
+                "sha256": "ffd302667e921980e75ed04cde623a0bdc3756e4bf3257d90f77e96067ee4544"
+              },
+              {
+                "src": "/public/project-library/btc-m8k/gallery/heist-900.webp",
+                "width": 900,
+                "height": 729,
+                "bytes": 19490,
+                "sha256": "aa7ac08ce1826775de881a417cca2a95b78d4437f9aebd16cb800355acc62143"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/btc-m8k/gallery/heist-thumb.webp",
+              "width": 192,
+              "height": 155,
+              "bytes": 2066,
+              "sha256": "afe40a50a78d97623bb1d99aab15d088e75ea79a3bea155a0fd78ef1bef2ba3d"
+            },
+            "full": {
+              "src": "/public/project-library/btc-m8k/gallery/heist-full.webp",
+              "width": 1050,
+              "height": 850,
+              "bytes": 21806,
+              "sha256": "cfd641fd4a0cbbdc2b325b11e7de3b8daf8483282c8855c7fdf7f449f3331a32"
+            },
+            "provenance": {
+              "sourceProject": "M8K",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "isolated guest session",
+              "publicationApprovedAt": "2026-12-26"
+            }
+          }
+        ]
       },
       "details": {
         "capabilities": [
-          "Coin Catcher and Stack Attack, with device bests and daily challenges",
-          "Pixel avatars, selectable backdrops, earned badges and cabinet colours",
-          "Server-backed demo rolls, daily scratch cards and persistent activity history"
+          "Take on daily challenges and a weekly 40-second heist",
+          "Customise your avatar and arcade room"
         ],
-        "note": "Local prototype with fictional demo sats; no real funds, deposits or payouts. Skill-game scores and cosmetic progress stay on the device. A public release is not yet available."
+        "note": "Demo sats only. No real deposits or payouts."
       },
       "aliases": [
         "btc-m8k",
@@ -1846,13 +2065,501 @@
       ]
     },
     {
+      "id": "tease",
+      "name": "Tease",
+      "tier": 2,
+      "category": "Publishing",
+      "status": "Private beta",
+      "line": "Plan a batch of posts from one draft.",
+      "description": "Adapt a draft for several sites, then plan a batch of posts in your browser.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "IndexedDB"
+      ],
+      "links": [],
+      "accent": "#e0a5ad",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/tease/v2/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/tease/v2/300.webp",
+              "width": 300,
+              "height": 450,
+              "bytes": 9416,
+              "sha256": "43767e34f92ca84d0055ccbd23eeddbb3943692c0dbe45d8cbaa6465c23c06f3"
+            },
+            {
+              "src": "/public/project-library/tease/v2/600.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 30594,
+              "sha256": "2dc269ca72153c4de23f48263199a5afadded3563bc978189f3406c111b0a208"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "tease — wine-red silk folds and a narrow rose-gold reveal against black cherry shadow",
+          "fit": "contain",
+          "provenance": {
+            "kind": "generated-promotional-artwork",
+            "tool": "built-in-imagegen",
+            "publication": "owner-approved",
+            "createdAt": "2026-12-12",
+            "sourceSha256": "621ec134e1ee5fd092222f4c95c90e87f7efe63f0f74bcbe63eb404183871ad2",
+            "reference": "Original lowercase tease typography and creator-workspace identity; owner direction: sensual and mysterious, replacing the cartoon lips",
+            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved.",
+            "publicationApprovedAt": "2026-12-12"
+          }
+        },
+        "motion": null,
+        "gallery": [
+          {
+            "id": "create",
+            "type": "image",
+            "title": "Post editor",
+            "alt": "Tease editor with a media picker, caption field and draft preview",
+            "caption": "Local preview · Starting a new post.",
+            "src": "/public/project-library/tease/gallery/create-900.webp",
+            "width": 1440,
+            "height": 900,
+            "srcset": [
+              {
+                "src": "/public/project-library/tease/gallery/create-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 9952,
+                "sha256": "75d31c09556b5c3ca49d622c6267e724f6e173bbfdce6b4a63168fc3a0532bea"
+              },
+              {
+                "src": "/public/project-library/tease/gallery/create-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 34430,
+                "sha256": "2a3d4d29acb6fd624108293ef91f37c74bd8ffcb88ba99384ff5c90f92cab531"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/tease/gallery/create-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 2794,
+              "sha256": "bec989f6db3f1595741b7c7c8dc69cd4e66747b522f050b6712bba90bc8a165b"
+            },
+            "full": {
+              "src": "/public/project-library/tease/gallery/create-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 66388,
+              "sha256": "de23859c3e4147fd9a9b0b8e39a6a53fdbca3553370ff2cffab8d853cf4b0e31"
+            },
+            "provenance": {
+              "sourceProject": "Tease",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "empty browser profile",
+              "publicationApprovedAt": "2026-12-26"
+            }
+          }
+        ]
+      },
+      "details": {
+        "capabilities": [
+          "Recover drafts and customise each caption",
+          "Check each destination’s rules before sharing"
+        ],
+        "note": "Publishing is manual."
+      },
+      "aliases": [],
+      "discovery": [
+        "workshop"
+      ]
+    },
+    {
+      "id": "zenplay-books",
+      "name": "ZenPlay Puzzle Books",
+      "tier": 2,
+      "category": "Publishing",
+      "status": "Paperbacks",
+      "line": "Large-print puzzles for pen and paper.",
+      "description": "Three large-print paperbacks with 100 puzzles each and full solutions.",
+      "technologies": [],
+      "links": [
+        {
+          "label": "Browse the books",
+          "url": "https://playadfree.games/books/"
+        }
+      ],
+      "accent": "#94cfac",
+      "media": {
+        "gallery": [
+          {
+            "id": "shelf",
+            "type": "image",
+            "title": "Bookshelf",
+            "alt": "ZenPlay’s three paperbacks beside a printable Sudoku grid",
+            "caption": "Sudoku, Word Search and Cryptograms on the ZenPlay bookshelf.",
+            "src": "/public/project-library/zenplay-books/gallery/shelf-900.webp",
+            "width": 1440,
+            "height": 900,
+            "srcset": [
+              {
+                "src": "/public/project-library/zenplay-books/gallery/shelf-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 12626,
+                "sha256": "5e2aedd4889bbe707266b60ba5c7ed6ab15e0128d9177a4f55a5309846a6582e"
+              },
+              {
+                "src": "/public/project-library/zenplay-books/gallery/shelf-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 41426,
+                "sha256": "1c1a23660a7a3a43dadbffbf37c43fb9a0219d0dfe2a4e6f6e175125ebe72ee5"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/zenplay-books/gallery/shelf-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 3160,
+              "sha256": "c7f9e14fa82a6a65787bbece3bda4870baee340ab840fee4651cf0916d4d1ae2"
+            },
+            "full": {
+              "src": "/public/project-library/zenplay-books/gallery/shelf-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 79856,
+              "sha256": "0ae35a539db415eb834ba2dc90c908e0b1972f36b67d9ea8734dcb9b99f8aab6"
+            },
+            "provenance": {
+              "sourceUrl": "https://playadfree.games/books/",
+              "clearance": "public-site-capture",
+              "reviewedAt": "2026-12-26"
+            }
+          }
+        ],
+        "cover": {
+          "src": "/public/project-library/zenplay-books/v1/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/zenplay-books/v1/300.webp",
+              "width": 300,
+              "height": 450,
+              "bytes": 25894,
+              "sha256": "3de0292538c2deab18e7d21ef1d1049cbec2dbd5b292252eb0ec0794d8508eef"
+            },
+            {
+              "src": "/public/project-library/zenplay-books/v1/600.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 79968,
+              "sha256": "bf1c094f4ff64cb7aa67c558ddd2ee2d084b29be0f285b8c79eddda146301571"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "ZenPlay Large-Print Cryptograms paperback with a magnifying glass and an open book",
+          "fit": "contain",
+          "provenance": {
+            "sourceUrl": "https://playadfree.games/books/",
+            "clearance": "published-first-party",
+            "reviewedAt": "2026-12-26"
+          }
+        }
+      },
+      "details": {
+        "capabilities": [
+          "Sudoku from easy to challenging",
+          "Themed word searches and cryptograms with optional hints"
+        ],
+        "note": ""
+      },
+      "aliases": [
+        "A J Charles",
+        "Sudoku",
+        "Word Search",
+        "Cryptograms"
+      ],
+      "discovery": [
+        "creative"
+      ]
+    },
+    {
+      "id": "stoic-editions",
+      "name": "Annotated Stoic Classics",
+      "tier": 2,
+      "category": "Publishing",
+      "status": "In preparation",
+      "line": "Reading guides to Marcus Aurelius and Seneca.",
+      "description": "I’m preparing annotated editions of Meditations and On the Shortness of Life.",
+      "technologies": [],
+      "links": [],
+      "accent": "#d8b573",
+      "media": {
+        "gallery": [
+          {
+            "id": "seneca",
+            "type": "image",
+            "title": "Seneca",
+            "alt": "Red and gold cover of On the Shortness of Life with a sundial",
+            "caption": "On the Shortness of Life · Cover proof",
+            "src": "/public/project-library/stoic-editions/gallery/seneca-900.webp",
+            "width": 1009,
+            "height": 1558,
+            "srcset": [
+              {
+                "src": "/public/project-library/stoic-editions/gallery/seneca-480.webp",
+                "width": 480,
+                "height": 741,
+                "bytes": 86234,
+                "sha256": "eda4b5205efe517711001ee47b1d1c16733c9e77054887f5951c0c598b433cdc"
+              },
+              {
+                "src": "/public/project-library/stoic-editions/gallery/seneca-900.webp",
+                "width": 900,
+                "height": 1390,
+                "bytes": 363818,
+                "sha256": "d9c9b64c7e301670c997f123991964c3e18a6d0155bf45006b9c039edbe12829"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/stoic-editions/gallery/seneca-thumb.webp",
+              "width": 192,
+              "height": 296,
+              "bytes": 18594,
+              "sha256": "b7c7f3e7c13886f016b6a2c7c765118bf12f6344993e3bc2fb8a46f3044eaeb4"
+            },
+            "full": {
+              "src": "/public/project-library/stoic-editions/gallery/seneca-full.webp",
+              "width": 1009,
+              "height": 1558,
+              "bytes": 445890,
+              "sha256": "676dac0eb5d39b065f78a2248eed0d7157d8dac214394f7bc5b2fa54e8a6128d"
+            },
+            "provenance": {
+              "sourceProject": "Stoic editions",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "paperback cover proofs",
+              "publicationApprovedAt": "2026-12-26"
+            }
+          },
+          {
+            "id": "meditations",
+            "type": "image",
+            "title": "Marcus Aurelius",
+            "alt": "Green and gold cover of Meditations with a stone arch",
+            "caption": "Meditations · Cover proof",
+            "src": "/public/project-library/stoic-editions/gallery/meditations-900.webp",
+            "width": 1009,
+            "height": 1558,
+            "srcset": [
+              {
+                "src": "/public/project-library/stoic-editions/gallery/meditations-480.webp",
+                "width": 480,
+                "height": 741,
+                "bytes": 80394,
+                "sha256": "0cdfd4628a4688b0997c5a8b0d054d5ef583536bcf4a21da7e32624a60f6db60"
+              },
+              {
+                "src": "/public/project-library/stoic-editions/gallery/meditations-900.webp",
+                "width": 900,
+                "height": 1390,
+                "bytes": 344076,
+                "sha256": "dcdd9c2cc672a29277ad28685c455c348b466d849a3fb0dfa246f8ba606643c5"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/stoic-editions/gallery/meditations-thumb.webp",
+              "width": 192,
+              "height": 296,
+              "bytes": 16878,
+              "sha256": "040a9c63b9ac9c25e374999834607f4c3d02a6b4fd5ea16e78f86de196ba8f26"
+            },
+            "full": {
+              "src": "/public/project-library/stoic-editions/gallery/meditations-full.webp",
+              "width": 1009,
+              "height": 1558,
+              "bytes": 417774,
+              "sha256": "b7aaff17f222a79e706b72fcfd8b8eb01fcf4d19adda71d3f3c5c102f6a17f81"
+            },
+            "provenance": {
+              "sourceProject": "Stoic editions",
+              "clearance": "local-preview",
+              "publication": "owner-approved",
+              "captureDate": "2026-12-26",
+              "captureMode": "paperback cover proofs",
+              "publicationApprovedAt": "2026-12-26"
+            }
+          }
+        ],
+        "cover": {
+          "src": "/public/project-library/stoic-editions/v1/300.webp",
+          "srcset": [
+            {
+              "src": "/public/project-library/stoic-editions/v1/300.webp",
+              "width": 300,
+              "height": 450,
+              "bytes": 35410,
+              "sha256": "9e3d19210ce8d6c723f18b7f4598795e92a58286831ce690333a1a3340129cb9"
+            },
+            {
+              "src": "/public/project-library/stoic-editions/v1/600.webp",
+              "width": 600,
+              "height": 900,
+              "bytes": 160082,
+              "sha256": "2603ed247b8f4c112c1f7725482ee5334fd1d326e596ffe9d6abc57211167101"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "Meditations (Annotated) by Marcus Aurelius, with a stone arch opening onto a sunlit landscape",
+          "fit": "contain",
+          "provenance": {
+            "sourceProject": "Stoic editions",
+            "clearance": "local-preview",
+            "publication": "owner-approved",
+            "captureDate": "2026-12-26",
+            "captureMode": "paperback cover proofs",
+            "publicationApprovedAt": "2026-12-26"
+          }
+        }
+      },
+      "details": {
+        "capabilities": [
+          "A reading guide for each of the twelve books of Meditations",
+          "A reading companion and 51 notes on Seneca’s essay"
+        ],
+        "note": ""
+      },
+      "aliases": [
+        "Stoicism",
+        "Marcus Aurelius",
+        "Seneca",
+        "Meditations"
+      ],
+      "discovery": [
+        "creative"
+      ]
+    },
+    {
+      "id": "hex-colour-book",
+      "name": "HEX Colour Guide",
+      "tier": 2,
+      "category": "Web & design",
+      "status": "Website",
+      "line": "Learn how hex colour codes work.",
+      "description": "See how the three pairs in a hex code change a colour.",
+      "technologies": [
+        "Astro",
+        "TypeScript",
+        "CSS"
+      ],
+      "links": [
+        {
+          "label": "Visit website",
+          "url": "https://hex2.pages.dev/"
+        }
+      ],
+      "accent": "#55e6a5",
+      "media": {
+        "cover": {
+          "src": "/public/project-library/hex-colour-guide/v1/cover.svg",
+          "srcset": [
+            {
+              "src": "/public/project-library/hex-colour-guide/v1/cover.svg",
+              "width": 600,
+              "height": 900,
+              "bytes": 1983,
+              "sha256": "7797cbe9412b14fc2a6da0f04484c53a69469e7636954bbd77344b49cf6961bf"
+            }
+          ],
+          "width": 600,
+          "height": 900,
+          "alt": "HEX Colour Guide — mint, lilac and peach colour specimen cards on an ivory cover",
+          "fit": "contain"
+        },
+        "motion": null,
+        "gallery": [
+          {
+            "id": "reader",
+            "type": "image",
+            "title": "Colour guide",
+            "alt": "HEX homepage with four swatches from thistle to crimson",
+            "caption": "Four colours and their six-digit codes.",
+            "src": "/public/project-library/hex-colour-guide/gallery/reader-900.webp",
+            "width": 1440,
+            "height": 900,
+            "srcset": [
+              {
+                "src": "/public/project-library/hex-colour-guide/gallery/reader-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 6940,
+                "sha256": "2436f73cfd6a93f4c9a51d67cc49176f23874956631abc7aa1f693c40df440de"
+              },
+              {
+                "src": "/public/project-library/hex-colour-guide/gallery/reader-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 18386,
+                "sha256": "b60411bbad5b805b5d5a605999c386458cc5e65162c6253b24f6df35717c8e58"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/hex-colour-guide/gallery/reader-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 2302,
+              "sha256": "3adf0e531c0cce84367401a6655d4c17f69830925fde59c7f189321c9a50185d"
+            },
+            "full": {
+              "src": "/public/project-library/hex-colour-guide/gallery/reader-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 32172,
+              "sha256": "a17c1690d34f24ccd02e1ffcc5c32d4f87f24493d305c9eb558ba1a154a8b47e"
+            },
+            "provenance": {
+              "sourceUrl": "https://hex2.pages.dev/",
+              "clearance": "public-site-capture",
+              "reviewedAt": "2026-12-26"
+            }
+          }
+        ]
+      },
+      "details": {
+        "capabilities": [
+          "Compare RGB values and contrast across 60 colours",
+          "Explore five palette collections"
+        ],
+        "note": ""
+      },
+      "aliases": [
+        "HEX",
+        "Hex2",
+        "Hex Colour Book"
+      ],
+      "discovery": [
+        "web",
+        "creative",
+        "workshop"
+      ]
+    },
+    {
       "id": "pure-scottish",
       "name": "Pure Scottish",
       "tier": 2,
       "category": "Publishing",
       "status": "Book in progress",
       "line": "An illustrated book of Scots words and slang.",
-      "description": "An illustrated, humorous collection of Scots vocabulary and Scottish slang, currently in development.",
+      "description": "An illustrated guide to Scots words and slang, with a little humour.",
       "technologies": [
         "Canva authoring",
         "PNG/PDF exports",
@@ -1884,10 +2591,7 @@
         "gallery": []
       },
       "details": {
-        "capabilities": [
-          "Scots vocabulary",
-          "Illustrated humour"
-        ],
+        "capabilities": [],
         "note": ""
       },
       "aliases": [],
@@ -1914,6 +2618,10 @@
         {
           "label": "Visit website",
           "url": "https://get-optimized.pages.dev"
+        },
+        {
+          "label": "View book",
+          "url": "https://www.amazon.co.uk/dp/B0F9B2MN62"
         }
       ],
       "accent": "#79bfd6",
@@ -1938,13 +2646,58 @@
           "fit": "contain"
         },
         "motion": null,
-        "gallery": []
+        "gallery": [
+          {
+            "id": "learn",
+            "type": "image",
+            "title": "Learning hub",
+            "alt": "Get Optimized learning site with a diagram of a search result",
+            "caption": "The six-level SEO course and its case studies.",
+            "src": "/public/project-library/get-optimized/gallery/learn-900.webp",
+            "width": 1440,
+            "height": 900,
+            "srcset": [
+              {
+                "src": "/public/project-library/get-optimized/gallery/learn-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 11244,
+                "sha256": "a029305343197a6f2cbdecf6e709a2ea8762025a6d12667cf2b102af626f277d"
+              },
+              {
+                "src": "/public/project-library/get-optimized/gallery/learn-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 34006,
+                "sha256": "c12967d9b363d38639eca2c583d05882f1d811d06af62bbfff4c180378faab27"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/get-optimized/gallery/learn-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 3236,
+              "sha256": "7901b13c8a5fcb437d6bb937f0c46a6927ef10abbd4d66fc905b21fade33ed73"
+            },
+            "full": {
+              "src": "/public/project-library/get-optimized/gallery/learn-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 56868,
+              "sha256": "0b4a3e51169040da910d525513b70153f0f99e25e40122b8eefc83f8f005eb4f"
+            },
+            "provenance": {
+              "sourceUrl": "https://get-optimized.pages.dev/",
+              "clearance": "public-site-capture",
+              "reviewedAt": "2026-12-26"
+            }
+          }
+        ]
       },
       "details": {
         "capabilities": [
-          "Published practical SEO book",
-          "Companion learning-resource website",
-          "A public experiment applying the book’s own SEO advice"
+          "Six levels of practical SEO lessons",
+          "Case studies, including Font Size Tweak"
         ],
         "note": ""
       },
@@ -1954,7 +2707,8 @@
       ],
       "publication": {
         "purchaseUrl": "https://www.amazon.co.uk/dp/B0F9B2MN62"
-      }
+      },
+      "summary": "Can an SEO book rank using its own advice? I’m testing it on the companion site."
     },
     {
       "id": "font-size-tweak-free",
@@ -1963,7 +2717,7 @@
       "category": "Tools",
       "status": "Released · v1.1.0",
       "line": "A free tool for classic Windows text sizes.",
-      "description": "A free portable utility for classic Windows font metrics, with a sample preview and restore controls.",
+      "description": "Adjust classic Windows text sizes with a free portable app.",
       "technologies": [
         "Python",
         "Tkinter",
@@ -2024,9 +2778,8 @@
       },
       "details": {
         "capabilities": [
-          "Portable Windows utility",
-          "Classic font metrics",
-          "Sample preview and restore controls"
+          "Preview a sample before applying changes",
+          "Restore your previous sizes"
         ],
         "note": ""
       },
@@ -2045,7 +2798,7 @@
       "category": "Web & design",
       "status": "Website",
       "line": "Browser tools for hex, binary and checksums.",
-      "description": "Practical browser tools, guides and courses for exploring data and technical ideas. Hex Labs brings together utilities such as a hex-to-decimal converter, binary editor and checksum calculator with supporting learning material.",
+      "description": "Convert hex, edit binary data and calculate checksums in the browser.",
       "technologies": [
         "Astro",
         "TypeScript",
@@ -2093,15 +2846,60 @@
           }
         },
         "motion": null,
-        "gallery": []
+        "gallery": [
+          {
+            "id": "tools",
+            "type": "image",
+            "title": "Workbench",
+            "alt": "Hex Labs showing byte values, a waveform and browser tools",
+            "caption": "Interactive examples for binary data and sound.",
+            "src": "/public/project-library/hex-labs/gallery/tools-900.webp",
+            "width": 1440,
+            "height": 900,
+            "srcset": [
+              {
+                "src": "/public/project-library/hex-labs/gallery/tools-480.webp",
+                "width": 480,
+                "height": 300,
+                "bytes": 10830,
+                "sha256": "1669145cc251d9f262e90a5f0f7ca6239f4e3fe973e109c7214e5b81ec62d0b6"
+              },
+              {
+                "src": "/public/project-library/hex-labs/gallery/tools-900.webp",
+                "width": 900,
+                "height": 563,
+                "bytes": 30664,
+                "sha256": "a26e16f9ecf6aa393f1fe8f83e5294ed687cda2775d6af1e00e628d8e87e319b"
+              }
+            ],
+            "thumbnail": {
+              "src": "/public/project-library/hex-labs/gallery/tools-thumb.webp",
+              "width": 192,
+              "height": 120,
+              "bytes": 3064,
+              "sha256": "8c30951951dcaf79941871eab4a372ba1cfb60b375babdad95fda7af4ac320c9"
+            },
+            "full": {
+              "src": "/public/project-library/hex-labs/gallery/tools-full.webp",
+              "width": 1440,
+              "height": 900,
+              "bytes": 53874,
+              "sha256": "0ecf9881cb7f752b03410508ed6b6294f67dab330a95f6e6521fc74b15735cab"
+            },
+            "provenance": {
+              "sourceUrl": "https://hex-labs.pages.dev/",
+              "clearance": "public-site-capture",
+              "reviewedAt": "2026-12-26"
+            }
+          }
+        ]
       },
       "details": {
         "capabilities": [
-          "Browser tools for hex conversion, binary editing and checksum calculations",
-          "Practical guides explaining tools and technical concepts",
-          "Structured courses covering remapping and music production fundamentals"
+          "Follow worked examples in the guides",
+          "Explore courses on remapping and music production"
         ],
-        "note": "Hex Labs is separate from HEX Colour Guide, the colour reference in the workshop row."
+        "note": ""
       },
       "aliases": [
         "Hex Labs"
@@ -2117,7 +2915,7 @@
       "category": "AI & audio",
       "status": "Research / prototype",
       "line": "Experiments with Scottish accents in AI speech.",
-      "description": "A personal exploration of Scottish speech and local voice AI, aiming to carry a speaker’s accent, rhythm and character into generated speech. Includes a guided recording studio and local synthesis experiments.",
+      "description": "I’m testing how well a local speech model keeps a Scottish accent.",
       "technologies": [
         "Python",
         "Qwen3-TTS",
@@ -2160,11 +2958,10 @@
       },
       "details": {
         "capabilities": [
-          "Guided recording with calibration, listen-back and quality review",
-          "Local Qwen3-TTS voice synthesis experiments",
-          "Reference comparisons for accent and voice identity"
+          "Record and review voice samples",
+          "Compare Qwen3-TTS output with the original"
         ],
-        "note": "Research prototype. Scottish accent, pronunciation and voice identity are still being evaluated; fine-tuning remains future work."
+        "note": ""
       },
       "aliases": [
         "Gregg AI",
@@ -2181,7 +2978,7 @@
       "category": "Web & design",
       "status": "Website",
       "line": "Browser tools, guides and project notes.",
-      "description": "I use 404cache to share browser tools, project notes and guides about building for the web.",
+      "description": "I publish small browser tools and write about how I build them.",
       "technologies": [
         "Next.js",
         "React",
@@ -2267,9 +3064,8 @@
       },
       "details": {
         "capabilities": [
-          "Browser-based tools",
-          "Practical project notes",
-          "Guides from building on the web"
+          "Generate QR codes in the browser",
+          "Read project notes from Astro Genesis and other builds"
         ],
         "note": ""
       },
@@ -2288,7 +3084,7 @@
       "category": "Web & design",
       "status": "Public dashboard",
       "line": "Dashboards for tracking GitHub projects.",
-      "description": "GitHub-powered dashboards and automation for project metrics and website preview captures.",
+      "description": "Track GitHub activity and app downloads across my projects.",
       "technologies": [
         "Node.js",
         "GitHub Actions",
@@ -2347,9 +3143,8 @@
       },
       "details": {
         "capabilities": [
-          "GitHub-powered dashboards",
-          "Project metrics",
-          "Website preview automation"
+          "Compare project metrics",
+          "Capture website previews automatically"
         ],
         "note": ""
       },
@@ -2366,7 +3161,7 @@
       "category": "AI & audio",
       "status": "Prototype",
       "line": "Compose with code.",
-      "description": "A code-first music mix engine built around text commands, YAML and Python audio rendering.",
+      "description": "Write a piece of music in text and YAML, then render it with Python.",
       "technologies": [
         "Python",
         "pydub",
@@ -2418,10 +3213,7 @@
         "gallery": []
       },
       "details": {
-        "capabilities": [
-          "Text and YAML composition",
-          "Python audio rendering"
-        ],
+        "capabilities": [],
         "note": ""
       },
       "aliases": [],
@@ -2437,7 +3229,7 @@
       "category": "Games",
       "status": "In development",
       "line": "A browser game about trading in a fictional market.",
-      "description": "A fictional browser market game with local progress, a playful economy and recovered-software minigames.",
+      "description": "Trade fictional stocks, run a relay and uncover arcade games on a simulated desktop.",
       "technologies": [
         "React",
         "JavaScript",
@@ -2490,15 +3282,15 @@
       },
       "details": {
         "capabilities": [
-          "Fictional browser economy",
-          "Local progress",
-          "Recovered-software minigames"
+          "Collect hidden artefacts",
+          "Keep progress in the current browser"
         ],
-        "note": "The 404cache browser-game project: a fictional market and digital-world prototype with local progress."
+        "note": ""
       },
       "aliases": [
         "404cache",
-        "404cache stocks"
+        "404cache stocks",
+        "404cache"
       ],
       "discovery": [
         "web"
@@ -2511,7 +3303,7 @@
       "category": "Tools",
       "status": "In development",
       "line": "Browser tools for everyday fixes and checks.",
-      "description": "A growing collection of practical browser tools, fixes, diagnostics and generators. Working title.",
+      "description": "A collection of browser tools for quick checks, fixes and file generation.",
       "technologies": [
         "Astro",
         "React",
@@ -2558,11 +3350,8 @@
         "gallery": []
       },
       "details": {
-        "capabilities": [
-          "Browser tools and generators",
-          "Fixes and diagnostics"
-        ],
-        "note": "Working title; still in development."
+        "capabilities": [],
+        "note": ""
       },
       "aliases": [],
       "discovery": [
@@ -2577,7 +3366,7 @@
       "category": "Tools",
       "status": "Windows MVP",
       "line": "Offline reference material and portable tools.",
-      "description": "An offline-first knowledge and utility platform, currently focused on a portable Windows MVP.",
+      "description": "Carry reference material and Windows utilities on a USB drive for use offline.",
       "technologies": [
         "Electron",
         "React",
@@ -2625,140 +3414,11 @@
         "gallery": []
       },
       "details": {
-        "capabilities": [
-          "Offline-first knowledge",
-          "Portable Windows utilities"
-        ],
-        "note": "Currently a Windows MVP."
-      },
-      "aliases": [],
-      "discovery": [
-        "workshop"
-      ]
-    },
-    {
-      "id": "tease",
-      "name": "tease",
-      "tier": 3,
-      "category": "Publishing",
-      "status": "In development",
-      "line": "Draft and plan posts before you publish.",
-      "description": "A local-first publishing workspace for draft variations, destination plans and creator-confirmed outcomes.",
-      "technologies": [
-        "React",
-        "TypeScript",
-        "Vite",
-        "Tailwind CSS",
-        "IndexedDB"
-      ],
-      "links": [],
-      "accent": "#e0a5ad",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/tease/v2/300.webp",
-          "srcset": [
-            {
-              "src": "/public/project-library/tease/v2/300.webp",
-              "width": 300,
-              "height": 450,
-              "bytes": 9416,
-              "sha256": "43767e34f92ca84d0055ccbd23eeddbb3943692c0dbe45d8cbaa6465c23c06f3"
-            },
-            {
-              "src": "/public/project-library/tease/v2/600.webp",
-              "width": 600,
-              "height": 900,
-              "bytes": 30594,
-              "sha256": "2dc269ca72153c4de23f48263199a5afadded3563bc978189f3406c111b0a208"
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "tease — wine-red silk folds and a narrow rose-gold reveal against black cherry shadow",
-          "fit": "contain",
-          "provenance": {
-            "kind": "generated-promotional-artwork",
-            "tool": "built-in-imagegen",
-            "publication": "owner-approved",
-            "createdAt": "2026-12-12",
-            "sourceSha256": "621ec134e1ee5fd092222f4c95c90e87f7efe63f0f74bcbe63eb404183871ad2",
-            "reference": "Original lowercase tease typography and creator-workspace identity; owner direction: sensual and mysterious, replacing the cartoon lips",
-            "note": "Owner-requested project cover refinement. Promotional artwork, not a product screenshot. Original cover preserved.",
-            "publicationApprovedAt": "2026-12-12"
-          }
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "Draft variations",
-          "Destination plans",
-          "Creator-confirmed outcomes"
-        ],
+        "capabilities": [],
         "note": ""
       },
       "aliases": [],
       "discovery": [
-        "workshop"
-      ]
-    },
-    {
-      "id": "hex-colour-book",
-      "name": "HEX Colour Guide",
-      "tier": 3,
-      "category": "Web & design",
-      "status": "Website",
-      "line": "Learn how hex colour codes work.",
-      "description": "Learn to read hexadecimal colour through 60 curated specimens, an interactive six-digit HEX reader, visual guides and palette collections. Explore RGB channels, compare colours and understand the structure behind each code.",
-      "technologies": [
-        "Astro",
-        "TypeScript",
-        "CSS"
-      ],
-      "links": [
-        {
-          "label": "Visit website",
-          "url": "https://hex2.pages.dev/"
-        }
-      ],
-      "accent": "#55e6a5",
-      "media": {
-        "cover": {
-          "src": "/public/project-library/hex-colour-guide/v1/cover.svg",
-          "srcset": [
-            {
-              "src": "/public/project-library/hex-colour-guide/v1/cover.svg",
-              "width": 600,
-              "height": 900,
-              "bytes": 1983,
-              "sha256": "7797cbe9412b14fc2a6da0f04484c53a69469e7636954bbd77344b49cf6961bf"
-            }
-          ],
-          "width": 600,
-          "height": 900,
-          "alt": "HEX Colour Guide — mint, lilac and peach colour specimen cards on an ivory cover",
-          "fit": "contain"
-        },
-        "motion": null,
-        "gallery": []
-      },
-      "details": {
-        "capabilities": [
-          "60 curated colour specimens with channel readings and contrast measurements",
-          "Interactive six-digit HEX reader and visual learning guides",
-          "Five palette collections with practical colour comparisons"
-        ],
-        "note": "The colour reference website is available now; a physical reference book remains exploratory."
-      },
-      "aliases": [
-        "HEX",
-        "Hex2",
-        "Hex Colour Book"
-      ],
-      "discovery": [
-        "web",
-        "creative",
         "workshop"
       ]
     },
@@ -2769,7 +3429,7 @@
       "category": "AI & audio",
       "status": "Work in progress",
       "line": "Three EPs in progress.",
-      "description": "EP_01, EP_02 and EP_03: three related music projects collected as one series. Unreleased work in progress.",
+      "description": "I’m writing and producing three connected EPs, starting with EP_01.",
       "technologies": [],
       "links": [],
       "accent": "#aaa1cf",
@@ -2797,10 +3457,7 @@
         "gallery": []
       },
       "details": {
-        "capabilities": [
-          "Three connected music projects",
-          "A shared series identity"
-        ],
+        "capabilities": [],
         "note": ""
       },
       "aliases": [
