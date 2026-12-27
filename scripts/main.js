@@ -37,14 +37,16 @@ toggle.addEventListener('click', () => {
   const fields = form.querySelectorAll('input[required], textarea[required]');
   const cfStatus = form.querySelector('#cf-status');
   const btn = form.querySelector('button[type="submit"]');
+  const submitLabel = btn?.querySelector('span') || btn;
+  const idleLabel = submitLabel?.textContent;
   let sending = false;
   let checking = false;
   let connectionRevision = 0;
-  // Contact collapse: reveal challenge when needed
+  // Only the standalone contact page has a disclosure button.
   const humanChallenge = document.getElementById('humanChallenge');
   const humanToggle = document.getElementById('humanToggle');
   const messageField = document.getElementById('cf-message');
-  let challengeShown = false;
+  let challengeShown = !humanToggle;
 
   const setChallengeCollapsed = (collapsed) => {
     if (!humanChallenge) return;
@@ -63,12 +65,8 @@ toggle.addEventListener('click', () => {
     }
   };
 
-  if (humanChallenge) {
-    setChallengeCollapsed(true);
-    challengeShown = false;
-  }
-
   if (humanToggle) {
+    setChallengeCollapsed(true);
     humanToggle.setAttribute('aria-expanded', 'false');
     humanToggle.addEventListener('click', () => {
       showChallenge();
@@ -92,7 +90,7 @@ toggle.addEventListener('click', () => {
     btn.disabled = sending || form.dataset.validated !== 'true';
     btn.classList.toggle('opacity-60', btn.disabled);
     btn.classList.toggle('cursor-not-allowed', btn.disabled);
-    btn.textContent = checking ? 'Checking…' : sending ? 'Sending…' : 'Send';
+    submitLabel.textContent = checking ? 'Checking…' : sending ? 'Sending…' : idleLabel;
     const resetButton = document.getElementById('hcRefresh');
     if (resetButton) resetButton.disabled = sending;
   };

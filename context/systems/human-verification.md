@@ -10,8 +10,7 @@ pulse, shows a checkmark and says “Connection made. Hello, human.”
 The compact cyberpunk treatment caps the panel at 420px wide and approximately
 176px tall at its resting size. Mint/copper corner brackets, diamond contacts,
 subtle grid illumination and a glowing completed trace reuse the site's theme
-tokens. Touch targets remain 48px despite the smaller visible contacts. The
-homepage's introductory verification copy disappears when the circuit opens.
+tokens. Touch targets remain 48px despite the smaller visible contacts.
 
 The circuit is the friendly interaction layer. Actual abuse protection is enforced
 by `/api/contact` using Cloudflare Turnstile's Siteverify service. Completing or
@@ -80,8 +79,9 @@ References: [Siteverify and token reuse](https://developers.cloudflare.com/turns
 
 ## Interaction contract
 
-- Reveal on message focus or the explicit Make contact button. Explicit reveal
-  focuses the visitor's point; automatic reveal leaves focus in the message.
+- The homepage shows the circuit directly below the fields. The standalone form
+  reveals it on message focus or via the Make contact button. Explicit reveal
+  focuses the visitor's point. Automatic reveal leaves focus in the message.
 - Drag You to Adam, or select You then Adam with taps/clicks. There is no time
   limit, precision tracing requirement or penalty for an incomplete connection.
 - Keyboard: Tab between native buttons; Enter/Space selects each point.

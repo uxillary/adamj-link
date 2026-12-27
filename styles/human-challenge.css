@@ -3,8 +3,6 @@
 .contact-security{max-width:420px}
 .contact-security.is-interactive{margin-block:12px}
 #humanChallenge.is-collapsed{display:none}
-:where(.homepage-page) .contact-verification-head:has(.human-toggle[hidden]){display:none}
-:where(.homepage-page) .contact-verification:has(.human-toggle[hidden]) :is(.human-challenge,.human-mount){margin-top:0}
 .make-contact{--mc-ink:var(--brand-ink);position:relative;width:100%;max-width:420px;color:var(--text);border:1px solid color-mix(in srgb,var(--mc-ink) 23%,var(--border));border-radius:2px;background:var(--surface-raised);overflow:hidden;font-family:var(--font-sans)}
 .make-contact::before,.make-contact::after{content:"";position:absolute;z-index:2;width:18px;height:7px;pointer-events:none}
 .make-contact::before{top:0;left:0;border-top:2px solid var(--mc-ink);border-left:2px solid var(--mc-ink)}

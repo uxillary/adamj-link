@@ -1,6 +1,7 @@
 (function () {
   const mount = document.getElementById('hcMount');
   if (!mount) return;
+  const instruction = mount.dataset.instruction || 'Drag You to Adam, or tap each point.';
 
   // The circuit is the interaction layer; /api/contact verifies Turnstile.
   const layouts = [[52, 80, 36], [80, 52, 96], [66, 66, 36]];
@@ -39,7 +40,7 @@
           <button class="mc-point mc-you" type="button" style="--point-x:16%;--point-y:${sy / 132 * 100}%" aria-label="Your point. Select to start the connection." aria-pressed="false"><span class="mc-point-ring" aria-hidden="true"><span></span></span><span class="mc-point-label">You</span></button>
           <button class="mc-point mc-adam" type="button" style="--point-x:84%;--point-y:${ey / 132 * 100}%" aria-label="Adam’s point. Select after your point to connect." aria-pressed="false"><span class="mc-point-ring" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 20 20" fill="none"><path d="m5 10 3.5 3.5L15 7" stroke="currentColor" stroke-width="1.6"/></svg><span></span></span><span class="mc-point-label">Adam</span></button>
         </div>
-        <footer class="mc-foot"><span class="mc-indicator" aria-hidden="true"></span><p id="hcStatus" role="status" aria-live="polite" aria-atomic="true">Drag You to Adam, or tap each point.</p><span class="mc-state" aria-hidden="true">Open circuit</span></footer>
+        <footer class="mc-foot"><span class="mc-indicator" aria-hidden="true"></span><p id="hcStatus" role="status" aria-live="polite" aria-atomic="true"></p><span class="mc-state" aria-hidden="true">Open circuit</span></footer>
       </section>`;
 
     const panel = mount.querySelector('.make-contact');
@@ -48,6 +49,7 @@
     const end = mount.querySelector('.mc-adam');
     const wire = mount.querySelector('.mc-wire');
     const status = mount.querySelector('#hcStatus');
+    status.textContent = instruction;
     const stateLabel = mount.querySelector('.mc-state');
 
     function setArmed(value) {
@@ -55,7 +57,7 @@
       armed = value;
       panel.dataset.state = value ? 'armed' : 'idle';
       start.setAttribute('aria-pressed', String(value));
-      status.textContent = value ? 'Select Adam to connect. Esc cancels.' : 'Drag You to Adam, or tap each point.';
+      status.textContent = value ? 'Select Adam to connect. Esc cancels.' : instruction;
       stateLabel.textContent = value ? 'Connecting' : 'Open circuit';
       wire.setAttribute('d', `M64 ${sy} H120`);
     }

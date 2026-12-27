@@ -52,7 +52,7 @@
   <link rel="stylesheet" href="/styles/project-components.css?v=selection1">
   <link rel="stylesheet" href="/styles/living-artwork.css">
   <link rel="stylesheet" href="/styles/media-gallery.css?v=p06">
-  <link rel="stylesheet" href="/styles/homepage.css?v=posts26">
+  <link rel="stylesheet" href="/styles/homepage.css?v=contact26">
   <link rel="stylesheet" href="/styles/homepage-hero-mark.css">
   <link rel="stylesheet" href="/styles/site-shell.css">
   <link rel="stylesheet" href="/styles/human-challenge.css">
@@ -101,44 +101,58 @@
 {{SHIPPED}}
 {{BUILDING}}
 {{WRITING}}
-<section class="contact section" id="contact" aria-labelledby="contact-title"><div class="contact-copy"><p class="eyebrow">04 / Say hello</p><h2 id="contact-title">Got something <br>in mind?</h2><p>Want to work together or ask me something? Send me a message.</p><a class="contact-email" href="mailto:mail@adamj.link">mail@adamj.link ↗</a><div class="direct-contact"><a href="tel:+447396961595">Call Adam ↗</a><a href="https://wa.me/447396961595" target="_blank" rel="noopener">WhatsApp ↗</a></div></div><div class="contact-form-wrap"><form id="contactForm" class="contact-form">
-          <div class="contact-fields">
-            <div class="contact-field">
-              <label for="cf-name">Name</label>
-              <input id="cf-name" name="name" autocomplete="name" type="text" required maxlength="100" placeholder="Name" aria-invalid="false" />
-            </div>
-            <div class="contact-field">
-              <label for="cf-email">Email</label>
-              <input id="cf-email" name="email" autocomplete="email" type="email" required maxlength="254" placeholder="Email" aria-invalid="false" />
-            </div>
-            <div class="contact-field contact-field-message">
-              <label for="cf-message">Message</label>
-              <textarea id="cf-message" name="message" rows="3" required maxlength="5000" placeholder="Message" aria-invalid="false"></textarea>
-            </div>
-          </div>
+<section class="contact section" id="contact" aria-labelledby="contact-title">
+  <div class="contact-copy">
+    <p class="eyebrow">04 / Say hello</p>
+    <h2 id="contact-title">Got something<br> in mind?<svg class="contact-flight" aria-hidden="true" viewBox="0 0 206 84" fill="none">
+      <path d="M4 49C43 78 99 67 91 38C85 16 53 36 72 51C89 65 122 48 144 28" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="4 6"/>
+      <g fill="currentColor">
+        <path d="M137 17 201 3 157 27Z"/>
+        <path opacity=".45" d="M157 27 201 3 160 46Z"/>
+        <path opacity=".68" d="M160 46 164 31 175 36Z"/>
+        <path d="M164 31 201 3 185 53Z"/>
+      </g>
+    </svg></h2>
+    <p>Want to work together or ask me something? Send me a message.</p>
+    <a class="contact-email" href="mailto:mail@adamj.link">mail@adamj.link <span aria-hidden="true">↗</span></a>
+    <div class="direct-contact">
+      <a href="tel:+447396961595"><svg width="18" height="18" aria-hidden="true"><use href="/public/icons.svg#phone"></use></svg>Call Adam</a>
+      <a href="https://wa.me/447396961595" target="_blank" rel="noopener"><svg width="19" height="19" aria-hidden="true"><use href="/public/icons.svg#whatsapp"></use></svg>WhatsApp</a>
+    </div>
+  </div>
+  <div class="contact-form-wrap">
+    <form id="contactForm" class="contact-form">
+      <div class="contact-fields">
+        <div class="contact-field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" autocomplete="name" type="text" required maxlength="100" placeholder="Your name" aria-invalid="false" />
+        </div>
+        <div class="contact-field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" autocomplete="email" type="email" required maxlength="254" placeholder="you@example.com" aria-invalid="false" />
+        </div>
+        <div class="contact-field contact-field-message">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="3" required maxlength="5000" placeholder="What’s on your mind?" aria-invalid="false"></textarea>
+        </div>
+      </div>
 
-          <div class="contact-honey" aria-hidden="true"><label for="cf-website">Leave this field empty</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off" maxlength="200"></div>
-          <div class="contact-verification">
-            <div class="contact-verification-head">
-              <div>
-                <span class="contact-kicker">Verification</span>
-                <p>Complete the check to send your message.</p>
-              </div>
-              <button type="button" id="humanToggle" class="human-toggle focus-ring" aria-controls="humanChallenge" aria-expanded="false">
-                <span>Make contact ↗</span>
-              </button>
-            </div>
-            <!-- Human challenge -->
-            <div id="humanChallenge" class="human-challenge">
-              <div id="hcMount" class="human-mount"></div>
-            </div>
-          </div>
+      <div class="contact-honey" aria-hidden="true"><label for="cf-website">Leave this field empty</label><input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off" maxlength="200"></div>
+      <div id="humanChallenge" class="human-challenge">
+        <div id="hcMount" class="human-mount" data-instruction="Tap You, then Adam to unlock Send."></div>
+      </div>
 
-          <div class="contact-submit-row">
-            <button type="submit" disabled class="contact-submit focus-ring">Send</button>
-            <p id="cf-status" class="contact-status" aria-live="polite"></p>
-          </div>
-        </form><noscript><p>Please use email to get in touch; the form requires JavaScript.</p></noscript></div></section>
+      <div class="contact-submit-row">
+        <button type="submit" disabled class="contact-submit focus-ring">
+          <span>Send message</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 18-6-6 18-4-8zM11 13 21 3"/></svg>
+        </button>
+      </div>
+      <p id="cf-status" class="contact-status" aria-live="polite"></p>
+    </form>
+    <noscript><p>Please use email to get in touch. The form requires JavaScript.</p></noscript>
+  </div>
+</section>
 </main>
 <footer class="site-footer"><div class="footer-top"><a class="footer-signature" href="mailto:mail@adamj.link">mail@adamj.link</a><nav class="footer-social" aria-label="Social links">
           <span class="footer-kicker">Social</span>
@@ -183,8 +197,8 @@
 </dialog>
 <script id="home-artwork-data" type="application/json">{{ARTWORK_DATA}}</script>
 <script src="/scripts/contact-protection.js"></script>
-<script src="/scripts/main.js"></script>
-<script src="/scripts/human-challenge.js"></script>
+<script src="/scripts/main.js?v=contact26"></script>
+<script src="/scripts/human-challenge.js?v=contact26"></script>
 <script src="/scripts/infinite-curios-posts.js?v=posts26"></script>
 <script src="/scripts/gh-contribs.js?v=event-ids"></script>
 <script type="module" src="/scripts/homepage.js?v=work26"></script>
