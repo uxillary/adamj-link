@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-27T17:46:44.314Z",
+  "generatedAt": "2026-12-28T04:47:52.699Z",
   "items": [
+    {
+      "id": "31526912638",
+      "repo": "adamj-link",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/adamj-link/commit/36a7aa80953a1f37c063ca398f75b0c5f8e5f7af",
+      "shortRef": "36a7aa8",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 176,
+        "deletions": 123,
+        "filesChanged": 7
+      }
+    },
+    {
+      "id": "25101668285",
+      "repo": "greg-ai",
+      "title": "greg-ai",
+      "type": "Release",
+      "url": "https://github.com/uxillary/greg-ai",
+      "shortRef": "",
+      "timeAgo": "4 hours ago",
+      "summary": "Release",
+      "repoMeta": {
+        "description": "Record voiceovers on Windows with mic calibration, 500 reading prompts and a local WAV library. Explore Scottish speech with optional Qwen3-TTS tools.",
+        "language": "Python",
+        "stars": 2
+      }
+    },
     {
       "id": "31455642941",
       "repo": "adamj-link",
@@ -8,7 +43,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/adamj-link/commit/88adf5f5068d4dc0539072fa0d4c930e72c69f34",
       "shortRef": "88adf5f",
-      "timeAgo": "20 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "ultra-light polished landing for Adam J",
@@ -31,8 +66,8 @@
       "timeAgo": "4 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
-        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
-        "language": "HTML",
+        "description": "Free, portable Windows 10 & 11 font size changer. Make File Explorer text, desktop icon labels, menus and title bars bigger without changing display scaling. Open-source alternative to Advanced System Font Changer.",
+        "language": "Python",
         "stars": 11
       },
       "commitMeta": {
@@ -51,8 +86,8 @@
       "timeAgo": "4 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
-        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
-        "language": "HTML",
+        "description": "Free, portable Windows 10 & 11 font size changer. Make File Explorer text, desktop icon labels, menus and title bars bigger without changing display scaling. Open-source alternative to Advanced System Font Changer.",
+        "language": "Python",
         "stars": 11
       },
       "commitMeta": {
@@ -71,8 +106,8 @@
       "timeAgo": "4 days ago",
       "summary": "Release",
       "repoMeta": {
-        "description": "Free tool alternative to Advanced System Font Changer, to change system font sizes",
-        "language": "HTML",
+        "description": "Free, portable Windows 10 & 11 font size changer. Make File Explorer text, desktop icon labels, menus and title bars bigger without changing display scaling. Open-source alternative to Advanced System Font Changer.",
+        "language": "Python",
         "stars": 11
       }
     },
@@ -83,7 +118,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/adamj-link/commit/79c7c5de14669a4a52691ab7bc4db9c2d4dcfed3",
       "shortRef": "79c7c5d",
-      "timeAgo": "8 days ago",
+      "timeAgo": "9 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "ultra-light polished landing for Adam J",
@@ -103,7 +138,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/adamj-link/commit/e71d1820f91a2efa3306075ac28274e96f09251d",
       "shortRef": "e71d182",
-      "timeAgo": "8 days ago",
+      "timeAgo": "9 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "ultra-light polished landing for Adam J",
@@ -134,46 +169,6 @@
         "additions": 464,
         "deletions": 203,
         "filesChanged": 18
-      }
-    },
-    {
-      "id": "30723779103",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/2614f46545e3647a2e385782107fcd044e54b670",
-      "shortRef": "2614f46",
-      "timeAgo": "9 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 56,
-        "deletions": 54,
-        "filesChanged": 18
-      }
-    },
-    {
-      "id": "30710527205",
-      "repo": "maintenance-goblin",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/maintenance-goblin/commit/bc495fde998fb0538e377ee28a5be4a63d181e85",
-      "shortRef": "bc495fd",
-      "timeAgo": "9 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "A lightweight Python-powered desktop app to automate essential PC maintenance tasks like SFC, DISM, temp cleanup, disk defrag, and more — all with a single click. Think of it as a digital spa day for your Windows machine.",
-        "language": "Python",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 7,
-        "deletions": 1,
-        "filesChanged": 3
       }
     }
   ]
