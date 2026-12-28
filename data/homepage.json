@@ -18,6 +18,7 @@
     "pure-scottish",
     "ep-series"
   ],
+  "bookDescription": "Learn SEO with 16 free lessons and 3 tools.",
   "bookImage": {
     "src": "/public/3d-cover-sm.png",
     "width": 200,
@@ -64,6 +65,9 @@
         "width": 1260,
         "height": 830
       }
+    },
+    "ep-series": {
+      "status": "Music in progress"
     },
     "gregg-ai": {
       "cover": "/public/homepage-media/greg-voice.svg",

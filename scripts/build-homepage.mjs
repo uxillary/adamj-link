@@ -92,7 +92,54 @@ function shipped() {
   </section>`;
 }
 function building(){return `<section class="building section" id="building" aria-labelledby="building-title"><div class="section-head"><div><p class="eyebrow">02 / In progress</p><h2 id="building-title">What I’m working on</h2></div><div><a class="text-link" href="/projects">All ${data.length} projects ↗</a></div></div><div class="building-grid">${plan.building.map(buildingCard).join('')}</div></section>`}
-function writing(){const book=get(plan.book);return `<section class="writing section" id="writing" aria-labelledby="writing-title"><div class="section-head"><div><p class="eyebrow">03 / Blog & books</p><h2 id="writing-title">Writing &amp; updates</h2></div><div class="writing-actions"><button id="refreshPosts" type="button">Refresh posts ↻</button><a class="text-link" href="${get('infinite-curios').links[0].url}">All writing ↗</a></div></div><div class="writing-grid"><div class="writing-posts"><p class="eyebrow">Latest from 404cache</p><div id="blogList" class="writing-post-list"><p>Loading the latest posts…</p></div><noscript><p><a href="https://infinite-curios.pages.dev">Read the latest writing at 404cache ↗</a></p></noscript></div><aside id="get-optimized" class="book-story"><a href="${href(book)}"><img src="${plan.bookImage.src}" width="${plan.bookImage.width}" height="${plan.bookImage.height}" loading="lazy" alt="${esc(plan.bookImage.alt)}"></a><div><h3><a href="${href(book)}">${esc(book.name)}</a></h3><p><a href="${esc(book.links[0].url)}">${esc(book.line)} ↗</a></p><a class="text-link" href="${book.publication.purchaseUrl}">Amazon ↗</a></div></aside></div><div class="creative-line"><span class="eyebrow">Books &amp; audio</span>${plan.creativeLinks.map(id=>{const p=get(id),card=plan.homeCards?.[id]||{};return `<a href="${href(p)}"><img src="${esc(card.cover||p.media.cover.src)}" width="30" height="45" loading="lazy" alt=""><span>${esc(card.name||p.name)}<small>${esc(card.status||p.status)}</small></span></a>`}).join('')}</div></section>`}
+function creativeGroup(label, category) {
+  const projects=plan.creativeLinks.map(get).filter(p=>p.category===category);
+  return `<section class="creative-group">
+    <h3 class="eyebrow">${label}</h3>
+    <div class="creative-line">${projects.map(p=>{
+      const card=plan.homeCards?.[p.id]||{};
+      return `<a href="${href(p)}">
+        <img src="${esc(card.cover||p.media.cover.src)}" width="70" height="105" loading="lazy" alt="">
+        <span>${esc(card.name||p.name)}<small>${esc(card.status||p.status)}</small></span>
+      </a>`;
+    }).join('')}</div>
+  </section>`;
+}
+function writing() {
+  const book=get(plan.book),blog=esc(get('infinite-curios').links[0].url);
+  return `<section class="writing section" id="writing" aria-labelledby="writing-title">
+    <div class="section-head">
+      <div><p class="eyebrow"><b>03</b> / From the studio</p><h2 id="writing-title">Writing, books &amp; audio</h2></div>
+      <a class="text-link" href="${blog}">All articles ↗</a>
+    </div>
+    <div class="writing-grid">
+      <div class="writing-posts">
+        <div class="writing-actions">
+          <h3 class="eyebrow">Latest from 404cache</h3>
+          <button id="refreshPosts" type="button" aria-label="Refresh posts" title="Refresh posts">↻</button>
+        </div>
+        <div id="blogList" class="writing-post-list" aria-live="polite"><p>Loading the latest posts…</p></div>
+        <noscript><p><a href="${blog}">Read the latest writing at 404cache ↗</a></p></noscript>
+      </div>
+      <aside id="get-optimized" class="book-story">
+        <a class="book-cover" href="${href(book)}"><img src="${esc(plan.bookImage.src)}" width="${plan.bookImage.width}" height="${plan.bookImage.height}" loading="lazy" alt="${esc(plan.bookImage.alt)}"></a>
+        <div>
+          <p class="eyebrow">Featured book</p>
+          <h3><a href="${href(book)}">${esc(book.name)}</a></h3>
+          <p class="book-description">${esc(plan.bookDescription)}</p>
+          <div class="book-links">
+            <a class="text-link" href="${esc(book.links[0].url)}">Free lessons ↗</a>
+            <a class="text-link" href="${esc(book.publication.purchaseUrl)}">Amazon ↗</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+    <div class="creative-groups">
+      ${creativeGroup('Books','Publishing')}
+      ${creativeGroup('Audio','AI & audio')}
+    </div>
+  </section>`;
+}
 const records=[...new Set(plan.building)].map(get).filter(p=>p.media.motion).map(p=>({id:p.id,name:p.name,motion:p.media.motion}));
 const replacements={HERO:hero(),ACTIVITY:activity(),SHIPPED:shipped(),BUILDING:building(),WRITING:writing(),ARTWORK_DATA:JSON.stringify(records).replace(/</g,'\\u003c')};
 let result=read('homepage/homepage.template.html');
