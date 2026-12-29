@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-29T05:55:02.801Z",
+  "generatedAt": "2026-12-29T19:37:12.514Z",
   "items": [
+    {
+      "id": "31682843308",
+      "repo": "greg-ai",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/greg-ai/commit/ef8eece1d38f27f3fc9f8dc0bde0cdd75d208b99",
+      "shortRef": "ef8eece",
+      "timeAgo": "2 days ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "Record voiceovers on Windows with mic calibration, 500 reading prompts and a local WAV library. Explore Scottish speech with optional Qwen3-TTS tools.",
+        "language": "Python",
+        "stars": 2
+      },
+      "commitMeta": {
+        "additions": 3,
+        "deletions": 3,
+        "filesChanged": 2
+      }
+    },
+    {
+      "id": "31678942536",
+      "repo": "github-visual-dictionary",
+      "title": "main",
+      "type": "Create",
+      "url": "https://github.com/uxillary/github-visual-dictionary",
+      "shortRef": "",
+      "timeAgo": "2 days ago",
+      "summary": "Created branch",
+      "repoMeta": {
+        "description": "A visual guide to GitHub icons, symbols, badges and status checks. Find the symbol you saw and learn what it means.",
+        "language": "JavaScript",
+        "stars": 0
+      }
+    },
     {
       "id": "31647634258",
       "repo": "tray-xmr",
@@ -8,7 +43,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/tray-xmr/commit/2670e15d918194546f702b7c89a1ba1d7fdcadd3",
       "shortRef": "2670e15",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Ember is a Windows app for Monero (XMR) CPU mining with XMRig. Review your setup, monitor hashrate locally and personalise your workshop. In development.",
@@ -28,7 +63,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/greg-ai/commit/94b13d80b7f62650bdacd175a5880f774ce663c8",
       "shortRef": "94b13d8",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "Record voiceovers on Windows with mic calibration, 500 reading prompts and a local WAV library. Explore Scottish speech with optional Qwen3-TTS tools.",
@@ -48,7 +83,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/adamj-link/commit/95ed21eded322b4c1395fcc8f20384beadf77476",
       "shortRef": "95ed21e",
-      "timeAgo": "13 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "ultra-light polished landing for Adam J",
@@ -68,11 +103,11 @@
       "type": "Push",
       "url": "https://github.com/uxillary/github-visual-dictionary/commit/5bb8dc78db9f439fc87cc9fe014d00b08bd1e16f",
       "shortRef": "5bb8dc7",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "A visual guide to GitHub icons, symbols, badges and status checks. Find the symbol you saw and learn what it means.",
-        "language": null,
+        "language": "JavaScript",
         "stars": 0
       },
       "commitMeta": {
@@ -88,7 +123,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/adamj-link/commit/785019be9fa67483cfca523170197573af557190",
       "shortRef": "785019b",
-      "timeAgo": "2 days ago",
+      "timeAgo": "3 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "ultra-light polished landing for Adam J",
@@ -108,7 +143,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/adamj-link/commit/495ac456e39ba6ad3574debfd5450db0c764b574",
       "shortRef": "495ac45",
-      "timeAgo": "2 days ago",
+      "timeAgo": "3 days ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "ultra-light polished landing for Adam J",
@@ -128,47 +163,12 @@
       "type": "Release",
       "url": "https://github.com/uxillary/greg-ai",
       "shortRef": "",
-      "timeAgo": "a day ago",
+      "timeAgo": "2 days ago",
       "summary": "Release",
       "repoMeta": {
         "description": "Record voiceovers on Windows with mic calibration, 500 reading prompts and a local WAV library. Explore Scottish speech with optional Qwen3-TTS tools.",
         "language": "Python",
         "stars": 2
-      }
-    },
-    {
-      "id": "25122116397",
-      "repo": "community",
-      "title": "community",
-      "type": "Discussion",
-      "url": "https://github.com/community/community",
-      "shortRef": "",
-      "timeAgo": "a day ago",
-      "summary": "Discussion",
-      "repoMeta": {
-        "description": "Public feedback discussions for: GitHub Mobile, GitHub Discussions, GitHub Codespaces, GitHub Sponsors, GitHub Issues and more!",
-        "language": "Ruby",
-        "stars": 9056
-      }
-    },
-    {
-      "id": "31526912638",
-      "repo": "adamj-link",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/adamj-link/commit/36a7aa80953a1f37c063ca398f75b0c5f8e5f7af",
-      "shortRef": "36a7aa8",
-      "timeAgo": "2 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "ultra-light polished landing for Adam J",
-        "language": "HTML",
-        "stars": 0
-      },
-      "commitMeta": {
-        "additions": 176,
-        "deletions": 123,
-        "filesChanged": 7
       }
     }
   ]
