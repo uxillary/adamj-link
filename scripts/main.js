@@ -406,6 +406,34 @@ function setNumber(id, value){
   }
 }
 
+async function readCounter(url, options){
+  const res = await fetch(url, options);
+  if(!res.ok) throw new Error('fetch failed');
+  const value = (await res.text()).trim();
+  if(!/^\d+$/.test(value) || !Number.isSafeInteger(Number(value))) throw new Error('invalid counter value');
+  return Number(value);
+}
+
+function displayCounter(el, value, store){
+  el.removeAttribute('title');
+  if(el.id === 'app-downloads-counter'){
+    const card = el.closest('.metric');
+    const label = card.querySelector('.metric-label');
+    const hasStore = Number.isSafeInteger(store) && store >= 0 && Number.isSafeInteger(value + store);
+    label.firstChild.textContent = hasStore ? 'Downloads & installs ' : 'App downloads ';
+    label.querySelector('small').textContent = hasStore ? 'GitHub + Store' : 'GitHub releases';
+    if(hasStore){
+      card.title = fmt(value) + ' GitHub downloads · ' + fmt(store) + ' Microsoft Store installs';
+      el.setAttribute('aria-description', card.title);
+      value += store;
+    }else{
+      card.removeAttribute('title');
+      el.removeAttribute('aria-description');
+    }
+  }
+  setNumber(el.id, value);
+}
+
 async function refreshCounters(){
   const maxAge = 10 * 60 * 1000;
   const now = Date.now();
@@ -415,22 +443,18 @@ async function refreshCounters(){
     try{
       const cached = sessionStorage.getItem(id);
       if(cached){
-        const {v, t} = JSON.parse(cached);
+        const {v, t, store} = JSON.parse(cached);
         if(now - t < maxAge){
-          setNumber(id, v);
+          displayCounter(el, v, store);
           continue;
         }
       }
-      const res = await fetch(url);
-      if(!res.ok) throw new Error('fetch failed');
-      const txt = await res.text();
-      const value = txt.trim();
-      if(!/^\d+$/.test(value)) throw new Error('invalid counter value');
-      const num = Number(value);
-      if(!Number.isSafeInteger(num)) throw new Error('invalid counter value');
-      setNumber(id, num);
-      sessionStorage.setItem(id, JSON.stringify({v:num, t:now}));
-      el.removeAttribute('title');
+      const [num, store] = await Promise.all([
+        readCounter(url),
+        id === 'app-downloads-counter' ? readCounter(new URL('store-installs.txt', url), {signal: AbortSignal.timeout?.(5000)}).catch(() => null) : null
+      ]);
+      displayCounter(el, num, store);
+      sessionStorage.setItem(id, JSON.stringify({v:num, t:now, store}));
     }catch{
       el.title = 'Temporarily unavailable';
     }
