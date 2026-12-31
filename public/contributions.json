@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-30T19:01:12.104Z",
+  "generatedAt": "2026-12-31T04:59:36.405Z",
   "items": [
+    {
+      "id": "31843327286",
+      "repo": "adamj-link",
+      "title": "Commit",
+      "type": "Push",
+      "url": "https://github.com/uxillary/adamj-link/commit/94927c800f6df3f3942a12d74ad47eed5f100750",
+      "shortRef": "94927c8",
+      "timeAgo": "a day ago",
+      "summary": "Pushed 1 commit",
+      "repoMeta": {
+        "description": "ultra-light polished landing for Adam J",
+        "language": "HTML",
+        "stars": 0
+      },
+      "commitMeta": {
+        "additions": 38,
+        "deletions": 14,
+        "filesChanged": 3
+      }
+    },
     {
       "id": "31836313969",
       "repo": "automated",
@@ -8,7 +28,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/automated/commit/770a17f4100a643b05d2b41473f1502bcda0ba26",
       "shortRef": "770a17f",
-      "timeAgo": "14 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "for all automated tasks",
@@ -28,7 +48,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/automated/commit/e01dd5c7bb5f1f9d0862265800b31965c131b441",
       "shortRef": "e01dd5c",
-      "timeAgo": "15 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "for all automated tasks",
@@ -48,7 +68,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/automated/commit/5614938efc985b0bd5332ddeff1992f934c75c72",
       "shortRef": "5614938",
-      "timeAgo": "14 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "for all automated tasks",
@@ -88,7 +108,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/automated/commit/1383e5157cf8c5b3794b034851f47e4bcbc57a1c",
       "shortRef": "1383e51",
-      "timeAgo": "14 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "for all automated tasks",
@@ -108,7 +128,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/automated/commit/5201dac283d209293bf0ca11d26e99a7a35291e5",
       "shortRef": "5201dac",
-      "timeAgo": "15 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "for all automated tasks",
@@ -128,7 +148,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/automated/commit/6368835056961eb41965fcc9a347968177434630",
       "shortRef": "6368835",
-      "timeAgo": "14 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "for all automated tasks",
@@ -148,7 +168,7 @@
       "type": "Push",
       "url": "https://github.com/uxillary/automated/commit/1de3c31c24e4a193ba726a2cf0a9392d14375f93",
       "shortRef": "1de3c31",
-      "timeAgo": "15 hours ago",
+      "timeAgo": "a day ago",
       "summary": "Pushed 1 commit",
       "repoMeta": {
         "description": "for all automated tasks",
@@ -159,26 +179,6 @@
         "additions": 46,
         "deletions": 38,
         "filesChanged": 1
-      }
-    },
-    {
-      "id": "31682843308",
-      "repo": "greg-ai",
-      "title": "Commit",
-      "type": "Push",
-      "url": "https://github.com/uxillary/greg-ai/commit/ef8eece1d38f27f3fc9f8dc0bde0cdd75d208b99",
-      "shortRef": "ef8eece",
-      "timeAgo": "3 days ago",
-      "summary": "Pushed 1 commit",
-      "repoMeta": {
-        "description": "Record voiceovers on Windows with mic calibration, 500 reading prompts and a local WAV library. Explore Scottish speech with optional Qwen3-TTS tools.",
-        "language": "Python",
-        "stars": 2
-      },
-      "commitMeta": {
-        "additions": 3,
-        "deletions": 3,
-        "filesChanged": 2
       }
     }
   ]
