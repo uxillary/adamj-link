@@ -146,7 +146,9 @@ function writing() {
   </section>`;
 }
 const records=[...new Set(plan.building)].map(get).filter(p=>p.media.motion).map(p=>({id:p.id,name:p.name,motion:p.media.motion}));
-const replacements={HERO:hero(),ACTIVITY:activity(),SHIPPED:shipped(),BUILDING:building(),WRITING:writing(),ARTWORK_DATA:JSON.stringify(records).replace(/</g,'\\u003c')};
+const replacements={HERO:hero(),ACTIVITY:activity(),SHIPPED:shipped(),BUILDING:building(),WRITING:writing(),
+  CONTACT_MAIL:icon('mail',23),CONTACT_PHONE:icon('phone',17),CONTACT_WHATSAPP:icon('whatsapp',18),
+  ARTWORK_DATA:JSON.stringify(records).replace(/</g,'\\u003c')};
 let result=read('homepage/homepage.template.html');
 for(const [key,value] of Object.entries(replacements))result=result.replace(`{{${key}}}`,value);
 if(/{{[A-Z_]+}}/.test(result))throw Error('Unfilled homepage template');

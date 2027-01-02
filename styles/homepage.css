@@ -147,11 +147,10 @@ body.homepage-page{margin:0;background:var(--surface);color:var(--text);font:14p
 :where(.homepage-page) .contact-flight{width:3.4em;vertical-align:middle;margin:-.1em 0 -.3em .68em;color:var(--brand-ink)}
 :where(.homepage-page) .contact-copy>p:not(.eyebrow){max-width:340px;color:var(--text-soft);font-size:15px}
 :where(.homepage-page) .contact-email{display:inline-flex;gap:10px;align-items:center;min-height:44px;font-size:23px;letter-spacing:-.03em;color:var(--brand-ink);margin-top:22px}
-:where(.homepage-page) .contact-email span{font-size:.8em;transition:transform var(--motion-fast)}
-:where(.homepage-page) .contact-email:hover span{transform:translate(3px,-3px)}
+:where(.homepage-page) .contact-copy a svg{stroke-width:1.7}
 :where(.homepage-page) .direct-contact{display:flex;flex-wrap:wrap;gap:24px;margin-top:8px}
-:where(.homepage-page) .direct-contact a{display:inline-flex;gap:8px;align-items:center;min-height:44px;font-size:13px;color:var(--text-soft)}
-:where(.homepage-page) .direct-contact a:hover{color:var(--brand-ink)}
+:where(.homepage-page) .direct-contact a{display:inline-flex;gap:7px;align-items:center;min-height:44px;font-size:13px;color:var(--text);border-bottom:1px solid var(--border)}
+:where(.homepage-page) .direct-contact :is(.contact-whatsapp,a:hover){color:var(--brand-ink);border-color:color-mix(in srgb,var(--brand-ink) 45%,var(--border))}
 :where(.homepage-page) .contact-form-wrap{container-type:inline-size}
 :where(.homepage-page) .contact-form{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px 24px}
 :where(.homepage-page) .contact-form>:is(.contact-fields,.contact-security,p){grid-column:1/-1}
@@ -289,6 +288,7 @@ html:has(.homepage-page dialog[open]){overflow:hidden}
 :where(.homepage-page) .contact-flight{width:3em}
 :where(.homepage-page) .contact-field :is(input,textarea){font-size:16px}
 :where(.homepage-page) .contact-email{font-size:20px}
+:where(.homepage-page) .contact-email svg{width:21px;height:21px}
 :where(.homepage-page) .direct-contact{gap:22px;margin-top:10px}
 :where(.homepage-page) .walkthrough-dialog{padding:12px}
 :where(.homepage-page) .walkthrough-dialog h2{font-size:14px}
