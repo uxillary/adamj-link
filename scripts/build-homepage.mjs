@@ -40,6 +40,11 @@ function buildingCard(id) {
   </article>`;
 }
 const iconPaths={
+  chat:'<path d="M8 18.5 3 21l1.4-5A9 9 0 0 1 3 11.5C3 6.8 7 3 12 3s9 3.8 9 8.5-4 8.5-9 8.5a10 10 0 0 1-4-1.5Z"/><path d="M8.3 11.6h.01m3.69 0h.01m3.69 0h.01" stroke-width="2.3"/>',
+  whatsapp:'<path d="M7.4 20.1 2.5 21.5l1.4-4.9A9.4 9.4 0 1 1 7.4 20.1Z"/><path fill="currentColor" stroke="none" d="M8.3 6.7h1c.3 0 .5.2.6.5l1.1 2.6c.2.4-.1.7-.5 1.2l-.6.7c.8 1.5 1.9 2.5 3.5 3.1l1-1.3c.2-.3.5-.3.9-.1l2.4 1.2c.3.2.3.4.2.9-.2 1.4-1.6 2.3-3.1 2-3.4-.6-6.1-3.5-7.4-6-.9-1.9-.7-3.6.9-4.8Z"/>',
+  mail:'<rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6 7.2 5.5a2.2 2.2 0 0 0 2.6 0L20.5 6"/>',
+  phone:'<path d="M4.5 3h3a1.5 1.5 0 0 1 1.45 1.1l1 3.5c.16.6 0 1.1-.45 1.5L8 10.5a13 13 0 0 0 5.5 5.5l1.4-1.5c.4-.45.9-.61 1.5-.45l3.5 1A1.5 1.5 0 0 1 21 16.5v3a1.6 1.6 0 0 1-1.8 1.6A18.5 18.5 0 0 1 2.9 4.8 1.6 1.6 0 0 1 4.5 3Z"/>',
+  since:'<rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4m8-4v4M3 10h18m-13 5h1m4 0h1"/>',
   branch:'<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 7v10m12-10c0 6-12 3-12 10"/>',
   download:'<path d="M12 3v12m-4-4 4 4 4-4M4 15v5h16v-5"/>',
   video:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/>',
@@ -48,8 +53,8 @@ const iconPaths={
   book:'<path d="M12 5v15M3 4c4-1 7 0 9 2 2-2 5-3 9-2v15c-4-1-7 0-9 2-2-2-5-3-9-2Z"/>',
   people:'<circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m1-16a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/>',
 };
-const icon=name=>`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths[name]}</svg>`;
-function hero(){return `<section class="hero section hero-library hero-with-mark" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow">Adam Johnston <span aria-hidden="true">/</span> Creative digital developer</p><h1 id="hero-title">Apps, games<br><em>and other projects.</em></h1><p class="hero-intro">I’m Adam, a developer based in Fife, Scotland. I work on apps, websites, games and music.</p><div class="hero-actions"><a class="quiet-action" href="#contact">Let’s talk →</a><a class="quiet-action hero-whatsapp" href="https://wa.me/447396961595" target="_blank" rel="noopener">WhatsApp ↗</a><a class="quiet-action" href="mailto:mail@adamj.link">Email ↗</a><a class="quiet-action" href="tel:+447396961595">Call ↗</a></div><div class="hero-foot"><span><i aria-hidden="true"></i> Open to collaborations</span><span>Creating since 2015</span></div></div>
+const icon=(name,size=20)=>`<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPaths[name]}</svg>`;
+function hero(){return `<section class="hero section hero-library hero-with-mark" aria-labelledby="hero-title"><div class="hero-copy"><p class="eyebrow">Adam Johnston <span aria-hidden="true">/</span> Creative digital developer</p><h1 id="hero-title">Apps, games<br><em>and other projects.</em></h1><p class="hero-intro">I’m Adam, a developer based in Fife, Scotland. I work on apps, websites, games and music.</p><div class="hero-actions"><a class="quiet-action" href="#contact">${icon('chat',16)}Let’s talk</a><a class="quiet-action hero-whatsapp" href="https://wa.me/447396961595" target="_blank" rel="noopener">${icon('whatsapp',17)}WhatsApp</a><a class="quiet-action" href="mailto:mail@adamj.link">${icon('mail',16)}Email</a><a class="quiet-action" href="tel:+447396961595">${icon('phone',16)}Call</a></div><div class="hero-foot"><span><i aria-hidden="true"></i> Open to collaborations</span><span>${icon('since',13)}Creating since 2015</span></div></div>
   <div class="hero-mark-art" aria-hidden="true">
     <div class="hero-mark">
       <span class="hero-mark-stroke hero-mark-stroke-first"></span>
